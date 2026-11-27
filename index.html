@@ -205,7 +205,8 @@ let D=[],AFF={},F="all",K="all",M="all",Q="";
 const stateOf=x=>{if(x.e&&P(x.e)<now)return"end";if(P(x.s)>now)return"soon";if(x.state==="end")return"end";if(x.state==="check")return"check";return"on"};
 const amz=q=>{let u="https://www.amazon.co.jp/s?k="+encodeURIComponent(q);if(AFF.amazon)u+="&tag="+encodeURIComponent(AFF.amazon);return u};
 const rkt=q=>{const u="https://search.rakuten.co.jp/search/mall/"+encodeURIComponent(q)+"/";return AFF.rakuten?`https://hb.afl.rakuten.co.jp/hgc/${encodeURIComponent(AFF.rakuten)}/?pc=${encodeURIComponent(u)}&m=${encodeURIComponent(u)}`:u};
-const adLinks=q=>`<a class="ad" href="${esc(amz(q))}" target="_blank" rel="sponsored noopener"><span class="pr">PR</span>Amazonで探す ↗</a><a class="ad" href="${esc(rkt(q))}" target="_blank" rel="sponsored noopener"><span class="pr">PR</span>楽天で探す ↗</a>`;
+const fmLinks=q=>`<a href="${esc("https://jp.mercari.com/search?keyword="+encodeURIComponent(q))}" target="_blank" rel="noopener">メルカリで探す ↗</a><a href="${esc("https://paypayfleamarket.yahoo.co.jp/search/"+encodeURIComponent(q))}" target="_blank" rel="noopener">Yahoo!フリマで探す ↗</a>`;
+const adLinks=q=>fmLinks(q)+`<a class="ad" href="${esc(amz(q))}" target="_blank" rel="sponsored noopener"><span class="pr">PR</span>Amazonで探す ↗</a><a class="ad" href="${esc(rkt(q))}" target="_blank" rel="sponsored noopener"><span class="pr">PR</span>楽天で探す ↗</a>`;
 const block=(cls,name,arr)=>arr&&arr.length?`<div class="kind ${cls}"><h4><i></i>${name}</h4><ul>${arr.map(p=>`<li>${esc(p)}</li>`).join("")}</ul></div>`:"";
 const card=x=>{
   let when=`${fmt(x.s)}${x.sApprox?"ごろ":""}〜${x.e?fmt(x.e):""}`,left="",alert="";
@@ -213,7 +214,7 @@ const card=x=>{
   if(x.st==="soon")left=`<span class="left g">開始まであと${days(P(x.s))}日</span>`;
   if(x.sub&&P(x.sub.e)>now)alert=`<div class="alert"><b>${esc(x.sub.t)}</b>：${fmt(x.sub.e)}まで（あと${days(P(x.sub.e))}日）</div>`;
   const showD=K!=="goods",showG=K!=="digital";
-  const shopQ=x.goods&&x.goods.length&&x.st!=="soon"?(x.q||x.t):null;
+  const shopQ=x.goods&&x.goods.length&&x.st!=="soon"?(x.q||x.t.replace(/[（(][^）)]*[）)]/g,"").replace(/[『』「」]/g," ").replace(/\s+/g," ").trim()):null;
   const head=`<div class="top"><span class="tag st-${x.st}">${label[x.st]}</span>${x.m.map(m=>`<span class="tag mk">${esc(mk[m]||m)}</span>`).join("")}</div>
     <h3>${esc(x.t)}</h3>
     <div class="when">${when} ${left}</div>`;
@@ -290,7 +291,7 @@ function renderCat(){
     const list=CARDS.filter(s=>C==="pc"?ph(s):!ph(s));
     note.textContent=(C==="pc"?"お店で販売されたコラボのフェニックスカード（PHOENicA）です。":"お店で販売されたコラボのダーツライブカードです（ダーツセットに付いているカードは「ダーツセット」に入れています）。")+`全${list.length}件。価格は税込。`;
     const sl=s=>s.shops&&s.shops.length?s.shops.map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)} ↗</a>`).join("<br>")+`<div class="cn">${esc(s.shop)}</div>`:esc(s.shop);
-    body.innerHTML=tbl(["発売","カード","買えるお店","価格"],list.slice().sort((a,b)=>P(b.when)-P(a.when)).map(s=>[fmt(s.when)+(s.approx?"ごろ":""),`<b>${esc(s.n)}</b><br>${s.c?cname(s.c):""}<div class="cn">${esc(s.note||"")}</div>`,sl(s),esc(s.price)]));
+    body.innerHTML=tbl(["発売","カード","買えるお店","価格"],list.slice().sort((a,b)=>P(b.when)-P(a.when)).map(s=>[fmt(s.when)+(s.approx?"ごろ":""),`<b>${esc(s.n)}</b><br>${s.c?cname(s.c):""}<div class="cn">${esc(s.note||"")}</div><div class="links" style="padding-top:6px">${fmLinks(s.n.replace(/（.*?）/g,"").replace(/ダーツライブカード|DARTSLIVE CARD/,"").trim()+" ダーツライブカード")}</div>`,sl(s),esc(s.price)]));
   }else{
     note.textContent="お店で販売されたコラボのダーツセットです。抽選のプレゼント品は含みません。価格は税込。";
     body.innerHTML=tbl(["発売・予約","ダーツセット","買えるお店","価格"],SETS.slice().sort((a,b)=>P(b.when)-P(a.when)).map(s=>{const x=byId(s.c);const q=x&&x.st!=="soon"?`<div class="links" style="padding-top:6px">${adLinks(s.n.replace(/（.*?）/g,""))}</div>`:"";return [fmt(s.when)+(s.approx?"ごろ":""),`<b>${esc(s.n)}</b><br>${cname(s.c)}<div class="cn">${esc(s.note||"")}</div>${q}`,(s.shops&&s.shops.length?s.shops.map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)} ↗</a>`).join("<br>")+`<div class="cn">${esc(s.shop)}</div>`:esc(s.shop)),esc(s.price)]}));
