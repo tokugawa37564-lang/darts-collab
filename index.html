@@ -205,7 +205,7 @@ let D=[],AFF={},F="all",K="all",M="all",Q="";
 const stateOf=x=>{if(x.e&&P(x.e)<now)return"end";if(P(x.s)>now)return"soon";if(x.state==="end")return"end";if(x.state==="check")return"check";return"on"};
 const amz=q=>{let u="https://www.amazon.co.jp/s?k="+encodeURIComponent(q);if(AFF.amazon)u+="&tag="+encodeURIComponent(AFF.amazon);return u};
 const rkt=q=>{const u="https://search.rakuten.co.jp/search/mall/"+encodeURIComponent(q)+"/";return AFF.rakuten?`https://hb.afl.rakuten.co.jp/hgc/${encodeURIComponent(AFF.rakuten)}/?pc=${encodeURIComponent(u)}&m=${encodeURIComponent(u)}`:u};
-const fmLinks=q=>`<a href="${esc("https://jp.mercari.com/search?keyword="+encodeURIComponent(q))}" target="_blank" rel="noopener">メルカリで探す ↗</a><a href="${esc("https://paypayfleamarket.yahoo.co.jp/search/"+encodeURIComponent(q))}" target="_blank" rel="noopener">Yahoo!フリマで探す ↗</a>`;
+const fmLinks=q=>`<a class="ad" href="${esc("https://jp.mercari.com/search?"+(AFF.mercari?"afid="+encodeURIComponent(AFF.mercari)+"&":"")+"keyword="+encodeURIComponent(q))}" target="_blank" rel="sponsored noopener"><span class="pr">PR</span>メルカリで探す ↗</a><a href="${esc("https://paypayfleamarket.yahoo.co.jp/search/"+encodeURIComponent(q))}" target="_blank" rel="noopener">Yahoo!フリマで探す ↗</a>`;
 const adLinks=q=>fmLinks(q)+`<a class="ad" href="${esc(amz(q))}" target="_blank" rel="sponsored noopener"><span class="pr">PR</span>Amazonで探す ↗</a><a class="ad" href="${esc(rkt(q))}" target="_blank" rel="sponsored noopener"><span class="pr">PR</span>楽天で探す ↗</a>`;
 const block=(cls,name,arr)=>arr&&arr.length?`<div class="kind ${cls}"><h4><i></i>${name}</h4><ul>${arr.map(p=>`<li>${esc(p)}</li>`).join("")}</ul></div>`:"";
 const card=x=>{
