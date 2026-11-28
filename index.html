@@ -151,7 +151,6 @@ h2 .ct{font-size:15px;color:var(--sub);font-weight:700;margin-left:8px}
       <button data-v="all" aria-pressed="true">全メーカー</button>
       <button data-v="DARTSLIVE" aria-pressed="false">ダーツライブ</button>
       <button data-v="PHOENIX" aria-pressed="false">フェニックス</button>
-      <button data-v="店舗" aria-pressed="false">快活・自遊空間</button>
     </div>
   </div>
 </div>
@@ -207,7 +206,7 @@ const P=s=>new Date(s.length<=10?s+"T00:00:00+09:00":s+":00+09:00");
 const now=new Date();
 const fmt=s=>{const d=P(s);return `${d.getFullYear()}/${d.getMonth()+1}/${d.getDate()}（${"日月火水木金土"[d.getDay()]}）`};
 const days=d=>Math.ceil((d-now)/864e5);
-const mk={DARTSLIVE:"ダーツライブ",PHOENIX:"フェニックス","ダーツハイブ":"グッズ","店舗":"快活・自遊空間"};
+const mk={DARTSLIVE:"ダーツライブ",PHOENIX:"フェニックス","ダーツハイブ":"グッズ"};
 const label={on:"開催中",soon:"予告",end:"終了",check:"期間要確認"};
 const order={on:0,soon:1,check:2,end:3};
 let D=[],AFF={},F="all",K="all",M="all",Q="";
