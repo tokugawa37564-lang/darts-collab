@@ -331,8 +331,8 @@ function renderCat(){
     note.textContent=`各コラボのデジタルコンテンツ（コラボゲーム、ライブエフェクト、テーマ、アワードムービーなど）をコラボごとにまとめています。全${rows.length}コラボ。`;
     body.innerHTML=tbl(["開始","コラボと内容"],rows);
   }else if(C==="fd"){
-    note.textContent=NOTE+" 実物のダーツではありません。コラボ以外（ご当地・ダーツライブホーム・プラン継続特典など）も載せています。全"+FDS.length+"件。";
-    body.innerHTML=tbl(["開始","ファンダーツ","もらい方","人数"],FDS.slice().sort((a,b)=>P(b.when)-P(a.when)).map(f=>[fmt(f.when)+(f.approx?"ごろ":""),`<b>${esc(f.n)}</b><br>${cname(f.c)}${f.u||f.x?`<div class="cn">${f.u?`<a href="${esc(f.u)}" target="_blank" rel="noopener">お知らせ ↗</a> `:""}${f.x?`<a href="${esc(f.x)}" target="_blank" rel="noopener">公式X ↗</a>`:""}</div>`:""}`,esc(f.how),esc(f.num)]));
+    note.textContent=NOTE+" 抽選のものは、分かる範囲で締め切りと当選発表・配布の時期も載せています。実物のダーツではありません。コラボ以外（ご当地・ダーツライブホーム・プラン継続特典など）も載せています。全"+FDS.length+"件。";
+    body.innerHTML=tbl(["開始","ファンダーツ","もらい方","人数"],FDS.slice().sort((a,b)=>P(b.when)-P(a.when)).map(f=>[fmt(f.when)+(f.approx?"ごろ":""),`<b>${esc(f.n)}</b><br>${cname(f.c)}${f.u||f.x?`<div class="cn">${f.u?`<a href="${esc(f.u)}" target="_blank" rel="noopener">お知らせ ↗</a> `:""}${f.x?`<a href="${esc(f.x)}" target="_blank" rel="noopener">公式X ↗</a>`:""}</div>`:""}`,esc(f.how)+(f.until||f.give?`<div class="cn">${f.until?"締め切り："+esc(f.until):""}${f.until&&f.give?"<br>":""}${f.give?"当選発表・配布："+esc(f.give):""}</div>`:""),esc(f.num)]));
   }else if(C==="dc2"||C==="pc"){
     const ph=s=>/PHOENicA|フェニックス/.test(s.n+(s.shop||""));
     const list=CARDS.filter(s=>C==="pc"?ph(s):!ph(s));

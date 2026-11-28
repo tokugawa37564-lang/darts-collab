@@ -3918,7 +3918,9 @@
    "how": "ダーツライブ3でコラボのカウントアップをプレイした人から抽選",
    "num": "3,500名",
    "when": "2026-11-12",
-   "u": "https://www.dartslive.com/jp/campaign/sonic_puyopuyo/"
+   "u": "https://www.dartslive.com/jp/campaign/sonic_puyopuyo/",
+   "until": "2026年12月14日（月）まで（コラボのプレイ期間）",
+   "give": "12月中旬に配布予定"
   },
   {
    "n": "BLEACH コラボ ファンダーツ",
@@ -4120,7 +4122,8 @@
    "how": "SUPER DARTS 2027（2027年1月30日・31日、豊洲PIT）のチケットを買って来場するともらえる。設定して対戦すると相手に「銀のFUN DARTS」がコピーされる",
    "num": "来場者全員",
    "when": "2027-01-30",
-   "u": "https://www.dartslive.com/superdarts/ja/news/2026-1119.html"
+   "u": "https://www.dartslive.com/superdarts/ja/news/2026-1119.html",
+   "until": "2027年1月30日・31日（来場日）"
   }
  ],
  "sets": [
