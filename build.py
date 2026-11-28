@@ -103,7 +103,12 @@ def ad_links(q, aff):
         return "".join(ad_links(x, aff) for x in q)
     mer = "https://jp.mercari.com/search?" + (f"afid={urllib.parse.quote(aff['mercari'])}&" if aff.get("mercari") else "") + "keyword=" + urllib.parse.quote(q) + "&category_id=773"
     out = f'<a class="ad" href="{e(mer)}" target="_blank" rel="sponsored noopener"><span class="pr">PR</span>メルカリで「{e(q)}」を探す ↗</a>'
-    if aff.get("moshimo_a_id"):
+    if aff.get("rakuten_a8"):
+        u = "https://search.rakuten.co.jp/search/mall/" + urllib.parse.quote(q + " ダーツ") + "/"
+        inner = aff["rakuten_hgc"] + "?pc=" + urllib.parse.quote(u, safe="") + "&m=" + urllib.parse.quote(u, safe="")
+        r = f"https://rpx.a8.net/svt/ejp?a8mat={aff['rakuten_a8']}&rakuten=y&a8ejpredirect=" + urllib.parse.quote(inner, safe="")
+        out += f'<a class="ad" href="{e(r)}" data-direct="{e(u)}" target="_blank" rel="sponsored noopener"><span class="pr">PR</span>楽天で「{e(q)}」を探す ↗</a>'
+    elif aff.get("moshimo_a_id"):
         u = "https://search.rakuten.co.jp/search/mall/" + urllib.parse.quote(q + " ダーツ") + "/"
         r = f"https://af.moshimo.com/af/c/click?a_id={urllib.parse.quote(aff['moshimo_a_id'])}&p_id=54&pc_id=54&pl_id=616&url=" + urllib.parse.quote(u, safe="")
         out += f'<a class="ad" href="{e(r)}" target="_blank" rel="sponsored noopener"><span class="pr">PR</span>楽天で「{e(q)}」を探す ↗</a>'
@@ -173,7 +178,7 @@ def a8dh(html):
     def rep(m):
         u = m.group(2).replace("&amp;", "&")
         return f'<a href="https://px.a8.net/svt/ejp?a8mat={mat}&amp;a8ejpredirect={urllib.parse.quote(u, safe="")}"{m.group(3) or ""} rel="sponsored noopener"><span class="pr">PR</span>'
-    js = ('<script>(function(){var i=new Image();i.onerror=function(){document.querySelectorAll(\'a[href*="a8ejpredirect="]\').forEach(function(a){var m=a.href.match(/a8ejpredirect=([^&]+)/);if(m){a.href=decodeURIComponent(m[1]);var p=a.querySelector(".pr");if(p)p.remove()}})};i.src="https://www12.a8.net/0.gif?a8mat=' + mat + '"})();</script>')
+    js = ('<script>(function(){var i=new Image();i.onerror=function(){document.querySelectorAll(\'a[href*="a8ejpredirect="]\').forEach(function(a){var m=a.href.match(/a8ejpredirect=([^&]+)/);if(m){a.href=a.dataset.direct||decodeURIComponent(m[1]);var p=a.querySelector(".pr");if(p)p.remove()}})};i.src="https://www12.a8.net/0.gif?a8mat=' + mat + '"})();</script>')
     html = html + js
     return re.sub(r'<a href="()(https?://(?:www\.)?dartshive\.jp[^"]*)"(\s+target="[^"]*")?\s+rel="[^"]*">', rep, html)
 
