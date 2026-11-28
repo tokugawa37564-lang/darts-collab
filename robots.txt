@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://darts-collab.com/sitemap.xml
