@@ -159,7 +159,8 @@ h3{font-size:19px;margin:8px 0 4px;line-height:1.4}.when{color:var(--sub);font-s
 .idx{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none}.idx a{display:block;border:1px solid var(--line);border-radius:999px;padding:6px 14px;text-decoration:none;background:var(--chip);font-size:14px}
 footer{border-top:1px solid var(--line);padding:24px max(5vw,16px);font-size:13px;color:var(--sub);max-width:860px;margin:0 auto}"""
 
-GA = """<script async src="https://www.googletagmanager.com/gtag/js?id=G-WKXVBQMM8J"></script>
+GA = """<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1091838407476257" crossorigin="anonymous"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WKXVBQMM8J"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-WKXVBQMM8J');</script>"""
 
 FOOT = """<footer><p>当サイトは個人が運営する非公式のまとめで、各社の公式サイトではありません。期間や内容は変わることがあるので、参加・購入の前に各リンク先の公式ページで確認してください。作品名・商標は各権利者のものです。</p>
