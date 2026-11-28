@@ -157,7 +157,7 @@ GA = """<script async src="https://www.googletagmanager.com/gtag/js?id=G-WKXVBQM
 
 FOOT = """<footer><p>当サイトは個人が運営する非公式のまとめで、各社の公式サイトではありません。期間や内容は変わることがあるので、参加・購入の前に各リンク先の公式ページで確認してください。作品名・商標は各権利者のものです。</p>
 <p>当サイトはアフィリエイトプログラムに参加しており、リンク経由の購入で運営者が紹介料を受け取ることがあります。</p>
-<p><a href="{up}privacy.html">運営者情報・プライバシーポリシー</a>　<a href="{up}">トップページ</a>　<a href="{up}tag/">作品・ジャンル一覧</a></p>
+<p><a href="{up}privacy.html">運営者情報・プライバシーポリシー</a>　<a href="{up}">トップページ</a>　<a href="{up}tag/">作品・ジャンル一覧</a>　<a href="{up}guide/">読み物</a></p>
 <p>最終更新：{upd}</p></footer>"""
 
 
@@ -225,6 +225,7 @@ def main():
     urls.insert(1, (SITE + "tag/", upd))
     for extra in sorted(os.listdir(os.path.join(ROOT))):
         if extra == "guide" and os.path.isdir(os.path.join(ROOT, "guide")):
+            urls.append((SITE + "guide/", upd))
             for g in sorted(os.listdir(os.path.join(ROOT, "guide"))):
                 if os.path.exists(os.path.join(ROOT, "guide", g, "index.html")):
                     urls.append((SITE + f"guide/{g}/", upd))
