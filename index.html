@@ -296,7 +296,8 @@ document.getElementById("q").addEventListener("input",e=>{Q=e.target.value.trim(
 try{const s=JSON.parse(localStorage.getItem("dc-f2")||"null");if(s){const ok=(g,v)=>[...document.querySelectorAll(`#${g} button`)].some(b=>b.dataset.v===v)?v:"all";F=ok("fs",s.F);K=ok("ks",s.K);M=ok("ms",s.M);G=ok("gs",s.G);press("fs",F);press("ks",K);press("ms",M);press("gs",G)}}catch(e){}
 
 
-function a8dh(){if(!AFF.dartshive_a8mat)return;document.querySelectorAll('a[href*="dartshive.jp"]:not([data-a8])').forEach(a=>{a.dataset.a8=1;a.href="https://px.a8.net/svt/ejp?a8mat="+AFF.dartshive_a8mat+"&a8ejpredirect="+encodeURIComponent(a.getAttribute("href"));a.rel="sponsored noopener";if(!a.querySelector(".pr"))a.insertAdjacentHTML("afterbegin",'<span class="pr">PR</span>')})}
+let A8OK=true,A8T=false;
+function a8dh(){if(!AFF.dartshive_a8mat||!A8OK)return;if(!A8T){A8T=true;const i=new Image();i.onerror=()=>{A8OK=false;document.querySelectorAll('a[data-a8]').forEach(a=>{a.href=a.dataset.a8;a.removeAttribute('data-a8');const p=a.querySelector('.pr');if(p)p.remove()})};i.src="https://www12.a8.net/0.gif?a8mat="+AFF.dartshive_a8mat}document.querySelectorAll('a[href*="dartshive.jp"]:not([data-a8])').forEach(a=>{if(a.href.includes('a8.net'))return;a.dataset.a8=a.getAttribute('href');a.href="https://px.a8.net/svt/ejp?a8mat="+AFF.dartshive_a8mat+"&a8ejpredirect="+encodeURIComponent(a.getAttribute("href"));a.rel="sponsored noopener";if(!a.querySelector(".pr"))a.insertAdjacentHTML("afterbegin",'<span class="pr">PR</span>')})}
 new MutationObserver(a8dh).observe(document.body,{childList:true,subtree:true});
 function start(data){
   AFF=data.aff||{};

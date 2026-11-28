@@ -173,6 +173,8 @@ def a8dh(html):
     def rep(m):
         u = m.group(2).replace("&amp;", "&")
         return f'<a href="https://px.a8.net/svt/ejp?a8mat={mat}&amp;a8ejpredirect={urllib.parse.quote(u, safe="")}"{m.group(3) or ""} rel="sponsored noopener"><span class="pr">PR</span>'
+    js = ('<script>(function(){var i=new Image();i.onerror=function(){document.querySelectorAll(\'a[href*="a8ejpredirect="]\').forEach(function(a){var m=a.href.match(/a8ejpredirect=([^&]+)/);if(m){a.href=decodeURIComponent(m[1]);var p=a.querySelector(".pr");if(p)p.remove()}})};i.src="https://www12.a8.net/0.gif?a8mat=' + mat + '"})();</script>')
+    html = html + js
     return re.sub(r'<a href="()(https?://(?:www\.)?dartshive\.jp[^"]*)"(\s+target="[^"]*")?\s+rel="[^"]*">', rep, html)
 
 
