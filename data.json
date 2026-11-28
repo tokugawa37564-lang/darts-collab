@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-11-28",
  "aff": {
   "amazon": "",
   "rakuten": "",
@@ -67,6 +67,10 @@
     [
      "特設ページ",
      "https://www.dartslive.com/jp/campaign/vspo/"
+    ],
+    [
+     "プレスリリース",
+     "https://www.dartslive.co.jp/news/20261126/"
     ],
     [
      "デジコン＆グッズ",
@@ -2618,8 +2622,18 @@
    ],
    "l": [
     [
+     "特設ページ",
+     "https://www.dartshive.jp/html/page756.html"
+    ],
+    [
      "プレスリリース",
      "https://www.gamespark.jp/release/prtimes/20261110/327301.html"
+    ]
+   ],
+   "shops": [
+    [
+     "ダーツハイブ",
+     "https://www.dartshive.jp/html/page756.html"
     ]
    ]
   },
@@ -3034,6 +3048,48 @@
     ]
    ],
    "sApprox": true
+  },
+  {
+   "id": "disney25",
+   "t": "Disney Collection DARTS GOODS（ミッキー＆フレンズ・スティッチ）",
+   "m": [
+    "ダーツハイブ"
+   ],
+   "s": "2025-08-21",
+   "e": null,
+   "state": "on",
+   "digital": [
+    "カードごとにライブエフェクトとダーツライブテーマ"
+   ],
+   "goods": [
+    "【予約販売】ダーツライブカード全8種（ミッキー＆フレンズ5種・スティッチ3種）。8月21日予約開始、8月28日発売",
+    "【販売】ダーツ用フライト全5種",
+    "【店舗限定・もらえる】8月28日からオリジナルクリアファイル（全2種、なくなり次第終了）"
+   ],
+   "pr": [
+    "ダーツライブカード 各2,970円（税込）",
+    "ダーツ用フライト 各990円（税込）"
+   ],
+   "shops": [
+    [
+     "ダーツハイブ（ミッキー＆フレンズ）",
+     "https://www.dartshive.jp/html/page627.html"
+    ],
+    [
+     "ダーツハイブ（スティッチ）",
+     "https://www.dartshive.jp/html/page628.html"
+    ]
+   ],
+   "l": [
+    [
+     "特設ページ",
+     "https://www.dartshive.jp/html/page626.html"
+    ],
+    [
+     "プレスリリース",
+     "https://animeanime.jp/release/prtimes/20250814/243438.html"
+    ]
+   ]
   }
  ],
  "note": "ファンダーツは、ダーツライブ3の画面に表示する3Dのデジタルコンテンツです。",
@@ -3043,14 +3099,16 @@
    "c": "soni",
    "how": "ダーツライブ3でコラボのカウントアップをプレイした人から抽選",
    "num": "3,500名",
-   "when": "2026-11-12"
+   "when": "2026-11-12",
+   "u": "https://www.dartslive.com/jp/campaign/sonic_puyopuyo/"
   },
   {
    "n": "BLEACH コラボ ファンダーツ",
    "c": "bleach",
    "how": "ダーツライブ3で「BLEACHカウントアップ」を7回プレイ",
    "num": "条件達成で全員",
-   "when": "2026-08-20"
+   "when": "2026-08-20",
+   "u": "https://www.dartslive.com/jp/campaign/bleach/"
   },
   {
    "n": "じゃんけんカード（カイジ）",
@@ -3065,42 +3123,48 @@
    "c": "p5x",
    "how": "コラボゲーム「P5X 501」をプレイした人から抽選",
    "num": "5,555名",
-   "when": "2025-12-25"
+   "when": "2025-12-25",
+   "u": "https://www.dartslive.co.jp/news/20251225/"
   },
   {
    "n": "赤7（ディスクアップ）",
    "c": "discup",
    "how": "ダーツライブ3で「ディスクアップ501」をプレイした人から抽選",
    "num": "7,777名",
-   "when": "2024-12-02"
+   "when": "2024-12-02",
+   "u": "https://zaikei.co.jp/releases/2710453/"
   },
   {
    "n": "立花レーシングクラブマーク（仮面ライダー）",
    "c": "rider1",
    "how": "アワードムービー全8種をすべて購入",
    "num": "条件達成で全員",
-   "when": "2026-05-25"
+   "when": "2026-05-25",
+   "u": "https://www.dartslive.com/jp/campaign/135119/"
   },
   {
    "n": "ストリートファイター6 コラボ ファンダーツ",
    "c": "sf6",
    "how": "ダーツライブ3でコラボのカウントアップをプレイした人から抽選",
    "num": "2,222名",
-   "when": "2026-04-16"
+   "when": "2026-04-16",
+   "u": "https://www.dartslive.com/jp/campaign/sf6/"
   },
   {
    "n": "獣王 コラボ ファンダーツ（サミー50周年）",
    "c": "sammy50",
    "how": "「獣王501」「獣王カウントアップ」をプレイした人から抽選",
    "num": "7,777名",
-   "when": "2025-11-06"
+   "when": "2025-11-06",
+   "u": "https://www.dartslive.co.jp/news/20251030/"
   },
   {
    "n": "じゃがりこファンダーツ",
    "c": "jagariko",
    "how": "ダーツライブ3で「じゃがりこ501」を5回プレイ",
    "num": "条件達成で全員",
-   "when": "2024-11-01"
+   "when": "2024-11-01",
+   "u": "https://www.dartshive.jp/html/page576.html"
   },
   {
    "n": "カレー／オムライス（どちらか1つ）",
@@ -3123,7 +3187,8 @@
    "c": null,
    "how": "その地域で獲得できる地域限定ファンダーツ",
    "num": "—",
-   "when": "2026-03-02"
+   "when": "2026-03-02",
+   "u": "https://www.dartslive.com/jp/news/133151/"
   },
   {
    "n": "UFO／ロケット（どちらか1つ）",
@@ -3230,6 +3295,14 @@
    "num": "150名（コピー可能）",
    "when": "2025-11-10",
    "u": "https://www.dartslive.co.jp/news/20251110/"
+  },
+  {
+   "n": "SUPER DARTS 2027 来場者限定ファンダーツ（チェ・ミンソク選手のダーツ・金のFUN DARTS）",
+   "c": null,
+   "how": "SUPER DARTS 2027（2027年1月30日・31日、豊洲PIT）のチケットを買って来場するともらえる。設定して対戦すると相手に「銀のFUN DARTS」がコピーされる",
+   "num": "来場者全員",
+   "when": "2027-01-30",
+   "u": "https://www.dartslive.com/superdarts/ja/news/2026-1119.html"
   }
  ],
  "sets": [
@@ -3878,7 +3951,12 @@
    "price": "各2,970円",
    "when": "2026-11-30",
    "note": "11月18日予約開始",
-   "shops": []
+   "shops": [
+    [
+     "ダーツハイブ",
+     "https://www.dartshive.jp/html/page756.html"
+    ]
+   ]
   },
   {
    "n": "Pixar Collection トイ・ストーリー DARTSLIVE CARD（全5種）",
@@ -3949,6 +4027,24 @@
    "note": "日付はおおよそ",
    "shops": [],
    "approx": true
+  },
+  {
+   "n": "Disney Collection DARTSLIVE CARD（ミッキー＆フレンズ5種・スティッチ3種、全8種）",
+   "c": "disney25",
+   "shop": "ダーツハイブ（予約商品）",
+   "shops": [
+    [
+     "ダーツハイブ（ミッキー＆フレンズ）",
+     "https://www.dartshive.jp/html/page627.html"
+    ],
+    [
+     "ダーツハイブ（スティッチ）",
+     "https://www.dartshive.jp/html/page628.html"
+    ]
+   ],
+   "price": "各2,970円",
+   "when": "2025-08-28",
+   "note": "8月21日予約開始。ライブエフェクト・ダーツライブテーマ付き"
   }
  ]
 }
