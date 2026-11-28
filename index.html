@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ダーツコラボ情報まとめ</title>
-<meta name="description" content="ダーツライブ・フェニックス・ダーツハイブのコラボとキャンペーンを、デジタルコンテンツとリアルグッズに分けてまとめた非公式サイト。">
+<meta name="description" content="ダーツライブ・フェニックス・ダーツハイブのコラボとキャンペーンを、デジタルコンテンツとダーツグッズに分けてまとめた非公式サイト。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
@@ -120,7 +120,7 @@ h2 .ct{font-size:15px;color:var(--sub);font-weight:700;margin-left:8px}
   <div class="wrap hero">
     <div>
       <h1>ダーツのコラボ、いま何やってる？</h1>
-      <p class="lead">ダーツライブ・フェニックス・快活CLUB・自遊空間のコラボとコラボグッズを、デジタルコンテンツとリアルグッズに分けてまとめています。毎日更新。</p>
+      <p class="lead">ダーツライブ・フェニックス・快活CLUB・自遊空間のコラボとコラボグッズを、デジタルコンテンツとダーツグッズに分けてまとめています。毎日更新。</p>
       <div class="stats">
         <div class="stat on"><b id="nOn">–</b><span>開催中</span></div>
         <div class="stat soon"><b id="nSoon">–</b><span>予告</span></div>
@@ -145,7 +145,7 @@ h2 .ct{font-size:15px;color:var(--sub);font-weight:700;margin-left:8px}
     <div class="chips" id="ks" role="group" aria-label="種類">
       <button data-v="all" aria-pressed="true">全種類</button>
       <button data-v="digital" aria-pressed="false">デジタルコンテンツ</button>
-      <button data-v="goods" aria-pressed="false">リアルグッズ</button>
+      <button data-v="goods" aria-pressed="false">ダーツグッズ</button>
     </div>
     <div class="chips" id="ms" role="group" aria-label="メーカー">
       <button data-v="all" aria-pressed="true">全メーカー</button>
@@ -229,7 +229,7 @@ const card=x=>{
     <div class="when">${when} ${left}</div>`;
   const inner=`${alert}
     ${showD?block("k-d","デジタルコンテンツ",x.digital):""}
-    ${showG?block("k-g","リアルグッズ",x.goods):""}
+    ${showG?block("k-g","ダーツグッズ",x.goods):""}
     ${K==="all"?block("k-o","イベント・その他",x.other):""}
     ${block("k-p","金額",x.pr)}
     ${x.shops&&x.shops.length?`<div class="kind k-s"><h4><i></i>買えるお店</h4><div class="links">${x.shops.map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)} ↗</a>`).join("")}</div></div>`:""}
