@@ -163,7 +163,21 @@ FOOT = """<footer><p>当サイトは個人が運営する非公式のまとめ�
 <p>最終更新：{upd}</p></footer>"""
 
 
+def a8dh(html):
+    try:
+        mat = json.load(open(os.path.join(ROOT, "data.json"), encoding="utf-8")).get("aff", {}).get("dartshive_a8mat", "")
+    except Exception:
+        mat = ""
+    if not mat:
+        return html
+    def rep(m):
+        u = m.group(2).replace("&amp;", "&")
+        return f'<a href="https://px.a8.net/svt/ejp?a8mat={mat}&amp;a8ejpredirect={urllib.parse.quote(u, safe="")}"{m.group(3) or ""} rel="sponsored noopener"><span class="pr">PR</span>'
+    return re.sub(r'<a href="()(https?://(?:www\.)?dartshive\.jp[^"]*)"(\s+target="[^"]*")?\s+rel="[^"]*">', rep, html)
+
+
 def page(title, desc, path, body, upd, up):
+    body = a8dh(body)
     url = SITE + path
     return f"""<!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">

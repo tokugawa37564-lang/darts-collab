@@ -295,10 +295,13 @@ document.addEventListener("click",e=>{const t=e.target.closest(".tg");if(!t)retu
 document.getElementById("q").addEventListener("input",e=>{Q=e.target.value.trim();render()});
 try{const s=JSON.parse(localStorage.getItem("dc-f2")||"null");if(s){const ok=(g,v)=>[...document.querySelectorAll(`#${g} button`)].some(b=>b.dataset.v===v)?v:"all";F=ok("fs",s.F);K=ok("ks",s.K);M=ok("ms",s.M);G=ok("gs",s.G);press("fs",F);press("ks",K);press("ms",M);press("gs",G)}}catch(e){}
 
+
+function a8dh(){if(!AFF.dartshive_a8mat)return;document.querySelectorAll('a[href*="dartshive.jp"]:not([data-a8])').forEach(a=>{a.dataset.a8=1;a.href="https://px.a8.net/svt/ejp?a8mat="+AFF.dartshive_a8mat+"&a8ejpredirect="+encodeURIComponent(a.getAttribute("href"));a.rel="sponsored noopener";if(!a.querySelector(".pr"))a.insertAdjacentHTML("afterbegin",'<span class="pr">PR</span>')})}
+new MutationObserver(a8dh).observe(document.body,{childList:true,subtree:true});
 function start(data){
   AFF=data.aff||{};
   D=(data.items||[]).map(x=>({...x,st:stateOf(x)}));
-  render();
+  render();a8dh();
   document.getElementById("nOn").textContent=D.filter(x=>x.st==="on"||x.st==="check").length;
   document.getElementById("nSoon").textContent=D.filter(x=>x.st==="soon").length;
   document.getElementById("nAll").textContent=D.length;
