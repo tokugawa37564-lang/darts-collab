@@ -211,7 +211,9 @@ const mk={DARTSLIVE:"ダーツライブ",PHOENIX:"フェニックス","ダーツ
 const label={on:"開催中",soon:"予告",end:"終了",check:"期間要確認"};
 const order={on:0,soon:1,check:2,end:3};
 let D=[],AFF={},F="all",K="all",M="all",Q="";
-const stateOf=x=>{if(x.e&&P(x.e)<now)return"end";if(P(x.s)>now)return"soon";if(x.state==="end")return"end";if(x.state==="check")return"check";return"on"};
+const SALE_DAYS=30;
+const stateOf=x=>{if(x.e&&P(x.e)<now)return"end";if(P(x.s)>now)return"soon";if(x.state==="check")return"check";if(!x.e)return(x.state!=="end"&&now-P(x.s)<SALE_DAYS*864e5)?"on":"end";if(x.state==="end")return"end";return"on"};
+const lab=x=>!x.e&&x.st==="on"?"発売中":!x.e&&x.st==="end"?"発売済み":label[x.st];
 const amz=q=>{let u="https://www.amazon.co.jp/s?k="+encodeURIComponent(q);if(AFF.amazon)u+="&tag="+encodeURIComponent(AFF.amazon);return u};
 const rkt=q=>{const u="https://search.rakuten.co.jp/search/mall/"+encodeURIComponent(q)+"/";return AFF.rakuten?`https://hb.afl.rakuten.co.jp/hgc/${encodeURIComponent(AFF.rakuten)}/?pc=${encodeURIComponent(u)}&m=${encodeURIComponent(u)}`:u};
 const fmLinks=q=>`<a class="ad" href="${esc("https://jp.mercari.com/search?"+(AFF.mercari?"afid="+encodeURIComponent(AFF.mercari)+"&":"")+"keyword="+encodeURIComponent(q))}" target="_blank" rel="sponsored noopener"><span class="pr">PR</span>メルカリで探す ↗</a>`;
@@ -224,7 +226,7 @@ const card=x=>{
   if(x.sub&&P(x.sub.e)>now)alert=`<div class="alert"><b>${esc(x.sub.t)}</b>：${fmt(x.sub.e)}まで（あと${days(P(x.sub.e))}日）</div>`;
   const showD=K!=="goods",showG=K!=="digital";
   const shopQ=x.goods&&x.goods.length&&x.st!=="soon"?(x.q||x.t.replace(/[（(][^）)]*[）)]/g,"").replace(/[『』「」]/g," ").replace(/\s+/g," ").trim()):null;
-  const head=`<div class="top"><span class="tag st-${x.st}">${label[x.st]}</span>${x.m.map(m=>`<span class="tag mk">${esc(mk[m]||m)}</span>`).join("")}</div>
+  const head=`<div class="top"><span class="tag st-${x.st}">${lab(x)}</span>${x.m.map(m=>`<span class="tag mk">${esc(mk[m]||m)}</span>`).join("")}</div>
     <h3>${esc(x.t)}</h3>
     <div class="when">${when} ${left}</div>`;
   const inner=`${alert}
@@ -289,7 +291,7 @@ function renderCat(){
   const body=document.getElementById("catBody"),note=document.getElementById("catNote");
   if(C==="dc"){
     const rows=D.filter(x=>x.digital&&x.digital.length).sort((a,b)=>P(b.s)-P(a.s))
-      .flatMap(x=>x.digital.map(t=>[fmt(x.s),esc(t),`<span class="tag st-${x.st}">${label[x.st]}</span> ${cname(x.id)}`]));
+      .flatMap(x=>x.digital.map(t=>[fmt(x.s),esc(t),`<span class="tag st-${x.st}">${lab(x)}</span> ${cname(x.id)}`]));
     note.textContent=`各コラボのデジタルコンテンツ（コラボゲーム、ライブエフェクト、テーマ、アワードムービーなど）をまとめています。全${rows.length}件。`;
     body.innerHTML=tbl(["開始","内容","コラボ"],rows);
   }else if(C==="fd"){
