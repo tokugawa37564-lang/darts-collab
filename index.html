@@ -367,7 +367,7 @@ nums.forEach((n,i)=>{const a1=(i-.5)*Math.PI/10,a2=(i+.5)*Math.PI/10,dk=i%2===0;
  const[tx,ty]=pol(96,i*Math.PI/10);g+=`<text x="${tx}" y="${ty}" fill="#e8ece9" font-size="9" font-weight="700" text-anchor="middle" dominant-baseline="central" font-family="sans-serif">${n}</text>`});
 g+=`<circle r="10" fill="#12804a"/><circle r="4.5" fill="#d3202c"/>`;
 const dart=(x,y,rot,c)=>`<g class="dart"><g transform="translate(${x} ${y}) rotate(${rot})"><line x1="0" y1="0" x2="0" y2="-8" stroke="#c9ced1" stroke-width="1.4"/><rect x="-2.6" y="-30" width="5.2" height="22" rx="2.4" fill="#9aa3a8"/><rect x="-1.2" y="-44" width="2.4" height="14" fill="#2b2f2d"/><path d="M0 -44 L-11 -62 L-1 -54Z M0 -44 L11 -62 L1 -54Z" fill="${c}"/></g></g>`;
-g+=dart(1,-2,38,"#d3202c")+dart(-36,-30,30,"#12804a")+dart(40,26,46,"#f4f6f4");
+g+=dart(-10,-84.4,145,"#d3202c")+dart(0,-85,180,"#12804a")+dart(10,-84.4,215,"#f4f6f4");
 document.getElementById("board").innerHTML=g;
 }
 </script>
