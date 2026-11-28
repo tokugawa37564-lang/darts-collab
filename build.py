@@ -99,6 +99,8 @@ def kw_of(x):
 
 
 def ad_links(q, aff):
+    if isinstance(q, list):
+        return "".join(ad_links(x, aff) for x in q)
     mer = "https://jp.mercari.com/search?" + (f"afid={urllib.parse.quote(aff['mercari'])}&" if aff.get("mercari") else "") + "keyword=" + urllib.parse.quote(q) + "&category_id=773"
     out = f'<a class="ad" href="{e(mer)}" target="_blank" rel="sponsored noopener"><span class="pr">PR</span>メルカリで「{e(q)}」を探す ↗</a>'
     if aff.get("moshimo_a_id"):
