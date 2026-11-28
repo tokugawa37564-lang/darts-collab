@@ -121,7 +121,7 @@ def card(x, aff, prefix):
     when = fmt(x["s"]) + ("ごろ" if x.get("sApprox") else "") + "〜" + (fmt(x["e"]) if x.get("e") else "")
     tags = "".join(f'<a class="tg" href="{prefix}{slug(t)}/">#{e(t)}</a>' for t in x.get("tg", []))
     mk = "".join(f'<span class="tag mk">{e(MK.get(m, m))}</span>' for m in x["m"])
-    links = "".join(f'<a href="{e(u)}" target="_blank" rel="noopener">{e(n)} ↗</a>' for n, u in x.get("l", []))
+    links = "".join(f'<a href="{e(u)}" target="_blank" rel="noopener">{e(n)} ↗</a>' for n, u in x.get("l", []) if u not in {v for _, v in x.get("shops", [])})
     shops = ""
     if x.get("shops"):
         shops = '<div class="kind k-s"><h4><i></i>買えるお店</h4><div class="links">' + "".join(f'<a href="{e(u)}" target="_blank" rel="noopener">{e(n)} ↗</a>' for n, u in x["shops"]) + "</div></div>"

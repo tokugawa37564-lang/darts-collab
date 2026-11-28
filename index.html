@@ -265,7 +265,7 @@ const card=x=>{
     ${K==="all"?block("k-o","イベント・その他",x.other):""}
     ${block("k-p","金額",x.pr)}
     ${x.shops&&x.shops.length?`<div class="kind k-s"><h4><i></i>買えるお店</h4><div class="links">${x.shops.map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)} ↗</a>`).join("")}</div></div>`:""}
-    <div class="links">${(x.l||[]).map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)} ↗</a>`).join("")}${shopQ?adLinks(shopQ):""}</div>`;
+    <div class="links">${(x.l||[]).filter(([n,u])=>!(x.shops||[]).some(p=>p[1]===u)).map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)} ↗</a>`).join("")}${shopQ?adLinks(shopQ):""}</div>`;
   return x.st==="end"?`<details class="card" id="c-${esc(x.id)}"><summary>${head}</summary><div class="in">${inner}</div></details>`:`<article class="card" id="c-${esc(x.id)}">${head}${inner}</article>`};
 const norm=s=>String(s).normalize("NFKC").toLowerCase().replace(/[\u30a1-\u30f6]/g,c=>String.fromCharCode(c.charCodeAt(0)-96)).replace(/[\s『』「」【】（）()・×]/g,"");
 const mkOf=x=>{const s=new Set(x.m.filter(m=>m!=="ダーツハイブ"));if(x.m.includes("ダーツハイブ")){const t=JSON.stringify(x);if(/PHOENicA|フェニックス/.test(t))s.add("PHOENIX");if(/ダーツライブ|DARTSLIVE/.test(t)||!s.size)s.add("DARTSLIVE")}return[...s]};
