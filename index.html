@@ -52,6 +52,7 @@ h1{font-size:clamp(32px,5vw,50px);line-height:1.08;margin:0 0 14px;font-weight:9
 .bar .wrap{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .bar input{flex:1 1 220px;font:inherit;font-size:16px;padding:10px 14px;border-radius:999px;border:1px solid var(--line);background:var(--chip);color:var(--ink);min-height:44px}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
+.tgs{display:flex;flex-wrap:wrap;gap:4px 8px;margin:4px 0 2px}.tg{font:inherit;font-size:13px;color:var(--green);background:none;border:0;padding:2px 0;cursor:pointer}.tg:hover{text-decoration:underline}
 @media(min-width:900px){.bar{position:sticky;top:0}}
 @media(max-width:899px){.bar .chips{flex-wrap:nowrap;overflow-x:auto;width:100%;scrollbar-width:none}.bar .chips button{flex:none}}
 .chips button{font:inherit;font-size:14px;min-height:40px;padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:var(--chip);color:var(--ink);cursor:pointer}
@@ -146,7 +147,7 @@ h2 .ct{font-size:15px;color:var(--sub);font-weight:700;margin-left:8px}
 <nav class="jump" aria-label="ページ内リンク"><a href="#now">開催中・予告</a><a href="#past">終了したコラボ</a><a href="#cat">デジコン・ファンダーツ・ダーツセット・カード一覧</a><a href="#shopSec">ダーツ用品</a><a href="#tlSec">年表</a></nav>
 <div class="bar">
   <div class="wrap">
-    <input id="q" type="search" placeholder="作品名・メーカーで検索（例：ぶいすぽ）" aria-label="検索">
+    <input id="q" type="search" placeholder="作品名・タグで検索（例：サンリオ、ルパン）" aria-label="検索">
     <div class="chips" id="fs" role="group" aria-label="状態">
       <button data-v="all" aria-pressed="true">すべて</button>
       <button data-v="on" aria-pressed="false">開催中</button>
@@ -162,6 +163,21 @@ h2 .ct{font-size:15px;color:var(--sub);font-weight:700;margin-left:8px}
       <button data-v="all" aria-pressed="true">全メーカー</button>
       <button data-v="DARTSLIVE" aria-pressed="false">ダーツライブ</button>
       <button data-v="PHOENIX" aria-pressed="false">フェニックス</button>
+    </div>
+    <div class="chips" id="gs" role="group" aria-label="ジャンル">
+      <button data-v="all" aria-pressed="true">全ジャンル</button>
+      <button data-v="アニメ" aria-pressed="false">アニメ</button>
+      <button data-v="ゲーム" aria-pressed="false">ゲーム</button>
+      <button data-v="キャラクター" aria-pressed="false">キャラクター</button>
+      <button data-v="映画" aria-pressed="false">映画</button>
+      <button data-v="VTuber" aria-pressed="false">VTuber</button>
+      <button data-v="特撮" aria-pressed="false">特撮</button>
+      <button data-v="お店" aria-pressed="false">お店</button>
+      <button data-v="パチスロ" aria-pressed="false">パチスロ</button>
+      <button data-v="食べ物・飲み物" aria-pressed="false">食べ物・飲み物</button>
+      <button data-v="スポーツ・人物" aria-pressed="false">スポーツ・人物</button>
+      <button data-v="イラスト・クリエイター" aria-pressed="false">イラスト・クリエイター</button>
+      <button data-v="ダーツ" aria-pressed="false">ダーツ</button>
     </div>
   </div>
 </div>
@@ -220,7 +236,7 @@ const days=d=>Math.ceil((d-now)/864e5);
 const mk={DARTSLIVE:"ダーツライブ",PHOENIX:"フェニックス","ダーツハイブ":"グッズ"};
 const label={on:"開催中",soon:"予告",end:"終了",check:"期間要確認"};
 const order={on:0,soon:1,check:2,end:3};
-let D=[],AFF={},F="all",K="all",M="all",Q="";
+let D=[],AFF={},F="all",K="all",M="all",G="all",Q="";
 const SALE_DAYS=30;
 const stateOf=x=>{if(x.e&&P(x.e)<now)return"end";if(P(x.s)>now)return"soon";if(x.state==="check")return"check";if(!x.e)return(x.state!=="end"&&now-P(x.s)<SALE_DAYS*864e5)?"on":"end";if(x.state==="end")return"end";return"on"};
 const lab=x=>!x.e&&x.st==="on"?"発売中":!x.e&&x.st==="end"?"発売済み":label[x.st];
@@ -237,7 +253,7 @@ const card=x=>{
   const showD=K!=="goods",showG=K!=="digital";
   const shopQ=x.goods&&x.goods.length&&x.st!=="soon"?(x.q||x.t.replace(/[（(][^）)]*[）)]/g,"").replace(/[『』「」]/g," ").replace(/\s+/g," ").trim()):null;
   const head=`<div class="top"><span class="tag st-${x.st}">${lab(x)}</span>${x.m.map(m=>`<span class="tag mk">${esc(mk[m]||m)}</span>`).join("")}</div>
-    <h3>${esc(x.t)}</h3>
+    <h3>${esc(x.t)}</h3>${(x.tg||[]).length?`<div class="tgs">${x.tg.map(t=>`<button type="button" class="tg" data-tg="${esc(t)}">#${esc(t)}</button>`).join("")}</div>`:""}
     <div class="when">${when} ${left}</div>`;
   const inner=`${alert}
     ${showD?block("k-d","デジタルコンテンツ",x.digital):""}
@@ -253,8 +269,8 @@ const list=document.getElementById("list");
 function render(){
   const q=norm(Q);
   const r=D.filter(x=>(F==="all"||(F==="on"?(x.st==="on"||x.st==="check"):x.st===F))
-    &&(K==="all"||(x[K]&&x[K].length))&&(M==="all"||mkOf(x).includes(M))
-    &&(!q||norm([x.t,...(x.digital||[]),...(x.goods||[]),...(x.other||[]),...(x.pr||[]),x.kw||"",...x.m.map(m=>(mk[m]||"")+m)].join(" ")).includes(q)))
+    &&(K==="all"||(x[K]&&x[K].length))&&(M==="all"||mkOf(x).includes(M))&&(G==="all"||(x.tg||[]).includes(G))
+    &&(!q||norm([x.t,...(x.digital||[]),...(x.goods||[]),...(x.other||[]),...(x.pr||[]),x.kw||"",...(x.tg||[]),...x.m.map(m=>(mk[m]||"")+m)].join(" ")).includes(q)))
    .sort((a,b)=>order[a.st]-order[b.st]||(a.st==="end"?P(b.s)-P(a.s):P(a.s)-P(b.s)));
   const a=r.filter(x=>x.st!=="end"),b=r.filter(x=>x.st==="end");
   const none=`<div class="empty">条件に合うコラボはありません。絞り込みを変えてみてください。</div>`;
@@ -264,13 +280,16 @@ function render(){
   document.getElementById("ctPast").textContent=b.length+"件";
   document.getElementById("now").hidden=F==="end";
   document.getElementById("past").hidden=F==="on"||F==="soon";
-  try{localStorage.setItem("dc-f2",JSON.stringify({F,K,M}))}catch(e){}
+  try{localStorage.setItem("dc-f2",JSON.stringify({F,K,M,G}))}catch(e){}
 }
-const groups={fs:v=>F=v,ks:v=>K=v,ms:v=>M=v};
+const groups={fs:v=>F=v,ks:v=>K=v,ms:v=>M=v,gs:v=>G=v};
 function press(g,val){for(const b of document.querySelectorAll(`#${g} button`))b.setAttribute("aria-pressed",String(b.dataset.v===val))}
 for(const g in groups)document.getElementById(g).addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;groups[g](b.dataset.v);press(g,b.dataset.v);render()});
+document.addEventListener("click",e=>{const t=e.target.closest(".tg");if(!t)return;e.preventDefault();e.stopPropagation();const v=t.dataset.tg;
+  if([...document.querySelectorAll("#gs button")].some(b=>b.dataset.v===v)){G=v;press("gs",v);Q="";document.getElementById("q").value=""}else{Q=v;document.getElementById("q").value=v;G="all";press("gs","all")}
+  render();document.getElementById("q").scrollIntoView({block:"start",behavior:"smooth"})},true);
 document.getElementById("q").addEventListener("input",e=>{Q=e.target.value.trim();render()});
-try{const s=JSON.parse(localStorage.getItem("dc-f2")||"null");if(s){const ok=(g,v)=>[...document.querySelectorAll(`#${g} button`)].some(b=>b.dataset.v===v)?v:"all";F=ok("fs",s.F);K=ok("ks",s.K);M=ok("ms",s.M);press("fs",F);press("ks",K);press("ms",M)}}catch(e){}
+try{const s=JSON.parse(localStorage.getItem("dc-f2")||"null");if(s){const ok=(g,v)=>[...document.querySelectorAll(`#${g} button`)].some(b=>b.dataset.v===v)?v:"all";F=ok("fs",s.F);K=ok("ks",s.K);M=ok("ms",s.M);G=ok("gs",s.G);press("fs",F);press("ks",K);press("ms",M);press("gs",G)}}catch(e){}
 
 function start(data){
   AFF=data.aff||{};
@@ -324,7 +343,7 @@ function renderCat(){
 document.getElementById("catBody").addEventListener("click",e=>{if(e.target.closest(".more")){MORE=true;renderCat()}});
 document.getElementById("cs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;C=b.dataset.v;MORE=false;press("cs",C);renderCat()});
 function jump(){const id=location.hash.slice(1);if(!id.startsWith("c-"))return;let el=document.getElementById(id);
-  if(!el){F="all";K="all";M="all";Q="";document.getElementById("q").value="";press("fs","all");press("ks","all");press("ms","all");render();el=document.getElementById(id)}
+  if(!el){F="all";K="all";M="all";G="all";press("gs","all");Q="";document.getElementById("q").value="";press("fs","all");press("ks","all");press("ms","all");render();el=document.getElementById(id)}
   if(!el)return;if(el.tagName==="DETAILS")el.open=true;el.scrollIntoView({block:"start"});el.style.outline="3px solid var(--red)";setTimeout(()=>el.style.outline="",2000)}
 addEventListener("hashchange",jump);
 fetch("data.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(start)
