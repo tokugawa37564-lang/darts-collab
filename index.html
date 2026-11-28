@@ -88,13 +88,15 @@ h2 .ct{font-size:15px;color:var(--sub);font-weight:700;margin-left:8px}
 .shop div{border:1px solid var(--line);border-radius:12px;padding:14px}
 .shop b{display:block;margin-bottom:4px}
 .shop p{margin:0 0 10px;font-size:14px;color:var(--sub)}
-.yr{font-size:20px;font-weight:900;margin:18px 0 8px}
-.tl{list-style:none;margin:0;padding:0;border-left:2px solid var(--line);margin-left:6px}
-.tl li{position:relative;padding:0 0 14px 22px}
-.tl li::before{content:"";position:absolute;left:-7px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--sub)}
-.tl li.dl::before{border-color:var(--red)}.tl li.px::before{border-color:var(--green)}
-.tl .d{font-size:13px;color:var(--sub)}
-.tl b{display:block;font-size:16px}.tl b a{text-decoration:underline;text-underline-offset:3px}.tl b a:hover{color:var(--red)}.tlin{font-size:13px;color:var(--sub);display:inline-block;padding:6px 0;min-height:32px}
+.yr{border-top:1px solid var(--line)}.yr>summary{font-size:18px;font-weight:900;padding:12px 0;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center}.yr>summary::-webkit-details-marker{display:none}.yr>summary small{font-size:13px;font-weight:400;color:var(--sub)}.yr>summary::after{content:"＋";color:var(--sub)}.yr[open]>summary::after{content:"－"}
+.tl{list-style:none;margin:0 0 12px;padding:0}
+.tl li{border-bottom:1px dashed var(--line)}.tl li:last-child{border-bottom:0}
+.tl a{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:baseline;padding:9px 0;text-decoration:none;color:inherit;min-height:40px}
+.tl a:hover b{color:var(--red)}
+.tl .d{font-size:13px;color:var(--sub);font-variant-numeric:tabular-nums;min-width:2.6em}
+.tl b{font-size:15px;font-weight:700;line-height:1.4}
+.tl .mkb{display:inline-block;font-size:11px;font-weight:700;border-radius:4px;padding:1px 5px;margin-right:6px;vertical-align:1px;color:#fff;background:var(--sub)}
+.tl .mkb.dl{background:var(--red)}.tl .mkb.px{background:var(--green)}
 .note{font-size:13px;color:var(--sub)}
 .tbl{width:100%;border-collapse:collapse;font-size:15px}
 .tbl th{text-align:left;font-size:13px;color:var(--sub);font-weight:700;border-bottom:2px solid var(--line);padding:8px 10px}
@@ -236,12 +238,14 @@ const card=x=>{
     ${x.shops&&x.shops.length?`<div class="kind k-s"><h4><i></i>買えるお店</h4><div class="links">${x.shops.map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)} ↗</a>`).join("")}</div></div>`:""}
     <div class="links">${(x.l||[]).map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)} ↗</a>`).join("")}${shopQ?adLinks(shopQ):""}</div>`;
   return x.st==="end"?`<details class="card" id="c-${esc(x.id)}"><summary>${head}</summary><div class="in">${inner}</div></details>`:`<article class="card" id="c-${esc(x.id)}">${head}${inner}</article>`};
+const norm=s=>String(s).normalize("NFKC").toLowerCase().replace(/[\u30a1-\u30f6]/g,c=>String.fromCharCode(c.charCodeAt(0)-96)).replace(/[\s『』「」【】（）()・×]/g,"");
+const mkOf=x=>{const s=new Set(x.m.filter(m=>m!=="ダーツハイブ"));if(x.m.includes("ダーツハイブ")){const t=JSON.stringify(x);if(/PHOENicA|フェニックス/.test(t))s.add("PHOENIX");if(/ダーツライブ|DARTSLIVE/.test(t)||!s.size)s.add("DARTSLIVE")}return[...s]};
 const list=document.getElementById("list");
 function render(){
-  const q=Q.toLowerCase();
+  const q=norm(Q);
   const r=D.filter(x=>(F==="all"||(F==="on"?(x.st==="on"||x.st==="check"):x.st===F))
-    &&(K==="all"||(x[K]&&x[K].length))&&(M==="all"||x.m.includes(M))
-    &&(!q||[x.t,...(x.digital||[]),...(x.goods||[]),...(x.other||[]),...x.m.map(m=>(mk[m]||"")+m)].join(" ").toLowerCase().includes(q)))
+    &&(K==="all"||(x[K]&&x[K].length))&&(M==="all"||mkOf(x).includes(M))
+    &&(!q||norm([x.t,...(x.digital||[]),...(x.goods||[]),...(x.other||[]),...(x.pr||[]),x.kw||"",...x.m.map(m=>(mk[m]||"")+m)].join(" ")).includes(q)))
    .sort((a,b)=>order[a.st]-order[b.st]||(a.st==="end"?P(b.s)-P(a.s):P(a.s)-P(b.s)));
   const a=r.filter(x=>x.st!=="end"),b=r.filter(x=>x.st==="end");
   const none=`<div class="empty">条件に合うコラボはありません。絞り込みを変えてみてください。</div>`;
@@ -257,7 +261,7 @@ const groups={fs:v=>F=v,ks:v=>K=v,ms:v=>M=v};
 function press(g,val){for(const b of document.querySelectorAll(`#${g} button`))b.setAttribute("aria-pressed",String(b.dataset.v===val))}
 for(const g in groups)document.getElementById(g).addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;groups[g](b.dataset.v);press(g,b.dataset.v);render()});
 document.getElementById("q").addEventListener("input",e=>{Q=e.target.value.trim();render()});
-try{const s=JSON.parse(localStorage.getItem("dc-f2")||"null");if(s){F=s.F||"all";K=s.K||"all";M=s.M||"all";press("fs",F);press("ks",K);press("ms",M)}}catch(e){}
+try{const s=JSON.parse(localStorage.getItem("dc-f2")||"null");if(s){const ok=(g,v)=>[...document.querySelectorAll(`#${g} button`)].some(b=>b.dataset.v===v)?v:"all";F=ok("fs",s.F);K=ok("ks",s.K);M=ok("ms",s.M);press("fs",F);press("ks",K);press("ms",M)}}catch(e){}
 
 function start(data){
   AFF=data.aff||{};
@@ -276,7 +280,7 @@ function start(data){
   document.getElementById("shop").innerHTML=shop.map(s=>`<div><b>${esc(s.t)}</b><p>${esc(s.d)}</p><div class="links">${adLinks(s.q)}</div></div>`).join("");
   if(!shop.length)document.getElementById("shopSec").hidden=true;
   const ys={};D.forEach(x=>{const y=P(x.s).getFullYear();(ys[y]=ys[y]||[]).push(x)});
-  document.getElementById("tl").innerHTML=Object.keys(ys).sort((a,b)=>b-a).map(y=>`<div class="yr">${y}年</div><ol class="tl">${ys[y].sort((a,b)=>P(a.s)-P(b.s)).map(x=>`<li class="${x.m.includes("PHOENIX")?"px":"dl"}"><span class="d">${fmt(x.s)}${x.sApprox?"ごろ":""}・${x.m.map(m=>esc(mk[m]||m)).join("／")}</span><b>${x.l&&x.l[0]?`<a href="${esc(x.l[0][1])}" target="_blank" rel="noopener">${esc(x.t)} ↗</a>`:esc(x.t)}</b><a class="tlin" href="#c-${esc(x.id)}">このページの詳細へ</a></li>`).join("")}</ol>`).join("");
+  document.getElementById("tl").innerHTML=Object.keys(ys).sort((a,b)=>b-a).map((y,yi)=>`<details class="yr"${yi<2?" open":""}><summary>${y}年 <small>${ys[y].length}件</small></summary><ol class="tl">${ys[y].sort((a,b)=>P(b.s)-P(a.s)).map(x=>{const ms=mkOf(x);const d=new Date(P(x.s));return `<li><a href="#c-${esc(x.id)}"><span class="d">${d.getMonth()+1}/${d.getDate()}${x.sApprox?"頃":""}</span><b>${ms.map(m=>`<span class="mkb ${m==="PHOENIX"?"px":"dl"}">${m==="PHOENIX"?"PHX":"DL"}</span>`).join("")}${esc(x.t)}</b></a></li>`}).join("")}</ol></details>`).join("");
   document.getElementById("upd").textContent="最終更新："+(data.updated||"");
   setTimeout(jump,0);
   FDS=data.fundarts||[];SETS=data.sets||[];CARDS=data.cards||[];NOTE=data.note||"";

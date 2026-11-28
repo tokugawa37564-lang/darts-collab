@@ -523,7 +523,8 @@
      "ダーツハイブ",
      "https://www.dartshive.jp/html/page626.html"
     ]
-   ]
+   ],
+   "kw": "ディズニー Disney"
   },
   {
    "id": "wooah",
@@ -2614,7 +2615,8 @@
      "ダーツハイブ",
      "https://www.dartshive.jp/html/page756.html"
     ]
-   ]
+   ],
+   "kw": "ディズニー Disney"
   },
   {
    "id": "toystory",
@@ -2651,7 +2653,8 @@
      "エイリアン発売",
      "https://www.oricon.co.jp/pressrelease/2957110/"
     ]
-   ]
+   ],
+   "kw": "ディズニー ピクサー Disney Pixar"
   },
   {
    "id": "weather",
@@ -2814,7 +2817,8 @@
      "記事",
      "https://bestcalendar.jp/press/110197"
     ]
-   ]
+   ],
+   "kw": "ディズニー Disney"
   },
   {
    "id": "sauna2",
@@ -3068,6 +3072,111 @@
      "プレスリリース",
      "https://animeanime.jp/release/prtimes/20250814/243438.html"
     ]
+   ],
+   "kw": "ディズニー Disney"
+  },
+  {
+   "id": "pooh",
+   "t": "Disney Collection『くまのプーさん』ダーツライブカード",
+   "m": [
+    "ダーツハイブ"
+   ],
+   "s": "2026-06-16",
+   "e": null,
+   "state": "end",
+   "kw": "ディズニー Disney プーさん",
+   "digital": [
+    "カードごとにライブエフェクトとダーツライブテーマ（ダーツライブ3・2で使える）"
+   ],
+   "goods": [
+    "【予約販売】くまのプーさん[A]・[B]、ティガーの全3種。6月16日予約開始、6月26日発売"
+   ],
+   "pr": [
+    "ダーツライブカード 各2,970円（税込）"
+   ],
+   "l": [
+    [
+     "プレスリリース",
+     "https://prtimes.jp/main/html/rd/p/000000022.000031507.html"
+    ]
+   ],
+   "shops": [
+    [
+     "ダーツハイブ",
+     "https://www.dartshive.jp/html/page626.html"
+    ]
+   ]
+  },
+  {
+   "id": "hokugoto",
+   "t": "快活ダーツキャンペーン第9弾（北斗が如く）",
+   "m": [
+    "DARTSLIVE"
+   ],
+   "s": "2018-03-05T12:00",
+   "e": "2018-04-08T23:59",
+   "digital": [
+    "快活CLUB・コート・ダジュールのダーツライブ2で「北斗が如く」カウントアップとオンライン対戦",
+    "対戦の累計150ポイントでケンシロウのムービーテーマ、カウントアップの累計スコアでキャラクターのテーマ"
+   ],
+   "goods": [
+    "【ランキング】対戦ポイント上位300名に限定ダーツライブカード"
+   ],
+   "l": [
+    [
+     "快活CLUBのお知らせ",
+     "https://www.kaikatsu.jp/info/detail/dartscp-09.html"
+    ]
+   ],
+   "pr": [
+    "特典は無料（店舗の利用料・ゲーム代のみ）"
+   ]
+  },
+  {
+   "id": "doublebull",
+   "t": "ダーツ漫画『だぶるぶる-Double Bull-』コラボ",
+   "m": [
+    "DARTSLIVE"
+   ],
+   "s": "2022-07-14T10:00",
+   "e": "2022-08-15T06:00",
+   "digital": [
+    "ダーツライブ3に期間限定ゲーム「だぶるぶる501」。プレイでライブエフェクト",
+    "第1弾（7/14〜7/29）は津田みち、第2弾（7/29〜8/15）は多月琴海"
+   ],
+   "l": [
+    [
+     "プレスリリース",
+     "https://prtimes.jp/main/html/rd/p/000000050.000043246.html"
+    ]
+   ],
+   "pr": [
+    "特典は無料（ゲーム代のみ）"
+   ]
+  },
+  {
+   "id": "itf",
+   "t": "快活CLUB×フェニックス『Infini-T Force』（フェニックスダーツミッション第5弾）",
+   "m": [
+    "PHOENIX"
+   ],
+   "s": "2018-02-05T12:00",
+   "e": "2018-03-05T09:00",
+   "digital": [
+    "快活CLUB・コート・ダジュールのフェニックスでオンライン対戦。週ごとのポイントでキャラクターのアイテム",
+    "累計ポイントでLOW TON・HAT TRICK・WHITE HORSEなどのアワードとBULL EFFECT"
+   ],
+   "goods": [
+    "【ランキング】累計ポイント上位100名に限定PHOENicA"
+   ],
+   "l": [
+    [
+     "イベントページ",
+     "https://vs.phoenixdarts.com/jp/event/kaikatsu/itf"
+    ]
+   ],
+   "pr": [
+    "特典は無料（店舗の利用料・ゲーム代のみ）"
    ]
   }
  ],
@@ -4024,6 +4133,20 @@
    "price": "各2,970円",
    "when": "2025-08-28",
    "note": "8月21日予約開始。ライブエフェクト・ダーツライブテーマ付き"
+  },
+  {
+   "n": "Disney Collection くまのプーさん DARTSLIVE CARD（全3種）",
+   "c": "pooh",
+   "shop": "ダーツハイブ（予約商品）",
+   "price": "各2,970円",
+   "when": "2026-06-26",
+   "note": "6月16日予約開始",
+   "shops": [
+    [
+     "ダーツハイブ",
+     "https://www.dartshive.jp/html/page626.html"
+    ]
+   ]
   }
  ]
 }
