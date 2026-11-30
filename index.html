@@ -145,7 +145,7 @@ h2 .ct{font-size:15px;color:var(--sub);font-weight:700;margin-left:8px}
 .gx .gt span.now{color:var(--ink);font-weight:700}
 .glg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:var(--sub);margin-top:8px}
 .glg i{display:inline-block;width:12px;height:8px;border-radius:2px;margin-right:4px;vertical-align:0}
-.tdsum{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:-6px 0 16px;background:var(--chip)}.tdsum .sh{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline}.tdsum .sday{font-weight:900;font-size:15px}.tdsum .scnt{font-size:13px;color:var(--sub)}.tdsum .scnt b{color:var(--ink);font-size:15px}.tdsum em{display:inline-block;width:8px;height:8px;border-radius:50%;margin:0 4px 0 2px;vertical-align:1px}.tdsum em.dl,.tdsum .sc.dl i{background:var(--red)}.tdsum em.px,.tdsum .sc.px i{background:var(--green)}.tdsum .srow{margin-top:8px}.tdsum .sl{display:block;font-size:12.5px;font-weight:700;color:var(--sub);margin-bottom:4px}.tdsum .scs{display:flex;flex-wrap:wrap;gap:6px}.tdsum .sc{display:inline-flex;align-items:center;gap:6px;max-width:100%;border:1px solid var(--line);border-radius:999px;padding:4px 10px;background:var(--bg,transparent);text-decoration:none;color:var(--ink);font-size:13px;line-height:1.35}.tdsum .sc i{flex:none;width:8px;height:8px;border-radius:50%}.tdsum .sc b{font-weight:800;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}.tdsum .sc span{flex:none;color:var(--sub);font-size:12px}.tdsum .sc.hot{border-color:var(--red)}.tdsum .sc.hot span{color:var(--red);font-weight:700}.tdsum .shint{margin:8px 0 0;font-size:12px;color:var(--sub);line-height:1.5}.todo{margin-bottom:clamp(28px,4vw,44px)}
+.tdsum{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:16px 0 0;background:var(--chip)}.tdsum .sh{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline}.tdsum .sday{font-weight:900;font-size:15px}.tdsum .scnt{font-size:13px;color:var(--sub)}.tdsum .scnt b{color:var(--ink);font-size:15px}.tdsum em{display:inline-block;width:8px;height:8px;border-radius:50%;margin:0 4px 0 2px;vertical-align:1px}.tdsum em.dl,.tdsum .sc.dl i{background:var(--red)}.tdsum em.px,.tdsum .sc.px i{background:var(--green)}.tdsum .srow{margin-top:8px}.tdsum .sl{display:block;font-size:12.5px;font-weight:700;color:var(--sub);margin-bottom:4px}.tdsum .scs{display:flex;flex-wrap:wrap;gap:6px}.tdsum .sc{display:inline-flex;align-items:center;gap:6px;max-width:100%;border:1px solid var(--line);border-radius:999px;padding:4px 10px;background:var(--bg,transparent);text-decoration:none;color:var(--ink);font-size:13px;line-height:1.35}.tdsum .sc i{flex:none;width:8px;height:8px;border-radius:50%}.tdsum .sc b{font-weight:800;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}.tdsum .sc span{flex:none;color:var(--sub);font-size:12px}.tdsum .sc.hot{border-color:var(--red)}.tdsum .sc.hot span{color:var(--red);font-weight:700}.tdsum .shint{margin:8px 0 0;font-size:12px;color:var(--sub);line-height:1.5}.todo{margin-bottom:clamp(28px,4vw,44px)}
 .tdg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .tdc{border:1px solid var(--line);border-radius:14px;padding:14px 16px;border-top:5px solid var(--red)}.tdc.px{border-top-color:var(--green)}
 .tdc h3{margin:0 0 6px;font-size:17px;color:var(--ink);display:flex;align-items:center;gap:8px}.tdc h3 i{width:10px;height:10px;border-radius:50%;background:var(--red)}.tdc.px h3 i{background:var(--green)}
@@ -176,11 +176,12 @@ h2 .ct{font-size:15px;color:var(--sub);font-weight:700;margin-left:8px}
 <section class="band" id="sch" aria-labelledby="schH"><div class="wrap">
   <div class="todo">
     <h2 class="tdh">今やること</h2>
-    <div class="tdsum" id="tdSum"></div>
+    <p class="note" style="margin:-10px 0 14px">締め切りが近い順。名前を押すと詳しい情報へ。</p>
     <div class="tdg">
       <div class="tdc dl"><h3><i></i>ダーツライブ</h3><div id="tdDL"></div></div>
       <div class="tdc px"><h3><i></i>フェニックス</h3><div id="tdPX"></div></div>
     </div>
+    <div class="tdsum" id="tdSum"></div>
   </div>
   <h2 id="schH">スケジュール</h2>
   <div class="schg">
@@ -462,7 +463,7 @@ function todo(data){
    document.getElementById("tdSum").innerHTML=`<div class="sh"><span class="sday">${today} 現在</span><span class="scnt"><em class="dl"></em>ダーツライブ <b>${nDL}</b>件開催中　<em class="px"></em>フェニックス <b>${nPX}</b>件開催中</span></div>`+
      (dSoon.length?`<div class="srow"><span class="sl">⏰ もうすぐ締め切り</span><div class="scs">${dSoon.map(o=>chip(o,"dl")).join("")}</div></div>`:"")+
      (sSoon.length?`<div class="srow"><span class="sl">🔜 もうすぐ始まる</span><div class="scs">${sSoon.map(o=>chip(o,"st")).join("")}</div></div>`:"")+
-     `<p class="shint">下はカテゴリー別・締め切りが近い順。名前でコラボの詳細へ、「詳しく」で条件・動画・公式ページ。</p>`}
+     ``}
   document.getElementById("tdDL").innerHTML=out("ダーツライブ");
   document.getElementById("tdPX").innerHTML=out("フェニックス");
   document.querySelector(".tdg").onclick=e=>{const c=e.target.closest(".tclose");if(c){const d=c.closest("details");d.open=false;d.scrollIntoView({block:"nearest"});return}const b=e.target.closest(".tmore");if(!b)return;b.parentNode.querySelectorAll(".more2").forEach(l=>l.hidden=false);b.remove()};
