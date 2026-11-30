@@ -435,7 +435,7 @@ function todo(data){
     if(cur)x._ph=cur.t;
     const dl=cur?`<b>〜${md(cur.e)}</b>（あと${days(cur.E)}日）`:x.st==="soon"?`<b class="g">${md(x.s)}から</b>（あと${days(P(x.s))}日）`:x.e?`<b>〜${md(x.e)}</b>（あと${days(e)}日）`:`<b>発売中</b>`;
     return L.map(([k,l,t,h,dt,np,es,pt,r])=>({k,l,t,h,x,r:k==="nx"&&np?`${np.t||""}スタート`:r,p:k==="nx"?"":pt!=null?pt:(cur?cur.t:""),dl:np?`<b class="g">${md(np.s)}から</b>（あと${days(np.S)}日）`:dt?`<b>〜${md(es||x.sub.e)}</b>（あと${days(dt)}日）`:dl,o:np?+np.S:(x.st==="soon"?1e15:0)+ +(dt||e)}))};
-  const YK={pl:"プレイ特典",fd:"ファンダーツ",dc:"デジコン",gd:"商品"};
+  const YK={pl:["プレイ特典"],fd:["ファンダーツ"],dc:["デジコン"],gd:["グッズ特典","商品"]};
   const CATS=[["pl","🎮 プレイして貰う"],["fd","🎯 ファンダーツ"],["lt","🎁 応募・抽選"],["dl","⏰ 締め切り"],["dc","💿 デジコンを買う"],["gd","🛒 グッズを買う"],["nx","🔜 これから始まる弾"]];
   const cut=t=>t.length>70?t.slice(0,68)+"…":t;
   const fmtT=t=>{const i=t.indexOf("→");if(i<0)return `<b class="rw">${esc(t)}</b>`;return `<b class="rw">${esc(t.slice(i+1).trim())}</b><span class="cd">${esc(t.slice(0,i).trim())}</span>`};
@@ -445,7 +445,7 @@ function todo(data){
       const rwOf=t=>{const i=t.indexOf("→");return (i<0?t:t.slice(i+1)).trim()};
       const short2=t=>t.length>26?t.slice(0,25)+"…":t;
       const one=e=>`<span class="tdt">${fmtT(e.x.todo?e.t:cut(e.t))}</span>${e.h?`<span class="tdd" style="display:block;margin-top:3px">${e.h}</span>`:""}`;
-      return `<div class="td"><div class="tch">${h}<span>${es.length}件</span></div><ul>${gs.map(g=>`<li><details><summary><span class="sm1"><a class="tn" href="#c-${esc(g.x.id)}">${esc(nm(g.x))}${g.p?`（${esc(g.p)}）`:""}</a><span class="dl2">${g.dl}</span></span><ul class="sm2">${g.items.map(e=>`<li>${esc(e.r||short2(rwOf(e.t)))}</li>`).join("")}</ul><span class="tog">詳しく</span></summary><div class="tdx">${g.items.map(e=>`<div class="tdi2">${one(e)}</div>`).join("")}${(v=>v.length?`<div class="tyt"><div class="tyh">▶ 動画で見る</div>${ytv(v,2)}</div>`:"")((g.x.yt||[]).filter(v=>YK[g.k]&&YK[g.k]===v[2]))}${(o=>o?`<div class="tof">🔗 ${lnk(o[1],"公式ページ")}</div>`:"")(offOf(g.x))}<button type="button" class="tclose">閉じる ▴</button></div></details></li>`).join("")}</ul></div>`}).join("");
+      return `<div class="td"><div class="tch">${h}<span>${es.length}件</span></div><ul>${gs.map(g=>`<li><details><summary><span class="sm1"><a class="tn" href="#c-${esc(g.x.id)}">${esc(nm(g.x))}${g.p?`（${esc(g.p)}）`:""}</a><span class="dl2">${g.dl}</span></span><ul class="sm2">${g.items.map(e=>`<li>${esc(e.r||short2(rwOf(e.t)))}</li>`).join("")}</ul><span class="tog">詳しく</span></summary><div class="tdx">${g.items.map(e=>`<div class="tdi2">${one(e)}</div>`).join("")}${(v=>v.length?`<div class="tyt"><div class="tyh">▶ 動画で見る</div>${ytv(v,2)}</div>`:"")((g.x.yt||[]).filter(v=>YK[g.k]&&YK[g.k].includes(v[2])))}${(o=>o?`<div class="tof">🔗 ${lnk(o[1],"公式ページ")}</div>`:"")(offOf(g.x))}<button type="button" class="tclose">閉じる ▴</button></div></details></li>`).join("")}</ul></div>`}).join("");
     return r||`<p class="note">いま開催中でやることはありません。</p>`};
   document.getElementById("tdDL").innerHTML=out("ダーツライブ");
   document.getElementById("tdPX").innerHTML=out("フェニックス");
