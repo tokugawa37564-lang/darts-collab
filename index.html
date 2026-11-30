@@ -388,10 +388,10 @@ function schedule(data){
   for(let d=new Date(r0);d<=r1;d=new Date(+d+864e5)){if(d.getDay()===1&&pct(d)>4&&pct(d)<96)ax+=`<span style="left:${pct(d)}%">${d.getMonth()+1}/${d.getDate()}</span>`}
   ax+=`</div></div>`;
   const td=`<i class="gtd" style="left:${pct(now)}%"></i>`;
-  document.getElementById("gn").innerHTML=ax+rows.map(x=>{const a=pct(P(x.s)),b=x.e?pct(P(x.e)):100;
-    const tip=`${nm(x)}：${md(x.s)}${tm(x.s)?" "+tm(x.s):""}〜${x.e?md(x.e)+(tm(x.e)?" "+tm(x.e):""):""}`;
+  document.getElementById("gn").innerHTML=ax+rows.map(x=>{const xe=x.e?P(x.e):new Date(+P(x.s)+SALE_DAYS*864e5);const a=pct(P(x.s)),b=pct(xe);
+    const tip=`${nm(x)}：${md(x.s)}${tm(x.s)?" "+tm(x.s):""}〜${x.e?md(x.e)+(tm(x.e)?" "+tm(x.e):""):`${xe.getMonth()+1}/${xe.getDate()}ごろ（発売から1か月）`}`;
     const mk2=x.sub&&P(x.sub.e)>r0&&P(x.sub.e)<r1&&x.sub.e!==x.e?`<i class="gm" style="left:${pct(P(x.sub.e))}%" title="${esc(x.sub.t)}：${md(x.sub.e)}"></i>`:"";
-    const g=genreOf(x);used.add(g);return `<a class="gr" href="#c-${esc(x.id)}" title="${esc(tip)}"><span class="gl"><i style="background:${GCOL[g]}"></i>${esc(nm(x))}${x.st==="soon"?"<small>予告</small>":""}</span><div class="gt"><i class="gb ${x.st==="soon"?"soon":""} ${x.e?"":"open"}" style="left:${a}%;width:${Math.max(.8,b-a)}%;background-color:${GCOL[g]}"></i>${mk2}${td}</div></a>`}).join("");
+    const g=genreOf(x);used.add(g);return `<a class="gr" href="#c-${esc(x.id)}" title="${esc(tip)}"><span class="gl"><i style="background:${GCOL[g]}"></i>${esc(nm(x))}${x.st==="soon"?"<small>予告</small>":""}</span><div class="gt"><i class="gb ${x.st==="soon"?"soon":""} " style="left:${a}%;width:${Math.max(.8,b-a)}%;background-color:${GCOL[g]}"></i>${mk2}${td}</div></a>`}).join("");
   document.getElementById("glgC").innerHTML=Object.keys(GCOL).filter(g=>used.has(g)).map(g=>`<span><i class="cd" style="background:${GCOL[g]}"></i>${esc(g)}</span>`).join("");
 }
 let FDS=[],SETS=[],CARDS=[],NOTE="",C="dc";
