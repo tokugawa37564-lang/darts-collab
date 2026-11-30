@@ -398,9 +398,9 @@ function todo(data){
   const chip=(k,l)=>`<span class="fl"><b class="f-${k}">${l}</b></span>`;
   const isX=u=>/(?:x|twitter)\.com\/[^/]+\/status\//.test(u);
   const lnk=(u,t)=>`<a href="${esc(u)}" target="_blank" rel="noopener">${t} ↗</a>`;
-  const xOf=x=>{const a=(x.xl||[]).map(r=>r[1]);(x.l||[]).forEach(r=>{if(isX(r[1])&&!a.includes(r[1]))a.push(r[1])});return a[0]};
+  const xOf=x=>((x.xl||[])[0]||[])[1];
   const offOf=x=>(x.l||[]).find(r=>!isX(r[1]));
-  const lotLink=(x,t)=>{const o=offOf(x),u=xOf(x);const sns=/フォロー|リポスト|SNS|ハッシュタグ|#/.test(t||"");if(u&&(sns||!o))return lnk(u,sns?"𝕏 応募の投稿":"𝕏 公式の投稿");return o?lnk(o[1],"公式ページ"):""};
+  const lotLink=(x,t)=>{const o=offOf(x),u=xOf(x);const sns=/フォロー|リポスト|SNS/.test(t||"");if(u&&sns)return lnk(u,"𝕏 応募の投稿");if(o)return lnk(o[1],"公式ページ");const xa=(x.l||[]).find(r=>isX(r[1]));return xa?lnk(xa[1],"𝕏 公式の投稿"):""};
   const FD={};(data.fundarts||[]).forEach(f=>{if(f.c)(FD[f.c]=FD[f.c]||[]).push(f)});
   const end=x=>x.e?P(x.e):new Date(+P(x.s)+SALE_DAYS*864e5);
   const soonLim=new Date(+now+7*864e5);
