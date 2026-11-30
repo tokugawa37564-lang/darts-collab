@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-30",
  "aff": {
   "amazon": "",
   "rakuten": "",
@@ -602,7 +602,7 @@
    "s": "2025-11-11T12:00",
    "e": "2025-12-16T12:00",
    "digital": [
-    "イベントCOUNT-UPのプレイ回数に応じてデジタルアイテム"
+    "イベントCOUNT-UPのプレイ回数に応じてデジタルアイテム：3回でSCREEN、5回でBULL EFFECT＆SOUND、10回でTRIPLE EFFECT＆SOUND、30回でAWARDセット（6種）。有効30日"
    ],
    "goods": [
     "30回プレイで、デジコン付きPHOENicA「WOOAH」がもれなくもらえた"
@@ -611,6 +611,10 @@
     [
      "公式X",
      "https://x.com/PhoenixdartsJP/status/1983096497622397232"
+    ],
+    [
+     "お知らせ",
+     "https://vs.phoenixdarts.com/jp/news/news_view?num=13508&categorycode=5"
     ]
    ],
    "pr": [
@@ -618,7 +622,8 @@
    ],
    "tg": [
     "ダーツ"
-   ]
+   ],
+   "mq": "WOOAH"
   },
   {
    "id": "pgacha",
@@ -2979,8 +2984,16 @@
    ],
    "shops": [
     [
-     "ダーツハイブ",
-     "https://www.dartshive.jp/html/page756.html"
+     "ダーツハイブ（ベイマックス[A]）",
+     "https://www.dartshive.jp/shopdetail/000000059142"
+    ],
+    [
+     "ダーツハイブ（ベイマックス[B]）",
+     "https://www.dartshive.jp/shopdetail/000000059143"
+    ],
+    [
+     "ダーツハイブ（ベイマックス[C]）",
+     "https://www.dartshive.jp/shopdetail/000000059144"
     ]
    ],
    "kw": "ディズニー Disney",
@@ -4058,6 +4071,151 @@
     "ダーツ",
     "ずんだもん"
    ]
+  },
+  {
+   "id": "girls812",
+   "t": "812ガールズプロジェクト（イラスト：ちひろ綺華）×ダーツハイブ コミックマーケット102",
+   "m": [
+    "ダーツハイブ"
+   ],
+   "s": "2023-08-12T10:30",
+   "e": "2023-08-13T16:00",
+   "goods": [
+    "【会場限定】コミックマーケット102のダーツハイブ企業ブース（東京ビッグサイト西3・4ホール No.1325）で、ちひろ綺華さん描き下ろしの「812ガールズプロジェクト」グッズ（ダーツライブカード全2種、アクリルキーホルダー、薄い本など）を販売"
+   ],
+   "other": [
+    "お買い上げ金額に応じてノベルティがもらえる「ダーツチャレンジ」を実施"
+   ],
+   "pr": [
+    "812ガールズ ダーツライブカード 各2,200円（税込）",
+    "ダーツハイブの薄い本（ダーツ解説） 1,650円（税込）"
+   ],
+   "l": [
+    [
+     "プレスリリース",
+     "https://www.dartslive.co.jp/news/20230802/"
+    ]
+   ],
+   "tg": [
+    "イラスト・クリエイター",
+    "ダーツ"
+   ],
+   "mq": "812ガールズ",
+   "kw": "ちひろ綺華 812 GIRLS コミケ"
+  },
+  {
+   "id": "qwer",
+   "t": "QWER コラボ イベントCOUNT-UPキャンペーン",
+   "m": [
+    "PHOENIX"
+   ],
+   "s": "2026-11-04T12:00",
+   "e": "2026-12-03T12:00",
+   "digital": [
+    "QWERイベントCOUNT-UPを1回・5回プレイで限定QWERアイテムが必ずもらえる（マシン別）",
+    "VSXならゲーム終了後にQWERフォトフレームで撮影できる"
+   ],
+   "goods": [
+    "【抽選】10回プレイした人から100名に「QWER PHOENicA」"
+   ],
+   "pr": [
+    "イベントの特典は無料（ゲーム代のみ）。カードは抽選"
+   ],
+   "l": [
+    [
+     "公式X",
+     "https://x.com/PhoenixdartsJP/status/2113201315866345737"
+    ]
+   ],
+   "tg": [
+    "スポーツ・人物",
+    "QWER"
+   ],
+   "kw": "K-POP"
+  },
+  {
+   "id": "wooah301",
+   "t": "WOOAH 301 プレイミッション",
+   "m": [
+    "PHOENIX"
+   ],
+   "s": "2025-08-26",
+   "e": "2025-09-25",
+   "digital": [],
+   "goods": [
+    "【抽選】301を30回プレイするごとに抽選1回（最大6回）。限定のWOOAH スペシャルPHOENicAが当たった（当選者は2025年9月28日23:59までに送り先を登録、10月上旬発送）"
+   ],
+   "pr": [
+    "参加は無料（ゲーム代のみ）。カードは抽選"
+   ],
+   "l": [
+    [
+     "お知らせ",
+     "https://vs.phoenixdarts.com/jp/news/news_view?num=13288&categorycode=5"
+    ]
+   ],
+   "tg": [
+    "ダーツ"
+   ],
+   "mq": "WOOAH",
+   "kw": "K-POP"
+  },
+  {
+   "id": "pbrands25",
+   "t": "PERFECT BRANDS イベントCOUNT-UP（2025年）",
+   "m": [
+    "PHOENIX"
+   ],
+   "s": "2025-07-29",
+   "e": "2025-08-26",
+   "digital": [
+    "PERFECT BRANDS モードのCOUNT-UP。上半期1位のブランド（TRiNiDAD・L-style・GOOD STANDARD DESIGN）の画面が登場"
+   ],
+   "goods": [
+    "【ランキング】プレイ回数上位30名にブランド企業限定PHOENicA",
+    "【抽選】30回プレイした人から20名にPERFECTオリジナルグッズ"
+   ],
+   "pr": [
+    "参加は無料（ゲーム代のみ）"
+   ],
+   "l": [
+    [
+     "特設ページ",
+     "https://vs.phoenixdarts.com/jp/event/perfectbrands2507"
+    ]
+   ],
+   "tg": [
+    "ダーツ"
+   ],
+   "kw": "PERFECT TRiNiDAD L-style"
+  },
+  {
+   "id": "appledrop25",
+   "t": "「APPLE DROP」クリスマスキャンペーン（2025年）",
+   "m": [
+    "PHOENIX"
+   ],
+   "s": "2025-12-11T12:00",
+   "e": "2025-12-26T12:00",
+   "digital": [
+    "FUNZONEのAPPLE DROPがクリスマスバージョンに。累計1,000ポイントでAPPLE DROP Xmas アイテムセット（SCREEN＆BULL EFFECT、30日間）"
+   ],
+   "goods": [
+    "【ランキング】11の店舗グループ別ランキング上位3名にPHOENIXDARTS 20周年記念グッズ"
+   ],
+   "pr": [
+    "参加は無料（ゲーム代のみ）"
+   ],
+   "l": [
+    [
+     "お知らせ",
+     "https://vs.phoenixdarts.com/jp/news/news_view?num=13663&categorycode=5"
+    ]
+   ],
+   "tg": [
+    "ダーツ"
+   ],
+   "mq": "フェニックスダーツ"
   }
  ],
  "note": "ファンダーツは、ダーツライブ3の画面に表示する3Dのデジタルコンテンツです。",
@@ -4274,6 +4432,17 @@
    "when": "2027-01-30",
    "u": "https://www.dartslive.com/superdarts/ja/news/2026-1119.html",
    "until": "2027年1月30日・31日（来場日）"
+  },
+  {
+   "n": "ダーツの日 ファンダーツ（2024年・5種からランダムで1つ）",
+   "c": null,
+   "how": "11/1（金）11:00〜11/12（火）6:30にダーツライブ3・ダーツライブ2でカードログインかQRログインして好きなゲームを1回プレイ（ダーツライブHomeは対象外）",
+   "num": "条件達成で全員（コピー可能）",
+   "when": "2024-11-01",
+   "until": "2024年11月12日（火）6:30まで",
+   "give": "11月14日（木）12:00以降に付与（配布済み）",
+   "u": "https://www.dartslive.com/jp/event/darts-111/index.html",
+   "x": "https://x.com/DARTSLIVE/status/1852260749353325013"
   }
  ],
  "sets": [
@@ -4925,8 +5094,16 @@
    "note": "11月18日予約開始",
    "shops": [
     [
-     "ダーツハイブ",
-     "https://www.dartshive.jp/html/page756.html"
+     "ダーツハイブ（ベイマックス[A]）",
+     "https://www.dartshive.jp/shopdetail/000000059142"
+    ],
+    [
+     "ダーツハイブ（ベイマックス[B]）",
+     "https://www.dartshive.jp/shopdetail/000000059143"
+    ],
+    [
+     "ダーツハイブ（ベイマックス[C]）",
+     "https://www.dartshive.jp/shopdetail/000000059144"
     ]
    ]
   },
@@ -5031,6 +5208,15 @@
      "https://www.dartshive.jp/html/page626.html"
     ]
    ]
+  },
+  {
+   "n": "812ガールズ ダーツライブカード（全2種）",
+   "c": "girls812",
+   "shop": "ダーツハイブ（コミックマーケット102 会場限定）",
+   "shops": [],
+   "price": "各2,200円",
+   "when": "2023-08-12",
+   "note": "イラスト：ちひろ綺華"
   }
  ]
 }
