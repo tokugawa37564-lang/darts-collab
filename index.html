@@ -122,7 +122,7 @@ h2 .ct{font-size:15px;color:var(--sub);font-weight:700;margin-left:8px}
 .kd a{display:grid;grid-template-columns:5.6em auto minmax(0,1fr);gap:8px;align-items:baseline;padding:7px 0;text-decoration:none;font-size:14px;min-height:36px}
 .kd .d{font-variant-numeric:tabular-nums;font-weight:700}.kd .d small{display:block;font-weight:400;color:var(--sub);font-size:12px}
 .kd .ev{font-size:11px;font-weight:700;border-radius:4px;padding:1px 6px;white-space:nowrap;color:#fff}
-.ev.s{background:var(--green)}.ev.e{background:var(--red)}.ev.d{background:#f2b31b;color:#1a1400}.ev.r{background:#2f6fde}
+.ev.s{background:var(--ink);color:var(--bg)}.ev.e{background:var(--chip);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}.ev.d{background:#f2b31b;color:#1a1400}.ev.r{background:#2f6fde}
 .kd b{font-weight:700;line-height:1.4}.cdot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:0}
 .gn{position:relative}
 .gr{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:10px;align-items:center;min-height:30px;text-decoration:none}
@@ -364,8 +364,8 @@ function start(data){
   FDS=data.fundarts||[];SETS=data.sets||[];CARDS=data.cards||[];NOTE=data.note||"";
   renderCat();
 }
-const GCOL={"アニメ":"#e5484d","ゲーム":"#3e63dd","キャラクター":"#e93d82","映画":"#8e4ec6","VTuber":"#0797b9","特撮":"#a0663a","お店":"#f76b15","パチスロ":"#c79a00","食べ物・飲み物":"#30a46c","スポーツ・人物":"#12a594","イラスト・クリエイター":"#c2298a","ダーツ":"#687076"};
-const genreOf=x=>(x.tg||[]).find(t=>GEN.includes(t))||"ダーツ";
+const GCOL={"ダーツライブ":"#d3202c","フェニックス":"#12804a"};
+const genreOf=x=>{const m=mkOf(x);return m.includes("DARTSLIVE")||!m.includes("PHOENIX")?"ダーツライブ":"フェニックス"};
 function schedule(data){
   const md=s=>{const d=P(s);return `${d.getMonth()+1}/${d.getDate()}(${"日月火水木金土"[d.getDay()]})`};
   const tm=s=>s.length>10?s.slice(11,16).replace(/^0/,""):"";
@@ -392,7 +392,7 @@ function schedule(data){
     const tip=`${nm(x)}：${md(x.s)}${tm(x.s)?" "+tm(x.s):""}〜${x.e?md(x.e)+(tm(x.e)?" "+tm(x.e):""):""}`;
     const mk2=x.sub&&P(x.sub.e)>r0&&P(x.sub.e)<r1&&x.sub.e!==x.e?`<i class="gm" style="left:${pct(P(x.sub.e))}%" title="${esc(x.sub.t)}：${md(x.sub.e)}"></i>`:"";
     const g=genreOf(x);used.add(g);return `<a class="gr" href="#c-${esc(x.id)}" title="${esc(tip)}"><span class="gl"><i style="background:${GCOL[g]}"></i>${esc(nm(x))}${x.st==="soon"?"<small>予告</small>":""}</span><div class="gt"><i class="gb ${x.st==="soon"?"soon":""} ${x.e?"":"open"}" style="left:${a}%;width:${Math.max(.8,b-a)}%;background-color:${GCOL[g]}"></i>${mk2}${td}</div></a>`}).join("");
-  document.getElementById("glgC").innerHTML=GEN.filter(g=>used.has(g)).map(g=>`<span><i class="cd" style="background:${GCOL[g]}"></i>${esc(g)}</span>`).join("");
+  document.getElementById("glgC").innerHTML=Object.keys(GCOL).filter(g=>used.has(g)).map(g=>`<span><i class="cd" style="background:${GCOL[g]}"></i>${esc(g)}</span>`).join("");
 }
 let FDS=[],SETS=[],CARDS=[],NOTE="",C="dc";
 const byId=id=>D.find(x=>x.id===id);
@@ -424,7 +424,7 @@ document.getElementById("catBody").addEventListener("click",e=>{if(e.target.clos
 document.getElementById("cs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;C=b.dataset.v;MORE=false;press("cs",C);renderCat()});
 function jump(){const id=location.hash.slice(1);if(!id.startsWith("c-"))return;let el=document.getElementById(id);
   if(!el){F="all";K="all";M="all";G="all";press("gs","all");Q="";document.getElementById("q").value="";press("fs","all");press("ks","all");press("ms","all");render();el=document.getElementById(id)}
-  if(!el)return;if(el.tagName==="DETAILS")el.open=true;el.scrollIntoView({block:"start"});el.style.outline="3px solid var(--red)";setTimeout(()=>el.style.outline="",2000)}
+  if(!el)return;if(el.tagName==="DETAILS")el.open=true;el.scrollIntoView({block:"start"});const br=document.querySelector(".bar");if(br&&getComputedStyle(br).position==="sticky")scrollBy(0,-(br.offsetHeight+12));el.style.outline="3px solid var(--red)";setTimeout(()=>el.style.outline="",2000)}
 addEventListener("hashchange",jump);
 fetch("data.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(start)
  .catch(()=>{document.getElementById("next").textContent="データを読み込めませんでした。少し時間をおいて開き直してください。"});
