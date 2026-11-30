@@ -415,7 +415,7 @@ function todo(data){
     const e=end(x);
     const dl=x.st==="soon"?`<b class="g">${md(x.s)} 開始</b>（あと${days(P(x.s))}日）`:`<b>${md(x.e||e.toISOString().slice(0,10))}${x.e?"まで":"ごろまで（発売から1か月）"}</b>（あと${days(e)}日）`;
     return L.map(([k,l,t,h,dt])=>({k,l,t,h,x,dl:dt?`<b>${md(x.sub.e)}まで</b>（あと${days(dt)}日）`:dl,o:(x.st==="soon"?1e15:0)+ +(dt||e)}))};
-  const CATS=[["pl","🎮 遊んでもらう"],["fd","🎯 ファンダーツ"],["lt","🎁 応募・抽選"],["dl","⏰ 締め切り"],["dc","💿 デジコンを買う"],["gd","🛒 グッズを買う"]];
+  const CATS=[["pl","🎮 遊んで貰う"],["fd","🎯 ファンダーツ"],["lt","🎁 応募・抽選"],["dl","⏰ 締め切り"],["dc","💿 デジコンを買う"],["gd","🛒 グッズを買う"]];
   const cut=t=>t.length>70?t.slice(0,68)+"…":t;
   const out=m=>{const all=list.filter(x=>genreOf(x)===m).flatMap(row);
     const r=CATS.map(([k,h])=>{const es=all.filter(e=>e.k===k).sort((a,b)=>a.o-b.o);if(!es.length)return "";
