@@ -1555,6 +1555,12 @@
    "tg": [
     "アニメ",
     "物語シリーズ"
+   ],
+   "shops": [
+    [
+     "ダーツハイブ（ダーツセット 忍野忍ver.）",
+     "https://www.dartshive.jp/shopdetail/000000044433/"
+    ]
    ]
   },
   {
@@ -1947,6 +1953,18 @@
     [
      "マキシム",
      "https://www.maximnet.co.jp/shopdetail/000000018084/"
+    ],
+    [
+     "ダーツハイブ（Winter typeB）",
+     "https://www.dartshive.jp/shopdetail/000000047068/"
+    ],
+    [
+     "ダーツハイブ（Winter typeE）",
+     "https://www.dartshive.jp/shopdetail/000000047514/"
+    ],
+    [
+     "ダーツハイブ（Winter typeF）",
+     "https://www.dartshive.jp/shopdetail/000000047515/"
     ]
    ],
    "l": [
@@ -3081,6 +3099,12 @@
    ],
    "tg": [
     "VTuber"
+   ],
+   "shops": [
+    [
+     "ダーツハイブ",
+     "https://www.dartshive.jp/shopdetail/000000054169/"
+    ]
    ]
   },
   {
@@ -3235,6 +3259,12 @@
    "tg": [
     "キャラクター",
     "ディズニー"
+   ],
+   "shops": [
+    [
+     "ダーツハイブ（ミッキーマウス）",
+     "https://www.dartshive.jp/shopdetail/000000054279/"
+    ]
    ]
   },
   {
@@ -3267,6 +3297,10 @@
     [
      "ダーツハイブ",
      "https://www.dartshive.jp/shopdetail/000000052073/"
+    ],
+    [
+     "ダーツハイブ（カード「サウニャーとダーツ」）",
+     "https://www.dartshive.jp/shopdetail/000000052074/"
     ]
    ],
    "tg": [
@@ -3409,6 +3443,12 @@
    ],
    "tg": [
     "スポーツ・人物"
+   ],
+   "shops": [
+    [
+     "ダーツハイブ",
+     "https://www.dartshive.jp/shopdetail/000000036818/"
+    ]
    ]
   },
   {
@@ -4792,7 +4832,13 @@
    "shop": "ダーツハイブ",
    "price": "各15,400円",
    "when": "2024-10-25",
-   "note": "ダーツライブカード同梱"
+   "note": "ダーツライブカード同梱",
+   "shops": [
+    [
+     "ダーツハイブ（ダーツセット 忍野忍ver.）",
+     "https://www.dartshive.jp/shopdetail/000000044433/"
+    ]
+   ]
   },
   {
    "n": "ホロライブ ダーツセット（ときのそら・兎田ぺこら・宝鐘マリン）",
@@ -4982,7 +5028,12 @@
    "price": "18,700円",
    "when": "2026-02-25",
    "note": "店舗購入でA2ポスター",
-   "shops": []
+   "shops": [
+    [
+     "ダーツハイブ",
+     "https://www.dartshive.jp/shopdetail/000000054169/"
+    ]
+   ]
   },
   {
    "n": "キングダム ダーツセット",
@@ -5036,7 +5087,12 @@
    "price": "各4,620円",
    "when": "2026-02-25",
    "note": "2月18日予約開始",
-   "shops": []
+   "shops": [
+    [
+     "ダーツハイブ（ミッキーマウス）",
+     "https://www.dartshive.jp/shopdetail/000000054279/"
+    ]
+   ]
   },
   {
    "n": "The Brow Beat コラボダーツセット",
@@ -5045,7 +5101,12 @@
    "price": "5,980円",
    "when": "2023-02-14",
    "note": "2月3日予約開始",
-   "shops": []
+   "shops": [
+    [
+     "ダーツハイブ",
+     "https://www.dartshive.jp/shopdetail/000000036818/"
+    ]
+   ]
   }
  ],
  "cards": [
@@ -5155,7 +5216,20 @@
    "price": "各1,320円",
    "when": "2025-02-03",
    "note": "店舗予約開始日",
-   "shops": []
+   "shops": [
+    [
+     "ダーツハイブ（Winter typeB）",
+     "https://www.dartshive.jp/shopdetail/000000047068/"
+    ],
+    [
+     "ダーツハイブ（Winter typeE）",
+     "https://www.dartshive.jp/shopdetail/000000047514/"
+    ],
+    [
+     "ダーツハイブ（Winter typeF）",
+     "https://www.dartshive.jp/shopdetail/000000047515/"
+    ]
+   ]
   },
   {
    "n": "ミニオン DARTSLIVE CARD（全5種）",
@@ -5274,7 +5348,12 @@
    "price": "各2,970円",
    "when": "2025-10-02",
    "note": "",
-   "shops": []
+   "shops": [
+    [
+     "ダーツハイブ（カード「サウニャーとダーツ」）",
+     "https://www.dartshive.jp/shopdetail/000000052074/"
+    ]
+   ]
   },
   {
    "n": "ぼのぼの ダーツライブカード（3種＋店舗限定1種）",
@@ -5283,7 +5362,12 @@
    "price": "各2,970円",
    "when": "2025-09-30",
    "note": "9月9日予約開始",
-   "shops": []
+   "shops": [
+    [
+     "ダーツハイブ（カード「ぼのぼのとダーツのこと」）",
+     "https://www.dartshive.jp/shopdetail/000000051924/"
+    ]
+   ]
   },
   {
    "n": "長州力 ダーツライブカード（4種）",
@@ -5302,7 +5386,12 @@
    "price": "各2,200円",
    "when": "2024-11-27",
    "note": "",
-   "shops": []
+   "shops": [
+    [
+     "ダーツハイブ（カード「ちょこん」）",
+     "https://www.dartshive.jp/shopdetail/000000046418/"
+    ]
+   ]
   },
   {
    "n": "アイドルマスター ミリオンライブ！ ダーツライブカード（5種）",
