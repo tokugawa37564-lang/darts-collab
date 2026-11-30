@@ -160,6 +160,7 @@ h3{font-size:19px;margin:8px 0 4px;line-height:1.4}.when{color:var(--sub);font-s
 footer{border-top:1px solid var(--line);padding:24px max(5vw,16px);font-size:13px;color:var(--sub);max-width:860px;margin:0 auto}"""
 
 GA = """<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1091838407476257" crossorigin="anonymous"></script>
+<script>try{var q=location.search;if(/[?&]notrack=1/.test(q))localStorage.setItem('notrack','1');if(/[?&]notrack=0/.test(q))localStorage.removeItem('notrack');if(localStorage.getItem('notrack')==='1')window['ga-disable-G-WKXVBQMM8J']=true}catch(e){}</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-WKXVBQMM8J"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-WKXVBQMM8J');</script>"""
 
