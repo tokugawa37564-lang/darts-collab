@@ -129,9 +129,9 @@ h2 .ct{font-size:15px;color:var(--sub);font-weight:700;margin-left:8px}
 .gr:hover .gl{color:var(--red)}
 .gl{font-size:13px;font-weight:700;min-width:0}.gl .gn1{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .fl{display:flex;flex-wrap:wrap;gap:3px;margin-top:3px}.fl b{font-size:10.5px;font-weight:700;line-height:1;padding:3px 5px;border-radius:4px;white-space:nowrap}
-.f-fd{background:#fde7c7;color:#7a4300}.f-lt{background:#fbe0ec;color:#8a1748}.f-dc{background:#dde8fd;color:#1b3f9a}.f-gd{background:#dcf3e4;color:#14612f}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .f-fd{background:#4a3210;color:#ffd79a}:root:not([data-theme=light]) .f-lt{background:#4a1c30;color:#ffb3d1}:root:not([data-theme=light]) .f-dc{background:#1c2b4f;color:#b3c9ff}:root:not([data-theme=light]) .f-gd{background:#173a24;color:#a8e6bd}}
-:root[data-theme=dark] .f-fd{background:#4a3210;color:#ffd79a}:root[data-theme=dark] .f-lt{background:#4a1c30;color:#ffb3d1}:root[data-theme=dark] .f-dc{background:#1c2b4f;color:#b3c9ff}:root[data-theme=dark] .f-gd{background:#173a24;color:#a8e6bd}
+.f-fd{background:#fde7c7;color:#7a4300}.f-pl{background:#ece3fb;color:#5326a0}.f-lt{background:#fbe0ec;color:#8a1748}.f-dc{background:#dde8fd;color:#1b3f9a}.f-gd{background:#dcf3e4;color:#14612f}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .f-fd{background:#4a3210;color:#ffd79a}:root:not([data-theme=light]) .f-pl{background:#33224f;color:#d6c2ff}:root:not([data-theme=light]) .f-lt{background:#4a1c30;color:#ffb3d1}:root:not([data-theme=light]) .f-dc{background:#1c2b4f;color:#b3c9ff}:root:not([data-theme=light]) .f-gd{background:#173a24;color:#a8e6bd}}
+:root[data-theme=dark] .f-fd{background:#4a3210;color:#ffd79a}:root[data-theme=dark] .f-pl{background:#33224f;color:#d6c2ff}:root[data-theme=dark] .f-lt{background:#4a1c30;color:#ffb3d1}:root[data-theme=dark] .f-dc{background:#1c2b4f;color:#b3c9ff}:root[data-theme=dark] .f-gd{background:#173a24;color:#a8e6bd}
 .gl i,.glg .cd{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:0}
 .gl small{font-weight:400;color:var(--sub);font-size:11px;margin-left:4px}
 .gt{position:relative;height:16px;background:var(--chip);border-radius:4px}
@@ -375,7 +375,8 @@ function schedule(data){
   const FDc=new Set((data.fundarts||[]).map(f=>f.c).filter(Boolean)),SC=new Set([...(data.sets||[]),...(data.cards||[])].map(f=>f.c).filter(Boolean));
   const feats=x=>{const dg=(x.digital||[]).join(" "),gd=x.goods||[],pr=(x.pr||[]).join(" ");const f=[];
     if(FDc.has(x.id)||/ファンダーツ/.test(dg))f.push(["fd","🎯ファンダーツ"]);
-    if(gd.some(t=>/【抽選】|【ランキング】|抽選|プレゼント/.test(t)&&!/^【(予約)?販売】|^【受注販売】/.test(t)))f.push(["lt","🎁抽選グッズ"]);
+    if((x.digital||[]).some(t=>/もらえ|プレゼント|獲得|特典|プレイ|累計|ポイント|シリアル|無料|0Coin/.test(t)&&!/販売|再販|各\d|ファンダーツ|付属|カードに|カードごと/.test(t)))f.push(["pl","🎮プレイでもらえる"]);
+    if(gd.some(t=>/【抽選】|【ランキング】|抽選/.test(t)&&!/^【(予約)?販売】|^【受注販売】/.test(t)))f.push(["lt","🎁抽選グッズ"]);
     if(/販売|再販|Coin|コイン/.test(dg)||/Coin|デジコン|デジタルコンテンツ/.test(pr))f.push(["dc","💿デジコン販売"]);
     if(SC.has(x.id)||(x.shops||[]).length||gd.some(t=>/^【(予約販売|受注販売|販売|会場販売|会場先行販売|店舗販売)】|発売|販売中/.test(t)))f.push(["gd","🛒グッズ販売"]);
     return f.length?`<span class="fl">${f.map(([k,l])=>`<b class="f-${k}">${l}</b>`).join("")}</span>`:""};
