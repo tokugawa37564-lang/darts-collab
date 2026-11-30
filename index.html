@@ -367,6 +367,9 @@ function a8dh(){if(!AFF.dartshive_a8mat||!A8OK)return;if(!A8T){A8T=true;const i=
 new MutationObserver(a8dh).observe(document.body,{childList:true,subtree:true});
 function start(data){
   AFF=data.aff||{};
+  const SR=u=>/dartshive\.jp/.test(u)?0:/rakuten\.co\.jp|rakuten\.com/.test(u)?1:2;
+  const sortShops=o=>{if(o&&o.shops&&o.shops.length>1)o.shops=o.shops.map((r,i)=>[r,i]).sort((a,b)=>SR(a[0][1])-SR(b[0][1])||a[1]-b[1]).map(r=>r[0])};
+  (data.items||[]).forEach(sortShops);(data.sets||[]).forEach(sortShops);(data.cards||[]).forEach(sortShops);
   D=(data.items||[]).map(x=>({...x,st:stateOf(x)}));
   render();a8dh();
   document.getElementById("nOn").textContent=D.filter(x=>x.st==="on"||x.st==="check").length;
