@@ -174,6 +174,12 @@
    "mq": [
     "ソニック",
     "ぷよぷよ"
+   ],
+   "xl": [
+    [
+     "ダーツライブ公式X（キャンペーン開始の投稿）",
+     "https://x.com/DARTSLIVE/status/2120713363265380580"
+    ]
    ]
   },
   {
@@ -2359,6 +2365,12 @@
     "特撮",
     "お店",
     "ゴジラ"
+   ],
+   "xl": [
+    [
+     "快活CLUB公式X（コラボ・SNSキャンペーン開始の投稿）",
+     "https://x.com/kaikatsuclub_jp/status/2110203957108961718"
+    ]
    ]
   },
   {
@@ -4191,7 +4203,13 @@
     "スポーツ・人物",
     "QWER"
    ],
-   "kw": "K-POP"
+   "kw": "K-POP",
+   "xl": [
+    [
+     "フェニックスダーツ公式X（抽選の投稿）",
+     "https://x.com/PhoenixdartsJP/status/2113201315866345737"
+    ]
+   ]
   },
   {
    "id": "wooah301",
@@ -4384,7 +4402,8 @@
    "when": "2026-11-12",
    "u": "https://www.dartslive.com/jp/campaign/sonic_puyopuyo/",
    "until": "2026年12月14日（月）まで（コラボのプレイ期間）",
-   "give": "12月中旬に配布予定"
+   "give": "12月中旬に配布予定",
+   "x": "https://x.com/DARTSLIVE/status/2120713363265380580"
   },
   {
    "n": "BLEACH コラボ ファンダーツ",

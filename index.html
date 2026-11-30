@@ -395,15 +395,19 @@ function todo(data){
   const MK=/^(ダーツライブ|DARTSLIVE|ダーツハイブ|フェニックス|PHOENIX)/i;
   const nm=x=>{const t=String(x.t).replace(/[（(][^）)]*[）)]/g,"");const b=short(t)||x.t;const m=t.match(new RegExp(b.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"\\s*[×✕]\\s*([^\\s×✕（(『「]+)"));return m&&!MK.test(m[1])?b+"×"+m[1]:b};
   const chip=(k,l)=>`<span class="fl"><b class="f-${k}">${l}</b></span>`;
+  const isX=u=>/(?:x|twitter)\.com\/[^/]+\/status\//.test(u);
+  const lnk=(u,t)=>`<a href="${esc(u)}" target="_blank" rel="noopener">${t} ↗</a>`;
+  const xOf=x=>{const a=(x.xl||[]).map(r=>r[1]);(x.l||[]).forEach(r=>{if(isX(r[1])&&!a.includes(r[1]))a.push(r[1])});return a[0]};
+  const lotLink=x=>{const u=xOf(x);return u?lnk(u,"𝕏 該当の投稿"):((x.l||[])[0]?lnk(x.l[0][1],"公式ページ"):"")};
   const FD={};(data.fundarts||[]).forEach(f=>{if(f.c)(FD[f.c]=FD[f.c]||[]).push(f)});
   const end=x=>x.e?P(x.e):new Date(+P(x.s)+SALE_DAYS*864e5);
   const soonLim=new Date(+now+7*864e5);
   const list=D.filter(x=>x.st==="on"||x.st==="check"||(x.st==="soon"&&P(x.s)<=soonLim));
   const row=x=>{const L=[],dg=x.digital||[],gd=x.goods||[];
     dg.filter(t=>/もらえ|プレゼント|獲得|特典|プレイ|累計|ポイント|シリアル|無料/.test(t)&&!/販売|再販|各\d|ファンダーツ|付属|カードに|カードごと|0Coin|会員/.test(t)).slice(0,2).forEach(t=>L.push(["pl","🎮遊ぶ",t]));
-    (FD[x.id]||[]).forEach(f=>L.push(["fd","🎯ファンダーツ",`${f.how}${f.until?`（${f.until}）`:""}`]));
-    if(!(FD[x.id]||[]).length)dg.filter(t=>/ファンダーツ/.test(t)&&!/付属/.test(t)).slice(0,1).forEach(t=>L.push(["fd","🎯ファンダーツ",t]));
-    gd.filter(t=>/【抽選】|【ランキング】|抽選/.test(t)).slice(0,2).forEach(t=>L.push(["lt","🎁応募・抽選",t.replace(/^【[^】]*】/,"")]));
+    (FD[x.id]||[]).forEach(f=>L.push(["fd","🎯ファンダーツ",`${f.how}${f.until?`（${f.until}）`:""}`,f.x?lnk(f.x,"𝕏 該当の投稿"):(f.u?lnk(f.u,"公式ページ"):lotLink(x))]));
+    if(!(FD[x.id]||[]).length)dg.filter(t=>/ファンダーツ/.test(t)&&!/付属/.test(t)).slice(0,1).forEach(t=>L.push(["fd","🎯ファンダーツ",t,/抽選/.test(t)?lotLink(x):""]));
+    gd.filter(t=>/【抽選】|【ランキング】|抽選/.test(t)).slice(0,2).forEach(t=>L.push(["lt","🎁応募・抽選",t.replace(/^【[^】]*】/,""),lotLink(x)]));
     if(x.sub&&P(x.sub.e)>now&&x.sub.e!==x.e)L.push(["lt","⏰締め切り",`${x.sub.t}：${md(x.sub.e)}まで`]);
     {const pc=(x.pr||[]).filter(t=>/Coin|デジコン|デジタルコンテンツ/.test(t)&&!/^0Coin|無料/.test(t));const ds=dg.filter(t=>/販売|再販/.test(t));if(pc.length||ds.length)L.push(["dc","💿買う",pc.length?pc.slice(0,2).join("／"):ds[0].replace(/^【[^】]*】/,"")])}
     const sales=gd.filter(t=>/^【(予約販売|受注販売|販売|会場販売|会場先行販売|店舗販売)】|発売|販売中/.test(t));
