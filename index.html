@@ -73,7 +73,7 @@ h2{font-size:clamp(22px,3vw,28px);margin:0 0 18px;font-weight:900}
 .kind{border-top:1px solid var(--line);padding-top:8px}
 .kind h4{margin:0 0 4px;font-size:13px;display:flex;align-items:center;gap:6px}
 .kind h4 i{width:10px;height:10px;border-radius:2px;display:inline-block}
-.k-d i{background:#2f6fde}.k-p i{background:#f2b31b}.k-s i{background:var(--green)}.k-s .links{padding-top:2px}.k-p li{font-weight:700}.k-g i{background:var(--red)}.k-o i{background:var(--sub)}
+.k-d i{background:#2f6fde}.k-p i{background:#f2b31b}.k-s i{background:var(--green)}.k-s .links{padding-top:2px}.k-p li{font-weight:700}.k-g i{background:var(--red)}.k-o i{background:var(--sub)}.k-y i{background:#e62117}
 .kind ul{margin:0;padding-left:1.1em;font-size:15px}
 .kind li{margin:2px 0}
 .links{margin-top:auto;display:flex;flex-wrap:wrap;gap:8px;padding-top:4px}
@@ -151,7 +151,7 @@ h2 .ct{font-size:15px;color:var(--sub);font-weight:700;margin-left:8px}
 .tdc h3{margin:0 0 6px;font-size:17px;color:var(--ink);display:flex;align-items:center;gap:8px}.tdc h3 i{width:10px;height:10px;border-radius:50%;background:var(--red)}.tdc.px h3 i{background:var(--green)}
 .td{border-top:1px dashed var(--line);padding:10px 0}.td:first-of-type{border-top:0}
 .td a.tn{font-weight:900;text-decoration:none;font-size:14.5px;margin-right:8px;white-space:nowrap}.tch{font-weight:900;font-size:15px;margin:2px 0 8px;display:flex;align-items:center;gap:8px}.tch span{font-size:12px;font-weight:400;color:var(--sub)}.td a.tn:hover{color:var(--red)}
-.td .dl2{font-size:12.5px;color:var(--sub);white-space:nowrap}.td .tdt{display:block;margin-top:2px}.td .tdt b{font-weight:700}.td .ar{color:var(--sub)}.tdm{display:block;margin-top:2px}.tdi{display:block;position:relative;padding-left:14px;margin-top:4px}.tdi::before{content:"・";position:absolute;left:0;color:var(--sub)}.tdi .tdt{display:inline;margin:0}.td .dl2 b{color:var(--red)}.td .dl2 b.g{color:var(--green)}
+.td .dl2{font-size:12.5px;color:var(--sub);white-space:nowrap;display:inline-block;max-width:100%}.td .tdt{display:block;margin-top:2px}.td .tdt b{font-weight:700}.td .ar{color:var(--sub)}.tdm{display:block;margin-top:2px}.tdi{display:block;position:relative;padding-left:14px;margin-top:4px}.tdi::before{content:"・";position:absolute;left:0;color:var(--sub)}.tdi .tdt{display:inline;margin:0}.td .dl2 b{color:var(--red)}.td .dl2 b.g{color:var(--green)}
 .td ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .td li{font-size:14px;line-height:1.5;padding-left:10px;border-left:3px solid var(--line)}
 .td li .fl b{margin-top:1px}.td li a{color:inherit}
@@ -330,6 +330,7 @@ const card=x=>{
     ${K==="all"?block("k-o","イベント・その他",x.other):""}
     ${block("k-p","金額",x.pr)}
     ${x.shops&&x.shops.length?`<div class="kind k-s"><h4><i></i>買えるお店</h4><div class="links">${x.shops.map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)} ↗</a>`).join("")}</div></div>`:""}
+    ${(x.yt||[]).length?`<div class="kind k-y"><h4><i></i>動画で見る（YouTube）</h4><div class="links">${x.yt.map(([t,u,k])=>`<a href="${esc(u)}" target="_blank" rel="noopener" title="${esc(t)}">▶ ${esc(k||"動画")}：${esc(t.length>34?t.slice(0,32)+"…":t)}</a>`).join("")}</div></div>`:""}
     <div class="links">${(x.l||[]).filter(([n,u])=>!(x.shops||[]).some(p=>p[1]===u)).map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)} ↗</a>`).join("")}${shopQ?adLinks(shopQ):""}</div>`;
   return x.st==="end"?`<details class="card" id="c-${esc(x.id)}"><summary>${head}</summary><div class="in">${inner}</div></details>`:`<article class="card" id="c-${esc(x.id)}">${head}${inner}</article>`};
 const norm=s=>String(s).normalize("NFKC").toLowerCase().replace(/[\u30a1-\u30f6]/g,c=>String.fromCharCode(c.charCodeAt(0)-96)).replace(/[\s『』「」【】（）()・×]/g,"");
