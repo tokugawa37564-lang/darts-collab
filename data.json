@@ -5594,6 +5594,63 @@
     ]
    ],
    "goods": []
+  },
+  {
+   "id": "targetmarvel",
+   "t": "MARVEL × TARGET コラボレーションコレクション（スパイダーマン・アイアンマン・ハルクほか）",
+   "m": [
+    "ダーツハイブ"
+   ],
+   "s": "2026-11-21",
+   "e": null,
+   "tg": [
+    "キャラクター",
+    "映画",
+    "マーベル"
+   ],
+   "kw": "スパイダーマン アイアンマン ハルク キャプテン・アメリカ TARGET ターゲット MARVEL",
+   "digital": [],
+   "goods": [
+    "【販売】MARVEL SPIDER-MAN 95% 24G SWISS POINT（スティール、タングステン95%・24.0g、ウォレット・キーリングツール付き）",
+    "【販売】MARVEL IRON MAN 90% 24G SWISS POINT／MARVEL HULK 90% 24G SWISS POINT（スティール）",
+    "【販売】スパイダーマンのボード＆サラウンドセット、BOAケース（スパイダーマン・ハルク・キャプテン・アメリカ）、K-FLEX（スパイダーマン・キャプテン・アメリカ）",
+    "11月13日予約開始、11月21日(土)発売。ソフトチップ版は公式に記載なし"
+   ],
+   "pr": [
+    "SPIDER-MAN 95% 24G 51,800円（税込）",
+    "IRON MAN／HULK 90% 24G 各29,800円（税込、TARGET JAPAN公式サイト掲載）",
+    "ボード＆サラウンドセット 29,800円、BOAケース 各7,980円、K-FLEX 各3,380円（TARGET JAPAN公式サイト掲載）"
+   ],
+   "shops": [
+    [
+     "TARGET公式（スパイダーマン）",
+     "https://www.target-darts.jp/product/4307/"
+    ],
+    [
+     "TARGET公式（アイアンマン）",
+     "https://www.target-darts.jp/product/4299/"
+    ],
+    [
+     "TARGET公式（ハルク）",
+     "https://www.target-darts.jp/product/4291/"
+    ]
+   ],
+   "l": [
+    [
+     "TARGET JAPAN お知らせ",
+     "https://www.target-darts.jp/news/4339/"
+    ]
+   ],
+   "todo": [
+    {
+     "k": "gd",
+     "t": "TARGET×MARVEL：スパイダーマン 95% 24g（スティール）→ 51,800円／アイアンマン・ハルク 90% → 各29,800円"
+    },
+    {
+     "k": "gd",
+     "t": "スパイダーマンのボード＆サラウンド → 29,800円、BOAケース → 各7,980円、K-FLEX → 各3,380円"
+    }
+   ]
   }
  ],
  "note": "ファンダーツは、ダーツライブ3の画面に表示する3Dのデジタルコンテンツです。",
@@ -6317,6 +6374,38 @@
      "https://www.dartshive.jp/shopdetail/000000036818/"
     ]
    ]
+  },
+  {
+   "n": "MARVEL SPIDER-MAN 95% 24G SWISS POINT（TARGET、スティール）",
+   "c": "targetmarvel",
+   "shop": "TARGET（公式サイト掲載）",
+   "shops": [
+    [
+     "TARGET公式",
+     "https://www.target-darts.jp/product/4307/"
+    ]
+   ],
+   "price": "51,800円",
+   "when": "2026-11-21",
+   "note": "11/13予約開始"
+  },
+  {
+   "n": "MARVEL IRON MAN／HULK 90% 24G SWISS POINT（TARGET、スティール）",
+   "c": "targetmarvel",
+   "shop": "TARGET（公式サイト掲載）",
+   "shops": [
+    [
+     "TARGET公式（アイアンマン）",
+     "https://www.target-darts.jp/product/4299/"
+    ],
+    [
+     "TARGET公式（ハルク）",
+     "https://www.target-darts.jp/product/4291/"
+    ]
+   ],
+   "price": "各29,800円",
+   "when": "2026-11-21",
+   "note": "11/13予約開始"
   }
  ],
  "cards": [
