@@ -115,7 +115,7 @@ h2 .ct{font-size:15px;color:var(--sub);font-weight:700;margin-left:8px}
 .tbl .cn{font-size:13px;color:var(--sub)}
 @media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.boardfig{max-width:200px;order:-1}}
 #sch{padding-top:clamp(22px,3vw,36px);padding-bottom:clamp(22px,3vw,36px);border-bottom:1px solid var(--line)}
-.schg{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(16px,3vw,36px);align-items:start}
+.schg{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(16px,3vw,36px);align-items:start}
 .schg h3{font-size:15px;margin:0 0 8px;color:var(--sub)}
 .kd{list-style:none;margin:0;padding:0}
 .kd li{border-bottom:1px dashed var(--line)}.kd li:last-child{border-bottom:0}
@@ -179,7 +179,6 @@ h2 .ct{font-size:15px;color:var(--sub);font-weight:700;margin-left:8px}
       <div class="glg" id="glgC"></div>
       <div class="glg"><span><i style="background:var(--sub)"></i>開催中</span><span><i style="background:repeating-linear-gradient(135deg,var(--chip) 0 2px,var(--sub) 2px 4px)"></i>予告（しま模様）</span><span><i style="background:#f2b31b;transform:rotate(45deg);width:8px"></i>締め切り</span><span><i style="background:var(--ink);width:2px"></i>今日</span></div>
     </div>
-    <div><h3>これからの予定</h3><ol class="kd" id="kd"></ol></div>
   </div>
   <div class="todo">
     <h2 class="tdh">今やること</h2>
@@ -444,7 +443,7 @@ function schedule(data){
   (data.fundarts||[]).forEach(f=>{if(f.when&&P(f.when)>now&&P(f.when)<=lim&&!ev.some(e=>e.x.id===f.c&&e.k==="s"&&e.d.slice(0,10)===f.when)){const x=byId(f.c);if(x)ev.push({d:f.when,k:"r",l:"ファンダーツ",x,t:f.n})}});
   ev.sort((a,b)=>P(a.d)-P(b.d));
   const kd=ev.slice(0,10);
-  document.getElementById("kd").innerHTML=kd.length?kd.map(e=>`<li><a href="#c-${esc(e.x.id)}"><span class="d">${md(e.d)}${tm(e.d)?`<small>${tm(e.d)}</small>`:""}</span><span class="ev ${e.k}">${e.l}</span><b><i class="cdot" style="background:${GCOL[genreOf(e.x)]}"></i>${esc(e.t&&e.k!=="d"?e.t:nm(e.x))}${e.k==="d"?`<small style="display:block;font-weight:400;color:var(--sub);font-size:12px">${esc(e.t)}</small>`:""}</b></a></li>`).join(""):`<li class="note" style="padding:8px 0">これから45日の予定はまだありません。</li>`;
+  if(document.getElementById("kd"))document.getElementById("kd").innerHTML=kd.length?kd.map(e=>`<li><a href="#c-${esc(e.x.id)}"><span class="d">${md(e.d)}${tm(e.d)?`<small>${tm(e.d)}</small>`:""}</span><span class="ev ${e.k}">${e.l}</span><b><i class="cdot" style="background:${GCOL[genreOf(e.x)]}"></i>${esc(e.t&&e.k!=="d"?e.t:nm(e.x))}${e.k==="d"?`<small style="display:block;font-weight:400;color:var(--sub);font-size:12px">${esc(e.t)}</small>`:""}</b></a></li>`).join(""):`<li class="note" style="padding:8px 0">これから45日の予定はまだありません。</li>`;
   const used=new Set();const rows=D.filter(x=>(x.st==="on"||x.st==="soon"||x.st==="check")&&P(x.s)<r1&&(!x.e||P(x.e)>r0)).sort((a,b)=>P(a.s)-P(b.s));
   let ax=`<div class="gr gx" aria-hidden="true"><span class="gl"></span><div class="gt">`;
   for(let d=new Date(r0);d<=r1;d=new Date(+d+864e5)){if(d.getDay()===1&&pct(d)>4&&pct(d)<96)ax+=`<span style="left:${pct(d)}%">${d.getMonth()+1}/${d.getDate()}</span>`}
