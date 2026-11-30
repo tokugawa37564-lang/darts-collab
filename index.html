@@ -428,7 +428,7 @@ function schedule(data){
   const FDc=new Set((data.fundarts||[]).map(f=>f.c).filter(Boolean)),SC=new Set([...(data.sets||[]),...(data.cards||[])].map(f=>f.c).filter(Boolean));
   const feats=x=>{const dg=(x.digital||[]).join(" "),gd=x.goods||[],pr=(x.pr||[]).join(" ");const f=[];
     if(FDc.has(x.id)||/ファンダーツ/.test(dg))f.push(["fd","🎯ファンダーツ"]);
-    if((x.digital||[]).some(t=>/もらえ|プレゼント|獲得|特典|プレイ|累計|ポイント|シリアル|無料/.test(t)&&!/販売|再販|各\d|ファンダーツ|付属|カードに|カードごと|0Coin|会員/.test(t)))f.push(["pl","🎮プレイでもらえる"]);
+    if((x.digital||[]).some(t=>/もらえ|プレゼント|獲得|特典|プレイ|累計|ポイント|シリアル|無料/.test(t)&&!/販売|再販|各\d|ファンダーツ|付属|カードに|カードごと|0Coin|会員/.test(t)))f.push(["pl","🎮プレイして貰う"]);
     if(gd.some(t=>/【抽選】|【ランキング】|抽選/.test(t)&&!/^【(予約)?販売】|^【受注販売】/.test(t)))f.push(["lt","🎁抽選グッズ"]);
     if(/販売|再販|Coin|コイン/.test(dg)||/Coin|デジコン|デジタルコンテンツ/.test(pr))f.push(["dc","💿デジコン販売"]);
     if(SC.has(x.id)||(x.shops||[]).length||gd.some(t=>/^【(予約販売|受注販売|販売|会場販売|会場先行販売|店舗販売)】|発売|販売中/.test(t)))f.push(["gd","🛒グッズ販売"]);
