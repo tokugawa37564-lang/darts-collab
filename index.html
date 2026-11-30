@@ -176,12 +176,11 @@ h2 .ct{font-size:15px;color:var(--sub);font-weight:700;margin-left:8px}
 <section class="band" id="sch" aria-labelledby="schH"><div class="wrap">
   <div class="todo">
     <h2 class="tdh">今やること</h2>
-    <p class="note" style="margin:-10px 0 14px">⏰ 締め切りが近いものから順に。コラボ名をタップで詳細、「詳しく」で条件・動画・公式ページ。</p>
+    <p class="note" style="margin:-10px 0 14px">締め切りが近い順</p>
     <div class="tdg">
       <div class="tdc dl"><h3><i></i>ダーツライブ</h3><div id="tdDL"></div></div>
       <div class="tdc px"><h3><i></i>フェニックス</h3><div id="tdPX"></div></div>
     </div>
-    <div class="tdsum" id="tdSum"></div>
   </div>
   <h2 id="schH">スケジュール</h2>
   <div class="schg">
@@ -460,7 +459,7 @@ function todo(data){
    const chip=(o,kind)=>`<a class="sc ${o.mk}${kind==="dl"&&days(o.d)<=3?" hot":""}" href="#c-${esc(o.x.id)}"><i></i><b>${esc(nm(o.x))}${o.ph?`（${esc(o.ph)}）`:""}</b><span>${kind==="dl"?`${when(o.d)}まで・${left(o.d)}`:`${when(o.d)}から`}</span></a>`;
    const nDL=list.filter(x=>x.st!=="soon"&&genreOf(x)==="ダーツライブ").length,nPX=list.filter(x=>x.st!=="soon"&&genreOf(x)==="フェニックス").length;
    const dSoon=dls.filter(o=>days(o.d)<=10).slice(0,4),sSoon=sts.filter(o=>days(o.d)<=14).slice(0,3);
-   document.getElementById("tdSum").innerHTML=`<div class="sh"><span class="sday">${today} 現在</span><span class="scnt"><em class="dl"></em>ダーツライブ <b>${nDL}</b>件開催中　<em class="px"></em>フェニックス <b>${nPX}</b>件開催中</span></div>`+
+   const _ts=document.getElementById("tdSum");if(_ts)_ts.innerHTML=`<div class="sh"><span class="sday">${today} 現在</span><span class="scnt"><em class="dl"></em>ダーツライブ <b>${nDL}</b>件開催中　<em class="px"></em>フェニックス <b>${nPX}</b>件開催中</span></div>`+
      (dSoon.length?`<div class="srow"><span class="sl">⏰ もうすぐ締め切り</span><div class="scs">${dSoon.map(o=>chip(o,"dl")).join("")}</div></div>`:"")+
      (sSoon.length?`<div class="srow"><span class="sl">🔜 もうすぐ始まる</span><div class="scs">${sSoon.map(o=>chip(o,"st")).join("")}</div></div>`:"")+
      ``}
