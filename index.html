@@ -144,15 +144,15 @@ h2 .ct{font-size:15px;color:var(--sub);font-weight:700;margin-left:8px}
 .gx .gt span.now{color:var(--ink);font-weight:700}
 .glg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:var(--sub);margin-top:8px}
 .glg i{display:inline-block;width:12px;height:8px;border-radius:2px;margin-right:4px;vertical-align:0}
-.todo{margin-top:clamp(24px,3vw,36px)}
+.todo{margin-bottom:clamp(28px,4vw,44px)}
 .tdg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .tdc{border:1px solid var(--line);border-radius:14px;padding:14px 16px;border-top:5px solid var(--red)}.tdc.px{border-top-color:var(--green)}
 .tdc h3{margin:0 0 6px;font-size:17px;color:var(--ink);display:flex;align-items:center;gap:8px}.tdc h3 i{width:10px;height:10px;border-radius:50%;background:var(--red)}.tdc.px h3 i{background:var(--green)}
 .td{border-top:1px dashed var(--line);padding:10px 0}.td:first-of-type{border-top:0}
-.td a.tn{font-weight:900;text-decoration:none;font-size:15px}.td a.tn:hover{color:var(--red)}
-.td .dl2{font-size:12.5px;color:var(--sub);margin:2px 0 6px}.td .dl2 b{color:var(--red)}.td .dl2 b.g{color:var(--green)}
-.td ul{list-style:none;margin:0;padding:0;display:grid;gap:5px}
-.td li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px;align-items:start;font-size:14px;line-height:1.45}
+.td a.tn{font-weight:900;text-decoration:none;font-size:14.5px;margin-right:8px}.tch{font-weight:900;font-size:15px;margin:2px 0 8px;display:flex;align-items:center;gap:8px}.tch span{font-size:12px;font-weight:400;color:var(--sub)}.td a.tn:hover{color:var(--red)}
+.td .dl2{font-size:12.5px;color:var(--sub)}.td .dl2 b{color:var(--red)}.td .dl2 b.g{color:var(--green)}
+.td ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.td li{font-size:14px;line-height:1.5;padding-left:10px;border-left:3px solid var(--line)}
 .td li .fl b{margin-top:1px}.td li a{color:inherit}
 .td .tdd{font-size:12px;color:var(--sub)}
 @media(max-width:860px){.schg{grid-template-columns:minmax(0,1fr)}.tdg{grid-template-columns:minmax(0,1fr)}}
@@ -173,19 +173,19 @@ h2 .ct{font-size:15px;color:var(--sub);font-weight:700;margin-left:8px}
 <body>
 <div class="unoff">非公式のファンまとめサイトです。ダーツライブ・フェニックス・各ダーツショップとは関係ありません。</div>
 <section class="band" id="sch" aria-labelledby="schH"><div class="wrap">
-  <h2 id="schH">スケジュール</h2>
-  <div class="schg">
-    <div><h3>開催期間（今日から8週間）</h3><div class="gn" id="gn"></div>
-      <div class="glg" id="glgC"></div>
-      <div class="glg"><span><i style="background:var(--sub)"></i>開催中</span><span><i style="background:repeating-linear-gradient(135deg,var(--chip) 0 2px,var(--sub) 2px 4px)"></i>予告（しま模様）</span><span><i style="background:#f2b31b;transform:rotate(45deg);width:8px"></i>締め切り</span><span><i style="background:var(--ink);width:2px"></i>今日</span></div>
-    </div>
-  </div>
   <div class="todo">
     <h2 class="tdh">今やること</h2>
     <p class="note" style="margin:-10px 0 14px">いま開催中のコラボで、できることを締め切りが近い順に並べています。</p>
     <div class="tdg">
       <div class="tdc dl"><h3><i></i>ダーツライブ</h3><div id="tdDL"></div></div>
       <div class="tdc px"><h3><i></i>フェニックス</h3><div id="tdPX"></div></div>
+    </div>
+  </div>
+  <h2 id="schH">スケジュール</h2>
+  <div class="schg">
+    <div><h3>開催期間（今日から8週間）</h3><div class="gn" id="gn"></div>
+      <div class="glg" id="glgC"></div>
+      <div class="glg"><span><i style="background:var(--sub)"></i>開催中</span><span><i style="background:repeating-linear-gradient(135deg,var(--chip) 0 2px,var(--sub) 2px 4px)"></i>予告（しま模様）</span><span><i style="background:#f2b31b;transform:rotate(45deg);width:8px"></i>締め切り</span><span><i style="background:var(--ink);width:2px"></i>今日</span></div>
     </div>
   </div>
 </div></section>
@@ -408,17 +408,19 @@ function todo(data){
     (FD[x.id]||[]).forEach(f=>L.push(["fd","🎯ファンダーツ",`${f.how}${f.until?`（${f.until}）`:""}`,f.x?lnk(f.x,"𝕏 該当の投稿"):(f.u?lnk(f.u,"公式ページ"):lotLink(x))]));
     if(!(FD[x.id]||[]).length)dg.filter(t=>/ファンダーツ/.test(t)&&!/付属/.test(t)).slice(0,1).forEach(t=>L.push(["fd","🎯ファンダーツ",t,/抽選/.test(t)?lotLink(x):""]));
     gd.filter(t=>/【抽選】|【ランキング】|抽選/.test(t)).slice(0,2).forEach(t=>L.push(["lt","🎁応募・抽選",t.replace(/^【[^】]*】/,""),lotLink(x)]));
-    if(x.sub&&P(x.sub.e)>now&&x.sub.e!==x.e)L.push(["lt","⏰締め切り",`${x.sub.t}：${md(x.sub.e)}まで`]);
+    if(x.sub&&P(x.sub.e)>now&&x.sub.e!==x.e)L.push(["dl","⏰締め切り",`${x.sub.t}：${md(x.sub.e)}まで`,"",P(x.sub.e)]);
     {const pc=(x.pr||[]).filter(t=>/Coin|デジコン|デジタルコンテンツ/.test(t)&&!/^0Coin|無料/.test(t));const ds=dg.filter(t=>/販売|再販/.test(t));if(pc.length||ds.length)L.push(["dc","💿買う",pc.length?pc.slice(0,2).join("／"):ds[0].replace(/^【[^】]*】/,"")])}
     const sales=gd.filter(t=>/^【(予約販売|受注販売|販売|会場販売|会場先行販売|店舗販売)】|発売|販売中/.test(t));
     if(sales.length||(x.shops||[]).length){const sh=(x.shops||[]).slice(0,2).map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)} ↗</a>`).join("　");L.push(["gd","🛒買う",(sales[0]||"グッズ販売中").replace(/^【[^】]*】/,""),sh])}
-    if(!L.length)return "";
-    const e=end(x),dd=days(e);
-    const dl=x.st==="soon"?`<b class="g">${md(x.s)} 開始</b>（あと${days(P(x.s))}日）`:`<b>${md(x.e||e.toISOString().slice(0,10))}${x.e?"まで":"ごろまで（発売から1か月）"}</b>（あと${dd}日）`;
-    const cut=t=>t.length>70?t.slice(0,68)+"…":t;
-    return `<div class="td"><a class="tn" href="#c-${esc(x.id)}">${esc(nm(x))}</a><div class="dl2">${dl}</div><ul>${L.map(([k,l,t,h])=>`<li>${chip(k,l)}<span title="${esc(t)}">${esc(cut(t))}${h?`<br><span class="tdd">${h}</span>`:""}</span></li>`).join("")}</ul></div>`};
-  const ord=(a,b)=>(a.st==="soon")-(b.st==="soon")||end(a)-end(b);
-  const out=m=>{const r=list.filter(x=>genreOf(x)===m).sort(ord).map(row).join("");return r||`<p class="note">いま開催中でやることはありません。</p>`};
+    const e=end(x);
+    const dl=x.st==="soon"?`<b class="g">${md(x.s)} 開始</b>（あと${days(P(x.s))}日）`:`<b>${md(x.e||e.toISOString().slice(0,10))}${x.e?"まで":"ごろまで（発売から1か月）"}</b>（あと${days(e)}日）`;
+    return L.map(([k,l,t,h,dt])=>({k,l,t,h,x,dl:dt?`<b>${md(x.sub.e)}まで</b>（あと${days(dt)}日）`:dl,o:(x.st==="soon"?1e15:0)+ +(dt||e)}))};
+  const CATS=[["pl","🎮 遊んでもらう"],["fd","🎯 ファンダーツ"],["lt","🎁 応募・抽選"],["dl","⏰ 締め切り"],["dc","💿 デジコンを買う"],["gd","🛒 グッズを買う"]];
+  const cut=t=>t.length>70?t.slice(0,68)+"…":t;
+  const out=m=>{const all=list.filter(x=>genreOf(x)===m).flatMap(row);
+    const r=CATS.map(([k,h])=>{const es=all.filter(e=>e.k===k).sort((a,b)=>a.o-b.o);if(!es.length)return "";
+      return `<div class="td"><div class="tch">${h}<span>${es.length}件</span></div><ul>${es.map(e=>`<li><span><a class="tn" href="#c-${esc(e.x.id)}">${esc(nm(e.x))}</a><span class="dl2">${e.dl}</span><br><span title="${esc(e.t)}">${esc(cut(e.t))}</span>${e.h?`<br><span class="tdd">${e.h}</span>`:""}</span></li>`).join("")}</ul></div>`}).join("");
+    return r||`<p class="note">いま開催中でやることはありません。</p>`};
   document.getElementById("tdDL").innerHTML=out("ダーツライブ");
   document.getElementById("tdPX").innerHTML=out("フェニックス");
 }
