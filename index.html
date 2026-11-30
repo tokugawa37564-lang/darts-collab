@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ダーツコラボ情報まとめ</title>
-<meta name="description" content="ダーツライブ・フェニックス・ダーツハイブのコラボとキャンペーンを、デジタルコンテンツとダーツグッズに分けてまとめた非公式サイト。開催中・予告・過去のコラボを期間と値段つきで毎朝更新。">
+<meta name="description" content="ダーツライブ・フェニックス・ダーツハイブのコラボとキャンペーンを、デジタルコンテンツとダーツグッズに分けてまとめた非公式サイト。開催中・予告・過去のコラボを期間と値段つきで毎日お昼ごろ更新。">
 <link rel="canonical" href="https://darts-collab.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ダーツコラボ情報まとめ">
 <meta property="og:title" content="ダーツコラボ情報まとめ｜いま何やってる？">
-<meta property="og:description" content="ダーツライブ・フェニックス・ダーツハイブのコラボとキャンペーンを、期間・値段つきでまとめた非公式サイト。開催中から過去のものまで毎朝更新。">
+<meta property="og:description" content="ダーツライブ・フェニックス・ダーツハイブのコラボとキャンペーンを、期間・値段つきでまとめた非公式サイト。開催中から過去のものまで毎日お昼ごろ更新。">
 <meta property="og:url" content="https://darts-collab.com/">
 <meta property="og:image" content="https://darts-collab.com/ogp.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -161,7 +161,7 @@ h2 .ct{font-size:15px;color:var(--sub);font-weight:700;margin-left:8px}
   <div class="wrap hero">
     <div>
       <h1>ダーツのコラボ、いま何やってる？</h1>
-      <p class="lead">ダーツライブ・フェニックスのコラボ、ダーツハイブのコラボグッズ、快活CLUB・自遊空間などのお店のキャンペーンを、期間・値段つきでまとめています。開催中から過去のものまで、毎朝更新。</p>
+      <p class="lead">ダーツライブ・フェニックスのコラボ、ダーツハイブのコラボグッズ、快活CLUB・自遊空間などのお店のキャンペーンを、期間・値段つきでまとめています。開催中から過去のものまで、毎日お昼ごろ更新。</p>
       <div class="stats">
         <div class="stat on"><b id="nOn">–</b><span>開催中</span></div>
         <div class="stat soon"><b id="nSoon">–</b><span>予告</span></div>
@@ -369,7 +369,8 @@ const genreOf=x=>{const m=mkOf(x);return m.includes("DARTSLIVE")||!m.includes("P
 function schedule(data){
   const md=s=>{const d=P(s);return `${d.getMonth()+1}/${d.getDate()}(${"日月火水木金土"[d.getDay()]})`};
   const tm=s=>s.length>10?s.slice(11,16).replace(/^0/,""):"";
-  const nm=x=>short(x.t)||x.t;
+  const MK=/^(ダーツライブ|DARTSLIVE|ダーツハイブ|フェニックス|PHOENIX)/i;
+  const nm=x=>{const t=String(x.t).replace(/[（(][^）)]*[）)]/g,"");const b=short(t)||x.t;const m=t.match(new RegExp(b.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"\\s*[×✕]\\s*([^\\s×✕（(『「]+)"));return m&&!MK.test(m[1])?b+"×"+m[1]:b};
   const t0=new Date(now);t0.setHours(0,0,0,0);
   const r0=new Date(t0-7*864e5),r1=new Date(+t0+49*864e5),span=r1-r0;
   const pct=d=>Math.max(0,Math.min(100,(d-r0)/span*100));
