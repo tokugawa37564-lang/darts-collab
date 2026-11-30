@@ -151,7 +151,7 @@ h2 .ct{font-size:15px;color:var(--sub);font-weight:700;margin-left:8px}
 .tdc h3{margin:0 0 6px;font-size:17px;color:var(--ink);display:flex;align-items:center;gap:8px}.tdc h3 i{width:10px;height:10px;border-radius:50%;background:var(--red)}.tdc.px h3 i{background:var(--green)}
 .td{border-top:1px dashed var(--line);padding:10px 0}.td:first-of-type{border-top:0}
 .td a.tn{font-weight:900;text-decoration:none;font-size:14.5px;margin-right:8px;white-space:nowrap}.tch{font-weight:900;font-size:15px;margin:2px 0 8px;display:flex;align-items:center;gap:8px}.tch span{font-size:12px;font-weight:400;color:var(--sub)}.td a.tn:hover{color:var(--red)}
-.td .dl2{font-size:12.5px;color:var(--sub);white-space:nowrap;display:inline-block;max-width:100%}.td .tdt{display:block;margin-top:2px}.td .tdt b{font-weight:700}.td .ar{color:var(--sub)}.tdm{display:block;margin-top:2px}.tdi{display:block;position:relative;padding-left:14px;margin-top:4px}.tdi::before{content:"・";position:absolute;left:0;color:var(--sub)}.tdi .tdt{display:inline;margin:0}.td .dl2 b{color:var(--red)}.td .dl2 b.g{color:var(--green)}
+.td .dl2{font-size:12.5px;color:var(--sub);white-space:nowrap;display:inline-block;max-width:100%}.td .tdt{display:block;margin-top:3px}.td .rw{display:block;font-size:15px;font-weight:900;line-height:1.4}.td .cd{display:block;font-size:12.5px;color:var(--sub);line-height:1.45;margin-top:1px}.td details>summary{list-style:none;cursor:pointer}.td details>summary::-webkit-details-marker{display:none}.td .sm1{display:block}.td .sm2{display:block;font-weight:900;font-size:14.5px;line-height:1.45;margin-top:2px}.td .sm2::after{content:" ▾";color:var(--sub);font-weight:400;font-size:12px}.td details[open] .sm2::after{content:" ▴"}.td details[open] .sm2{display:none}.td .tdx{margin-top:4px}.tdi2+.tdi2{margin-top:8px}.tmore{margin-top:8px;font:inherit;font-size:13px;background:none;border:1px solid var(--line);border-radius:999px;padding:6px 14px;color:var(--ink);cursor:pointer}.td .tdt b{font-weight:700}.td .ar{color:var(--sub)}.tdm{display:block;margin-top:2px}.tdi{display:block;position:relative;padding-left:14px;margin-top:4px}.tdi::before{content:"・";position:absolute;left:0;color:var(--sub)}.tdi .tdt{display:inline;margin:0}.td .dl2 b{color:var(--red)}.td .dl2 b.g{color:var(--green)}
 .td ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .td li{font-size:14px;line-height:1.5;padding-left:10px;border-left:3px solid var(--line)}
 .td li .fl b{margin-top:1px}.td li a{color:inherit}
@@ -176,7 +176,7 @@ h2 .ct{font-size:15px;color:var(--sub);font-weight:700;margin-left:8px}
 <section class="band" id="sch" aria-labelledby="schH"><div class="wrap">
   <div class="todo">
     <h2 class="tdh">今やること</h2>
-    <p class="note" style="margin:-10px 0 14px">いま開催中のコラボで、できることを締め切りが近い順に並べています。</p>
+    <p class="note" style="margin:-10px 0 14px">締め切りが近い順。名前を押すと詳しい情報へ。</p>
     <div class="tdg">
       <div class="tdc dl"><h3><i></i>ダーツライブ</h3><div id="tdDL"></div></div>
       <div class="tdc px"><h3><i></i>フェニックス</h3><div id="tdPX"></div></div>
@@ -408,7 +408,7 @@ function todo(data){
   const list=D.filter(x=>x.st==="on"||x.st==="check"||(x.st==="soon"&&P(x.s)<=soonLim));
   const row=x=>{const L=[],dg=x.digital||[],gd=x.goods||[];
     if(x.todo&&x.todo.length){x.todo.forEach(o=>{if(o.e&&P(o.e)<now)return;const defl=o.k==="gd"?(x.shops||[]).slice(0,2).map(([n,u])=>lnk(u,n)).join("　"):(o.k==="lt"||o.k==="fd")?lotLink(x,o.t):"";const h=o.u?lnk(o.u,o.ul||(isX(o.u)?"𝕏 応募の投稿":"公式ページ")):defl;
-      const os=o.s&&P(o.s)>now?{s:o.s,S:P(o.s)}:null;L.push([o.k,"",o.t,h,o.e?P(o.e):null,os,o.e,o.pt!=null?o.pt:((o.s||o.e)?"":null)])})}
+      const os=o.s&&P(o.s)>now?{s:o.s,S:P(o.s)}:null;L.push([o.k,"",o.t,h,o.e?P(o.e):null,os,o.e,o.pt!=null?o.pt:((o.s||o.e)?"":null),o.r])})}
     else{
     dg.filter(t=>/もらえ|プレゼント|獲得|特典|プレイ|累計|ポイント|シリアル|無料/.test(t)&&!/販売|再販|各\d|ファンダーツ|付属|カードに|カードごと|0Coin|会員/.test(t)).slice(0,2).forEach(t=>L.push(["pl","🎮遊ぶ",t]));
     (FD[x.id]||[]).forEach(f=>L.push(["fd","🎯ファンダーツ",`${f.how}${f.until?`（${f.until}）`:""}`,f.u?lnk(f.u,"公式ページ"):(f.x?lnk(f.x,"𝕏 該当の投稿"):lotLink(x))]));
@@ -424,18 +424,21 @@ function todo(data){
     const e=cur?cur.E:end(x);
     if(cur)x._ph=cur.t;
     const dl=cur?`<b>〜${md(cur.e)}</b>（あと${days(cur.E)}日）`:x.st==="soon"?`<b class="g">${md(x.s)}から</b>（あと${days(P(x.s))}日）`:x.e?`<b>〜${md(x.e)}</b>（あと${days(e)}日）`:`<b>発売中</b>`;
-    return L.map(([k,l,t,h,dt,np,es,pt])=>({k,l,t,h,x,p:k==="nx"?"":pt!=null?pt:(cur?cur.t:""),dl:np?`<b class="g">${md(np.s)}から</b>（あと${days(np.S)}日）`:dt?`<b>〜${md(es||x.sub.e)}</b>（あと${days(dt)}日）`:dl,o:np?+np.S:(x.st==="soon"?1e15:0)+ +(dt||e)}))};
+    return L.map(([k,l,t,h,dt,np,es,pt,r])=>({k,l,t,h,x,r:k==="nx"&&np?`${np.t||""}スタート`:r,p:k==="nx"?"":pt!=null?pt:(cur?cur.t:""),dl:np?`<b class="g">${md(np.s)}から</b>（あと${days(np.S)}日）`:dt?`<b>〜${md(es||x.sub.e)}</b>（あと${days(dt)}日）`:dl,o:np?+np.S:(x.st==="soon"?1e15:0)+ +(dt||e)}))};
   const CATS=[["pl","🎮 プレイして貰う"],["fd","🎯 ファンダーツ"],["lt","🎁 応募・抽選"],["dl","⏰ 締め切り"],["dc","💿 デジコンを買う"],["gd","🛒 グッズを買う"],["nx","🔜 これから始まる弾"]];
   const cut=t=>t.length>70?t.slice(0,68)+"…":t;
-  const fmtT=t=>{const i=t.indexOf("→");return i<0?esc(t):`${esc(t.slice(0,i).trim())} <span class="ar">→</span> <b>${esc(t.slice(i+1).trim())}</b>`};
+  const fmtT=t=>{const i=t.indexOf("→");if(i<0)return `<b class="rw">${esc(t)}</b>`;return `<b class="rw">${esc(t.slice(i+1).trim())}</b><span class="cd">${esc(t.slice(0,i).trim())}</span>`};
   const out=m=>{const all=list.filter(x=>genreOf(x)===m).flatMap(row);
     const r=CATS.map(([k,h])=>{const es=all.filter(e=>e.k===k).sort((a,b)=>a.o-b.o);if(!es.length)return "";
       const gs=[];es.forEach(e=>{const g=gs.find(g=>g.x.id===e.x.id&&g.dl===e.dl&&g.p===e.p);g?g.items.push(e):gs.push({x:e.x,dl:e.dl,k:e.k,p:e.p,items:[e]})});
+      const rwOf=t=>{const i=t.indexOf("→");return (i<0?t:t.slice(i+1)).trim()};
+      const short2=t=>t.length>26?t.slice(0,25)+"…":t;
       const one=e=>`<span class="tdt">${fmtT(e.x.todo?e.t:cut(e.t))}</span>${e.h?`<span class="tdd" style="display:block;margin-top:3px">${e.h}</span>`:""}`;
-      return `<div class="td"><div class="tch">${h}<span>${es.length}件</span></div><ul>${gs.map(g=>`<li><span><a class="tn" href="#c-${esc(g.x.id)}">${esc(nm(g.x))}${g.p?`（${esc(g.p)}）`:""}</a><span class="dl2">${g.dl}</span>${g.items.length>1?`<span class="tdm">${g.items.map(e=>`<span class="tdi">${one(e)}</span>`).join("")}</span>`:one(g.items[0])}</span></li>`).join("")}</ul></div>`}).join("");
+      return `<div class="td"><div class="tch">${h}<span>${es.length}件</span></div><ul>${gs.map(g=>`<li><details><summary><span class="sm1"><a class="tn" href="#c-${esc(g.x.id)}">${esc(nm(g.x))}${g.p?`（${esc(g.p)}）`:""}</a><span class="dl2">${g.dl}</span></span><span class="sm2">${g.items.map(e=>esc(e.r||short2(rwOf(e.t)))).join("　／　")}</span></summary><div class="tdx">${g.items.map(e=>`<div class="tdi2">${one(e)}</div>`).join("")}</div></details></li>`).join("")}</ul></div>`}).join("");
     return r||`<p class="note">いま開催中でやることはありません。</p>`};
   document.getElementById("tdDL").innerHTML=out("ダーツライブ");
   document.getElementById("tdPX").innerHTML=out("フェニックス");
+  document.querySelector(".tdg").onclick=e=>{const b=e.target.closest(".tmore");if(!b)return;b.parentNode.querySelectorAll(".more2").forEach(l=>l.hidden=false);b.remove()};
 }
 function schedule(data){
   const FDc=new Set((data.fundarts||[]).map(f=>f.c).filter(Boolean)),SC=new Set([...(data.sets||[]),...(data.cards||[])].map(f=>f.c).filter(Boolean));
