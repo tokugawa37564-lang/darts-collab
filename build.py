@@ -166,7 +166,7 @@ GA = """<script async src="https://pagead2.googlesyndication.com/pagead/js/adsby
 
 FOOT = """<footer><p>当サイトは個人が運営する非公式のまとめで、各社の公式サイトではありません。期間や内容は変わることがあるので、参加・購入の前に各リンク先の公式ページで確認してください。作品名・商標は各権利者のものです。</p>
 <p>当サイトはアフィリエイトプログラムに参加しており、リンク経由の購入で運営者が紹介料を受け取ることがあります。Amazonのアソシエイトとして、当サイトは適格販売により収入を得ています。</p>
-<p><a href="{up}privacy.html">運営者情報・プライバシーポリシー</a>　<a href="{up}">トップページ</a>　<a href="{up}tag/">作品・ジャンル一覧</a>　<a href="{up}guide/">読み物</a></p>
+<p><a href="{up}privacy.html">運営者情報・プライバシーポリシー</a>　<a href="{up}">トップページ</a>　<a href="{up}tag/">作品・ジャンル一覧</a>　<a href="{up}guide/">読み物</a>　<a href="{up}barrel/">ランダムバレル</a></p>
 <p>最終更新：{upd}</p></footer>"""
 
 
@@ -200,6 +200,75 @@ def page(title, desc, path, body, upd, up):
 {FOOT.format(up=up, upd=e(upd))}
 </body></html>
 """
+
+
+BARREL_CSS = """.gacha{border:2px solid var(--line);border-radius:20px;padding:20px;margin:18px 0;background:var(--card);text-align:center}
+.flt{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:0 0 10px}.flt button{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:999px;padding:5px 12px;cursor:pointer}
+.flt button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.go{font:inherit;font-size:18px;font-weight:800;background:var(--red);color:#fff;border:0;border-radius:999px;padding:12px 34px;margin:8px 0 4px;cursor:pointer}.go:disabled{opacity:.6}
+.cnt{color:var(--sub);font-size:13px;margin:4px 0 0}#res{text-align:left;min-height:20px}#res .bl{border:0;padding:0;margin:14px 0 0}#res .bl h3{font-size:22px}
+.spin{color:var(--sub);font-weight:700;padding:18px 0;text-align:center}
+.bls{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+.bl{border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:var(--card)}.bl .bb{font-size:12px;color:var(--sub);font-weight:700}.bl h3{font-size:16px;margin:2px 0 6px;line-height:1.4}
+.sp{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:13px;color:var(--sub);margin:0 0 8px}.sp b{color:var(--ink)}
+.bl .links{margin-top:6px}.bl .links a{font-size:13px;padding:6px 10px}"""
+
+
+def barrel_page(upd, urls):
+    """barrels.json からソフトダーツのランダムバレルページ（barrel/）を作る。"""
+    p = os.path.join(ROOT, "barrels.json")
+    if not os.path.exists(p):
+        return
+    bd = json.load(open(p, encoding="utf-8"))
+    bs = bd["barrels"]
+    def num(v, unit, nd=1):
+        return f"{v:g}{unit}" if isinstance(v, (int, float)) else "—"
+    lis = []
+    for i, x in enumerate(bs):
+        mat = f'タングステン{x["w"]:g}%' if x.get("w") else (x.get("mat") or "—")
+        kind = "w" if x.get("w") else "b"
+        price = f'{x["p"]:,}円' if x.get("p") else "—"
+        pl = f'<span>選手モデル：<b>{e(x["player"])}</b></span>' if x.get("player") else ""
+        lis.append(f'''<li class="bl" data-g="{x.get("g") or ""}" data-p="{x.get("p") or ""}" data-k="{kind}">
+<div class="bb">{e(x["b"])}</div><h3>{e(x["n"])}</h3>
+<div class="sp"><span>重さ <b>{num(x.get("g"), "g")}</b></span><span><b>{e(mat)}</b></span><span>長さ <b>{num(x.get("len"), "mm")}</b></span><span>最大径 <b>{num(x.get("dia"), "mm")}</b></span><span>価格 <b>{price}</b></span>{pl}</div>
+<div class="links"><a href="{e(x["u"])}" target="_blank" rel="noopener">ダーツハイブで見る ↗</a></div></li>''')
+    flt = lambda key, opts: f'<div class="flt" data-f="{key}">' + "".join(f'<button type="button" data-v="{v}" aria-pressed="{"true" if v == "all" else "false"}">{t}</button>' for v, t in opts) + "</div>"
+    body = f'''<header><a href="../">← ダーツコラボ情報まとめ</a>
+<h1>ランダムバレル</h1><p class="lead">次のバレル、運にまかせてみませんか。ボタンを押すと、ソフトダーツ用（2BA）のバレルを{len(bs)}本の中から1本ランダムで選びます。重さ・値段・素材でしぼりこみもできます。</p></header><main>
+<section class="gacha" aria-label="ランダムで選ぶ">
+{flt("p", [("all", "値段すべて"), ("lo", "〜5,000円"), ("mid", "5,000〜15,000円"), ("hi", "15,000円〜")])}
+{flt("g", [("all", "重さすべて"), ("light", "〜17g"), ("std", "17〜19g"), ("heavy", "19g〜")])}
+{flt("k", [("all", "素材すべて"), ("w", "タングステン"), ("b", "ブラス・ステンレス")])}
+<button type="button" class="go" id="go">バレルを引く 🎯</button>
+<p class="cnt" id="cnt"></p>
+<div id="res" aria-live="polite"></div>
+</section>
+<h2>掲載しているバレル（{len(bs)}本）</h2>
+<p class="note" style="color:var(--sub);font-size:14px">重さはバレル単体の重さです（商品名の重さはシャフト・フライトなどを付けた全体の重さのことがあります）。値段・在庫は変わるので、買う前にダーツハイブの商品ページで確かめてください。{e(bd.get("updated", ""))}時点。</p>
+<ul class="bls" id="bls">{"".join(lis)}</ul>
+<script>(function(){{
+var all=[].slice.call(document.querySelectorAll("#bls .bl")),f={{p:"all",g:"all",k:"all"}},res=document.getElementById("res"),go=document.getElementById("go"),cnt=document.getElementById("cnt");
+function ok(li){{var p=+li.dataset.p,g=+li.dataset.g,k=li.dataset.k;
+if(f.p!=="all"&&(!p||(f.p==="lo"&&p>=5000)||(f.p==="mid"&&(p<5000||p>=15000))||(f.p==="hi"&&p<15000)))return false;
+if(f.g!=="all"&&(!g||(f.g==="light"&&g>=17)||(f.g==="std"&&(g<17||g>=19))||(f.g==="heavy"&&g<19)))return false;
+if(f.k!=="all"&&k!==f.k)return false;return true}}
+function list(){{return all.filter(ok)}}
+function upd(){{var n=list().length;cnt.textContent="この条件で"+n+"本";go.disabled=!n}}
+document.querySelectorAll(".flt").forEach(function(box){{box.addEventListener("click",function(ev){{var b=ev.target.closest("button");if(!b)return;
+box.querySelectorAll("button").forEach(function(x){{x.setAttribute("aria-pressed",x===b?"true":"false")}});f[box.dataset.f]=b.dataset.v;upd()}})}});
+go.addEventListener("click",function(){{var c=list();if(!c.length)return;go.disabled=true;var t=0,n=12;
+(function tick(){{var li=c[Math.floor(Math.random()*c.length)];
+if(t<n){{res.innerHTML='<div class="spin">'+li.querySelector("h3").textContent+'</div>';t++;setTimeout(tick,60+t*12)}}
+else{{res.innerHTML="";var cl=li.cloneNode(true);var w=document.createElement("div");w.className="bl";w.innerHTML=cl.innerHTML;res.appendChild(w);go.disabled=false;go.textContent="もう1本引く 🎯"}}}})()}});
+upd()}})();</script>
+</main>'''
+    os.makedirs(os.path.join(ROOT, "barrel"), exist_ok=True)
+    html = page("ランダムバレル（ソフトダーツ）", f"ソフトダーツ用（2BA）のバレル{len(bs)}本から1本をランダムで選ぶページです。重さ・値段・素材でしぼりこみもでき、気になったバレルはそのままダーツハイブで見られます。", "barrel/", body, upd, "../")
+    html = html.replace("</style>", BARREL_CSS + "</style>", 1)
+    with open(os.path.join(ROOT, "barrel", "index.html"), "w", encoding="utf-8") as fo:
+        fo.write(html)
+    urls.append((SITE + "barrel/", bd.get("updated") or upd))
 
 
 def main():
@@ -254,6 +323,7 @@ def main():
             for g in sorted(os.listdir(os.path.join(ROOT, "guide"))):
                 if os.path.exists(os.path.join(ROOT, "guide", g, "index.html")):
                     urls.append((SITE + f"guide/{g}/", upd))
+    barrel_page(upd, urls)
     urls.append((SITE + "privacy.html", upd))
     with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
