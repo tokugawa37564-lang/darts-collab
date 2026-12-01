@@ -202,9 +202,45 @@ def page(title, desc, path, body, upd, up):
 """
 
 
+def yotei(items):
+    """トップページ（index.html）の <!--YOTEI--> と <!--/YOTEI--> の間に、
+    コラボの予定（予告・開催中）を JavaScript なしで読める形で書き込む。"""
+    p = os.path.join(ROOT, "index.html")
+    if not os.path.exists(p):
+        return
+    s = open(p, encoding="utf-8").read()
+    a, b = "<!--YOTEI-->", "<!--/YOTEI-->"
+    if a not in s or b not in s:
+        return
+    def mk(x):
+        return "・".join(MK.get(m, m) for m in x["m"])
+    def hm(v):
+        d = P(v)
+        return f" {d.hour}:{d.minute:02d}" if d and "T" in str(v) and (d.hour or d.minute) else ""
+    def li(x, when):
+        return f'<li><a href="#c-{e(x["id"])}"><span class="yd">{e(when)}</span><b>{e(x["t"])}</b><span class="ym">{e(mk(x))}</span></a></li>'
+    st = {x["id"]: state(x) for x in items}
+    soon = sorted([x for x in items if st[x["id"]] == "soon"], key=lambda x: P(x["s"]))
+    on = sorted([x for x in items if st[x["id"]] == "on" and x.get("e")], key=lambda x: end_of(x["e"]))
+    h = ['<section class="band" id="yotei" aria-labelledby="yoteiH"><div class="wrap">',
+         '<h2 id="yoteiH">ダーツライブ・フェニックスのコラボ予定</h2>',
+         f'<p class="ysub">これから始まるコラボと、開催中のコラボの終わる日をまとめています（{NOW.month}月{NOW.day}日時点）。</p>',
+         '<h3>これから始まるコラボ</h3>']
+    h.append('<ul class="ylist">' + "".join(li(x, fmt(x["s"]) + hm(x["s"]) + "〜") for x in soon) + "</ul>" if soon
+             else '<p class="ysub">いま発表されている予告はありません。</p>')
+    if on:
+        h.append("<h3>開催中（終わる日が近い順）</h3>")
+        h.append('<ul class="ylist">' + "".join(li(x, "〜" + fmt(x["e"]) + hm(x["e"]) + "まで") for x in on[:12]) + "</ul>")
+    h.append("</div></section>")
+    s = s[:s.index(a) + len(a)] + "\n" + "\n".join(h) + "\n" + s[s.index(b):]
+    with open(p, "w", encoding="utf-8") as f:
+        f.write(s)
+
+
 def main():
     d = json.load(open(os.path.join(ROOT, "data.json"), encoding="utf-8"))
     items, aff, upd = d["items"], d.get("aff", {}), d.get("updated", "")
+    yotei(items)
     cnt = Counter(t for x in items for t in x.get("tg", []))
     tags = [t for t in GENRES if cnt[t]] + sorted([t for t in cnt if t not in GENRES and cnt[t] >= MIN_ITEMS], key=lambda t: -cnt[t])
     out = os.path.join(ROOT, "tag")
