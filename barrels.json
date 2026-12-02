@@ -481,7 +481,8 @@
    "p": 8800,
    "u": "https://www.dartshive.jp/shopdetail/000000003961/",
    "player": "松本伊代",
-   "img": "https://makeshop-multi-images.akamaized.net/dartshive/shopimages/61/39/1_000000003961.jpg?1776997969"
+   "img": "https://makeshop-multi-images.akamaized.net/dartshive/shopimages/61/39/1_000000003961.jpg?1776997969",
+   "noimg": true
   },
   {
    "n": "PRIME SERIES HOT SHOT 2BA",
