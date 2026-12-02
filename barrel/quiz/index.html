@@ -44,7 +44,8 @@ var R=5,qs=[],k=0,sum=0,hist=[],el=document.getElementById("qz");
 var TN={p:"値段",b:"メーカー",g:"重さ"};
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function yen(v){return Math.round(v).toLocaleString("ja-JP")+"円"}
-function a8(u,m){return "https://px.a8.net/svt/ejp?a8mat="+(m||TM)+"&a8ejpredirect="+encodeURIComponent(u)}
+var A8=true;(function(){var i=new Image();i.onerror=function(){A8=false;document.querySelectorAll('#qz a[href*="a8ejpredirect="]').forEach(function(x){var m=x.href.match(/a8ejpredirect=([^&]+)/);if(m){x.href=decodeURIComponent(m[1]);var pr=x.querySelector(".pr");if(pr)pr.remove()}})};i.src="https://www12.a8.net/0.gif?a8mat="+TM})();
+function a8(u,m){return A8?"https://px.a8.net/svt/ejp?a8mat="+(m||TM)+"&a8ejpredirect="+encodeURIComponent(u):u}
 function shuf(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
 function pick(){var xs=shuf(B).slice(0,R),ts=shuf(["p","b","g",["p","b","g"][Math.floor(Math.random()*3)],["p","b","g"][Math.floor(Math.random()*3)]]);
  return xs.map(function(x,i){var t=ts[i];if(t==="g"&&x.g==null)t="p";return{x:x,t:t}})}
