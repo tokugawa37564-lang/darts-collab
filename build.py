@@ -166,7 +166,7 @@ GA = """<script async src="https://pagead2.googlesyndication.com/pagead/js/adsby
 
 FOOT = """<footer><p>当サイトは個人が運営する非公式のまとめで、各社の公式サイトではありません。期間や内容は変わることがあるので、参加・購入の前に各リンク先の公式ページで確認してください。作品名・商標は各権利者のものです。</p>
 <p>当サイトはアフィリエイトプログラムに参加しており、リンク経由の購入で運営者が紹介料を受け取ることがあります。Amazonのアソシエイトとして、当サイトは適格販売により収入を得ています。</p>
-<p><a href="{up}privacy.html">運営者情報・プライバシーポリシー</a>　<a href="{up}">トップページ</a>　<a href="{up}tag/">作品・ジャンル一覧</a>　<a href="{up}guide/">読み物</a>　<a href="{up}barrel/">ランダムバレル</a></p>
+<p><a href="{up}privacy.html">運営者情報・プライバシーポリシー</a>　<a href="{up}">トップページ</a>　<a href="{up}tag/">作品・ジャンル一覧</a>　<a href="{up}guide/">読み物</a>　<a href="{up}barrel/">ランダムバレル</a>　<a href="{up}barrel/quiz/">バレル値段当て</a></p>
 <p>最終更新：{upd}</p></footer>"""
 
 
@@ -235,7 +235,7 @@ def barrel_page(upd, urls):
 <div class="links"><a href="{e(x["u"])}" target="_blank" rel="noopener">ダーツハイブで見る ↗</a></div></li>''')
     flt = lambda key, opts: f'<div class="flt" data-f="{key}">' + "".join(f'<button type="button" data-v="{v}" aria-pressed="{"true" if v == "all" else "false"}">{t}</button>' for v, t in opts) + "</div>"
     body = f'''<header><a href="../">← ダーツコラボ情報まとめ</a>
-<h1>ランダムバレル</h1><p class="lead">次のバレル、運にまかせてみませんか。ボタンを押すと、ソフトダーツ用（2BA）のバレルを{len(bs)}本の中から1本ランダムで選びます。重さ・値段・素材でしぼりこみもできます。</p></header><main>
+<h1>ランダムバレル</h1><p class="lead">次のバレル、運にまかせてみませんか。ボタンを押すと、ソフトダーツ用（2BA）のバレルを{len(bs)}本の中から1本ランダムで選びます。重さ・値段・素材でしぼりこみもできます。</p><p class="lead">🎯 写真を見て値段を当てる<a href="quiz/" style="color:#2fbf71">「バレル値段当て」</a>もあります。</p></header><main>
 <section class="gacha" aria-label="ランダムで選ぶ">
 {flt("p", [("all", "値段すべて"), ("lo", "〜5,000円"), ("mid", "5,000〜15,000円"), ("hi", "15,000円〜")])}
 {flt("g", [("all", "重さすべて"), ("light", "〜17g"), ("std", "17〜19g"), ("heavy", "19g〜")])}
@@ -269,6 +269,85 @@ upd()}})();</script>
     with open(os.path.join(ROOT, "barrel", "index.html"), "w", encoding="utf-8") as fo:
         fo.write(html)
     urls.append((SITE + "barrel/", bd.get("updated") or upd))
+
+
+QUIZ_CSS = """.qz{max-width:560px;margin:0 auto}.qh{display:flex;justify-content:space-between;align-items:baseline;font-weight:800;margin:6px 0 10px}.qh small{color:var(--sub);font-weight:700}
+.ph{border:1px solid var(--line);border-radius:16px;background:#fff;min-height:220px;display:flex;align-items:center;justify-content:center;overflow:hidden;padding:8px}.ph img{max-width:100%;max-height:340px;height:auto;display:block;margin:0 auto}.ph a{display:block}
+.hint{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}.hint span{background:var(--chip);border-radius:999px;padding:4px 12px;font-size:14px}.hint b{font-weight:800}
+.gv{font-size:34px;font-weight:900;text-align:center;margin:8px 0 0;font-variant-numeric:tabular-nums}.gv small{font-size:16px}
+input[type=range]{width:100%;accent-color:var(--red);height:32px}
+.qb{display:block;width:100%;font:inherit;font-size:18px;font-weight:800;background:var(--red);color:#fff;border:0;border-radius:999px;padding:13px;margin:10px 0;cursor:pointer}.qb.sub{background:var(--ink);color:var(--bg)}
+.rv{border:2px solid var(--line);border-radius:16px;padding:14px 16px;margin:12px 0;background:var(--card)}.rv h3{margin:0 0 4px;font-size:17px;line-height:1.4}.rv .pt{font-size:28px;font-weight:900;color:var(--red)}
+.bar{position:relative;height:10px;background:var(--chip);border-radius:999px;margin:12px 0 22px}.bar i{position:absolute;top:-4px;width:4px;height:18px;border-radius:2px}.bar .a{background:var(--green)}.bar .g{background:var(--red)}.bar em{position:absolute;top:16px;font-size:11px;font-style:normal;color:var(--sub);transform:translateX(-50%);white-space:nowrap}
+.rv .links a{font-size:14px}.fin{text-align:center}.fin .tot{font-size:44px;font-weight:900}.fin ol{text-align:left;padding-left:1.4em;font-size:14px}"""
+
+
+def quiz_page(upd, urls):
+    """barrels.json の写真付きバレルで、値段当てゲーム（barrel/quiz/）を作る。"""
+    p = os.path.join(ROOT, "barrels.json")
+    if not os.path.exists(p):
+        return
+    bs = [x for x in json.load(open(p, encoding="utf-8"))["barrels"] if x.get("img") and x.get("p") and not x.get("player")]
+    if len(bs) < 5:
+        return
+    try:
+        aff = json.load(open(os.path.join(ROOT, "data.json"), encoding="utf-8")).get("aff", {})
+    except Exception:
+        aff = {}
+    data = [{"n": x["n"], "b": x["b"], "g": x.get("g"), "w": x.get("w"), "m": x.get("mat"), "l": x.get("len"), "d": x.get("dia"), "p": x["p"], "u": x["u"], "i": x["img"]} for x in bs]
+    js_data = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
+    text_mat = aff.get("dartshive_a8mat", "")
+    body = f'''<header><a href="../">← ランダムバレル</a>
+<h1>バレル値段当て</h1><p class="lead">ダーツハイブで売っているソフトダーツ用バレルの写真とスペックを見て、値段を当てるゲームです。全5問、近いほど高得点（1問5,000点）。</p></header><main>
+<div class="qz" id="qz"><p style="text-align:center;color:var(--sub)">読み込み中…</p></div>
+<p class="note" style="color:var(--sub);font-size:13px;margin-top:24px">写真と値段はダーツハイブの商品ページのものです（{len(data)}本・{e(upd)}時点）。値段は変わることがあります。写真はA8.netの商品リンクで表示しています。</p>
+<script src="//statics.a8.net/ad/ad.js"></script>
+<script>(function(){{
+var B={js_data},TM="{text_mat}",PM="4BGWQ7+EPVT6A+2BM0+BWGDT",AID="4B28jDk-g7-vCDp6ZO";
+var R=5,qs=[],k=0,sum=0,hist=[],el=document.getElementById("qz");
+function esc(s){{return String(s).replace(/[&<>"]/g,function(c){{return{{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}}[c]}})}}
+function yen(v){{return Math.round(v).toLocaleString("ja-JP")+"円"}}
+function a8(u,m){{return "https://px.a8.net/svt/ejp?a8mat="+(m||TM)+"&a8ejpredirect="+encodeURIComponent(u)}}
+function pick(){{var a=B.slice();for(var i=a.length-1;i>0;i--){{var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}}return a.slice(0,R)}}
+var LO=Math.log(1000),HI=Math.log(100000);
+function v2p(v){{var x=Math.exp(LO+(HI-LO)*v/1000);return x<10000?Math.round(x/100)*100:Math.round(x/500)*500}}
+function p2v(p){{return Math.max(0,Math.min(1000,(Math.log(p)-LO)/(HI-LO)*1000))}}
+function score(g,p){{return Math.round(5000*Math.exp(-2*Math.abs(Math.log(g/p))))}}
+function photo(x){{var box=document.getElementById("ph");box.innerHTML='<span class="a8ad '+AID+'"></span>';
+ var done=false;try{{if(window.a8adscript){{a8adscript("body").showAd({{"req":{{"mat":PM,"alt":"商品リンク","id":AID}},"goods":{{"ejp":x.u,"imu":x.i}}}});}}}}catch(e){{}}
+ setTimeout(function(){{if(!box.querySelector("img")){{box.innerHTML='<a href="'+esc(a8(x.u,PM))+'" target="_blank" rel="nofollow sponsored noopener"><img src="'+esc(x.i)+'" alt="バレルの写真"></a>'}}
+  var im=box.querySelector("img");if(im){{im.onerror=function(){{box.innerHTML='<p style="color:#666">写真を読み込めませんでした</p>'}}}}}},1500)}}
+function chip(t,v){{return v==null||v===""?"":'<span>'+t+' <b>'+esc(v)+'</b></span>'}}
+function q(){{var x=qs[k];
+ el.innerHTML='<div class="qh"><span>第'+(k+1)+'問 / '+R+'</span><small>合計 '+sum.toLocaleString()+' 点</small></div><div class="ph" id="ph"></div>'+
+ '<div class="hint">'+chip("メーカー",x.b)+chip("重さ",x.g!=null?x.g+"g":null)+chip("素材",x.w?"タングステン"+x.w+"%":x.m)+chip("長さ",x.l!=null?x.l+"mm":null)+chip("最大径",x.d!=null?x.d+"mm":null)+'</div>'+
+ '<div class="gv" id="gv"></div><input type="range" id="rg" min="0" max="1000" value="'+Math.round(p2v(10000))+'" aria-label="値段"><div style="display:flex;justify-content:space-between;font-size:12px;color:var(--sub)"><span>1,000円</span><span>10,000円</span><span>100,000円</span></div>'+
+ '<button class="qb" id="ok">この値段で決定 🎯</button>';
+ photo(x);var rg=document.getElementById("rg"),gv=document.getElementById("gv");
+ function sh(){{gv.innerHTML=v2p(+rg.value).toLocaleString("ja-JP")+'<small>円</small>'}}rg.oninput=sh;sh();
+ document.getElementById("ok").onclick=function(){{ans(v2p(+rg.value))}}}}
+function ans(g){{var x=qs[k],s=score(g,x.p);sum+=s;hist.push([x,g,s]);
+ var pa=p2v(x.p)/10,pg=p2v(g)/10,ok=document.getElementById("ok");ok.remove();document.getElementById("rg").disabled=true;
+ var r=document.createElement("div");r.className="rv";
+ r.innerHTML='<div class="pt">+'+s.toLocaleString()+' 点</div><h3>'+esc(x.b)+'　'+esc(x.n)+'</h3><div>正解 <b>'+yen(x.p)+'</b>　あなた '+yen(g)+'</div>'+
+ '<div class="bar"><i class="a" style="left:'+pa+'%"></i><i class="g" style="left:'+pg+'%"></i><em style="left:'+pa+'%">正解</em><em style="left:'+pg+'%;top:-20px">あなた</em></div>'+
+ '<div class="links"><a href="'+esc(a8(x.u))+'" target="_blank" rel="nofollow sponsored noopener"><span class="pr">PR</span>ダーツハイブで見る ↗</a></div>';
+ el.appendChild(r);var b=document.createElement("button");b.className="qb";b.textContent=k+1<R?"次の問題へ →":"結果を見る";b.onclick=function(){{k++;k<R?q():fin()}};el.appendChild(b);b.scrollIntoView({{behavior:"smooth",block:"nearest"}})}}
+function fin(){{var t=sum,rank=t>=20000?"値段ソムリエ 🏆":t>=15000?"ダーツショップ店員級 🎯":t>=10000?"なかなかの目利き 👍":t>=5000?"これから伸びる 🔰":"バレル沼の入口 🌀";
+ var share="バレル値段当てで "+t.toLocaleString()+" / 25,000点でした（"+rank+"）";
+ el.innerHTML='<div class="fin"><p>あなたの合計</p><div class="tot">'+t.toLocaleString()+'<small style="font-size:18px"> / 25,000</small></div><p><b>'+rank+'</b></p></div><ol>'+
+ hist.map(function(h){{return '<li>'+esc(h[0].n)+'：正解 '+yen(h[0].p)+' / あなた '+yen(h[1])+'（'+h[2].toLocaleString()+'点）　<a href="'+esc(a8(h[0].u))+'" target="_blank" rel="nofollow sponsored noopener">見る↗</a></li>'}}).join("")+'</ol>'+
+ '<button class="qb" id="again">もう一回 🎯</button><a class="qb sub" style="text-align:center;text-decoration:none" target="_blank" rel="noopener" href="https://x.com/intent/post?text='+encodeURIComponent(share)+'&url='+encodeURIComponent("https://darts-collab.com/barrel/quiz/?utm_source=x&utm_campaign=quiz_share")+'&hashtags=ダーツ">Xで結果をシェア</a>';
+ document.getElementById("again").onclick=start;el.scrollIntoView({{behavior:"smooth"}})}}
+function start(){{qs=pick();k=0;sum=0;hist=[];q()}}
+start()}})();</script>
+</main>'''
+    os.makedirs(os.path.join(ROOT, "barrel", "quiz"), exist_ok=True)
+    html = page("バレル値段当て", f"ダーツハイブで売っているソフトダーツ用バレルの写真とスペックを見て、値段を当てるゲーム。全5問、近いほど高得点。", "barrel/quiz/", body, upd, "../../")
+    html = html.replace("</style>", QUIZ_CSS + "</style>", 1)
+    with open(os.path.join(ROOT, "barrel", "quiz", "index.html"), "w", encoding="utf-8") as fo:
+        fo.write(html)
+    urls.append((SITE + "barrel/quiz/", upd))
 
 
 def main():
@@ -324,6 +403,7 @@ def main():
                 if os.path.exists(os.path.join(ROOT, "guide", g, "index.html")):
                     urls.append((SITE + f"guide/{g}/", upd))
     barrel_page(upd, urls)
+    quiz_page(upd, urls)
     urls.append((SITE + "privacy.html", upd))
     with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
