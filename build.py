@@ -339,7 +339,7 @@ def quiz_page(upd, urls):
     p = os.path.join(ROOT, "barrels.json")
     if not os.path.exists(p):
         return
-    bs = [x for x in json.load(open(p, encoding="utf-8"))["barrels"] if x.get("img") and x.get("p") and not x.get("player")]
+    bs = [x for x in json.load(open(p, encoding="utf-8"))["barrels"] if x.get("img") and x.get("p") and not x.get("noimg")]
     if len(bs) < 5:
         return
     try:
