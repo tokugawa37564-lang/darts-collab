@@ -185,7 +185,8 @@ def a8dh(html):
     return re.sub(r'<a href="()(https?://(?:www\.)?dartshive\.jp[^"]*)"(\s+target="[^"]*")?\s+rel="[^"]*">', rep, html)
 
 
-def page(title, desc, path, body, upd, up):
+def page(title, desc, path, body, upd, up, img=None):
+    img = img or SITE + "ogp.png"
     body = a8dh(body)
     url = SITE + path
     return f"""<!DOCTYPE html>
@@ -193,7 +194,7 @@ def page(title, desc, path, body, upd, up):
 <title>{e(title)}｜ダーツコラボ情報まとめ</title><meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{e(url)}"><meta property="og:type" content="article"><meta property="og:site_name" content="ダーツコラボ情報まとめ">
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{e(url)}">
-<meta property="og:image" content="{SITE}ogp.png"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="{e(img)}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{e(img)}">
 {GA}<style>{CSS}</style></head><body>
 <div class="ribbon">非公式のファンまとめサイトです。ダーツライブ・フェニックス・各ダーツショップとは関係ありません。</div>
 {body}
@@ -355,7 +356,7 @@ def quiz_page(upd, urls):
     js_brands = json.dumps(brands, ensure_ascii=False).replace("</", "<\\/")
     body = f'<header><a href="../">← ランダムバレル</a>\n<h1>バレルゲッサー</h1><p class="lead">ダーツハイブで売っているソフトダーツ用バレルの写真とスペックを見て、<b>値段・メーカー・重さ</b>のどれかを当てるゲームです。問題ごとに何を当てるかが変わります。全5問、1問5,000点。</p></header><main>\n<div class="qz" id="qz"><p style="text-align:center;color:var(--sub)">読み込み中…</p></div>\n<p class="note" style="color:var(--sub);font-size:13px;margin-top:24px">写真・値段・スペックはダーツハイブの商品ページのものです（{len(data)}本・{e(upd)}時点）。値段は変わることがあります。重さはバレル単体の重さです。写真はA8.netの商品リンクで表示しています。</p>\n<script src="//statics.a8.net/ad/ad.js"></script>\n<script>' + QUIZ_JS.replace("__DATA__", js_data).replace("__BRANDS__", js_brands).replace("__TM__", text_mat) + '</script>\n</main>'
     os.makedirs(os.path.join(ROOT, "barrel", "quiz"), exist_ok=True)
-    html = page("バレルゲッサー（値段・メーカー・重さ当て）", "ダーツハイブで売っているソフトダーツ用バレルの写真とスペックを見て、値段・メーカー・重さを当てるゲーム。全5問、1問5,000点。", "barrel/quiz/", body, upd, "../../")
+    html = page("バレルゲッサー（値段・メーカー・重さ当て）", "ダーツハイブで売っているソフトダーツ用バレルの写真とスペックを見て、値段・メーカー・重さを当てるゲーム。全5問、1問5,000点。", "barrel/quiz/", body, upd, "../../", img=SITE + "barrel/quiz/ogp.png")
     html = html.replace("</style>", QUIZ_CSS + "</style>", 1)
     with open(os.path.join(ROOT, "barrel", "quiz", "index.html"), "w", encoding="utf-8") as fo:
         fo.write(html)
