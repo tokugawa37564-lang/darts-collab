@@ -75,7 +75,7 @@ h2{font-size:clamp(22px,3vw,28px);margin:0 0 18px;font-weight:900}
 .st-on{background:var(--red);color:#fff}.st-soon{background:var(--green);color:#fff}
 .st-end{background:var(--chip);color:var(--sub)}.st-check{background:#f2b31b;color:#1a1400}
 .mk{border:1px solid var(--line);color:var(--sub)}
-.card h3{margin:0;font-size:19px;line-height:1.35}
+.card h3{margin:2px 0 1px;font-size:16.5px;line-height:1.35}
 .when{font-size:14px;color:var(--sub)}
 .left{font-weight:700;color:var(--red)}.left.g{color:var(--green)}
 .alert{font-size:14px;background:light-dark(#fff1f2,#2a1416);border-radius:8px;padding:8px 10px}
@@ -89,7 +89,7 @@ h2{font-size:clamp(22px,3vw,28px);margin:0 0 18px;font-weight:900}
 .links a{font-size:14px;text-decoration:none;border:1px solid var(--line);border-radius:8px;padding:8px 12px;min-height:40px;display:inline-flex;align-items:center}
 .cimg{display:block;margin:10px 0 4px;border-radius:10px;overflow:hidden}.cimg img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#1b1b1b}
 .td details>summary .sm1{display:flex;align-items:center;gap:10px}.td .sthumb{width:92px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:#1b1b1b}.td .sm1t{display:block;min-width:0}
-.shops{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}.shop{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:10px;padding:6px 10px 6px 6px;text-decoration:none;font-size:14px;color:var(--ink)}.shop img{width:44px;height:44px;object-fit:cover;border-radius:6px;background:#fff}.shop.noi{padding:8px 12px}
+.shops{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}.shop{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:10px;padding:6px 10px 6px 6px;text-decoration:none;font-size:14px;color:var(--ink)}.shop img{width:44px;height:44px;object-fit:cover;border-radius:6px;background:#fff}.shop.noi{padding:8px 12px}.shop.sm{padding:3px 9px 3px 3px;font-size:13px;gap:6px;border-radius:8px}.shop.sm img{width:34px;height:34px;border-radius:5px}.shop.sm.noi{padding:5px 10px}
 .links a:hover{border-color:var(--ink)}
 .links a.ad{border-color:light-dark(#f0c9cc,#4a2226)}
 .pr{font-size:11px;font-weight:700;color:var(--sub);border:1px solid var(--line);border-radius:4px;padding:0 4px;margin-right:6px}
@@ -97,10 +97,9 @@ h2{font-size:clamp(22px,3vw,28px);margin:0 0 18px;font-weight:900}
 .jump a{flex:none;text-decoration:none;padding:6px 12px;border-radius:999px;background:var(--chip)}
 .sub2{font-size:14px;color:var(--sub);margin:-10px 0 16px}
 details.card{gap:0}
-details.card summary{cursor:pointer;list-style:none;display:flex;flex-direction:column;gap:6px}
+details.card summary{cursor:pointer;list-style:none;display:block}
 details.card summary::-webkit-details-marker{display:none}
-details.card summary::after{content:"くわしく見る ▾";font-size:13px;color:var(--sub)}
-details.card[open] summary::after{content:"閉じる ▴"}
+.card .sm1{display:flex;gap:10px;align-items:flex-start}.card .sthumb{width:92px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:#1b1b1b}.card .sm1t{display:block;min-width:0}.card .tog2{display:inline-block;margin-top:5px;font-size:12px;color:var(--sub);border:1px solid var(--line);border-radius:999px;padding:1px 10px}.card .tog2::after{content:" ▾"}details.card[open] .tog2{display:none}
 details.card .in{display:flex;flex-direction:column;gap:10px;padding-top:10px}
 h2 .ct{font-size:15px;color:var(--sub);font-weight:700;margin-left:8px}
 .empty{padding:28px;border:1px dashed var(--line);border-radius:14px;color:var(--sub);text-align:center}
@@ -344,6 +343,7 @@ const kwOf=x=>x?(x.mq||(x.tg||[]).filter(t=>!GEN.includes(t)).slice(-1)[0]||shor
 const fmLinks=q=>Array.isArray(q)?q.map(fmLinks).join(""):`<a class="ad" href="${esc("https://jp.mercari.com/search?"+(AFF.mercari?"afid="+encodeURIComponent(AFF.mercari)+"&":"")+"keyword="+encodeURIComponent(q)+"&category_id=773")}" target="_blank" rel="sponsored noopener"><span class="pr">PR</span>メルカリで「${esc(q)}」を探す ↗</a>`;
 const adLinks=q=>Array.isArray(q)?q.map(adLinks).join(""):fmLinks(q)+(AFF.amazon?`<a class="ad" href="${esc(amz(q))}" target="_blank" rel="sponsored noopener"><span class="pr">PR</span>Amazonで探す ↗</a>`:"")+((AFF.rakuten||AFF.moshimo_a_id||AFF.rakuten_a8)?`<a class="ad" href="${esc(rkt(q))}"${AFF.rakuten_a8?` data-a8="${esc(rktU(q))}"`:""} target="_blank" rel="sponsored noopener"><span class="pr">PR</span>楽天で「${esc(q)}」を探す ↗</a>`:"");
 const lk=s=>String(s).split(/(\[[^\]]+\]\(https?:\/\/[^)\s]+\))/).map(p=>{const m=p.match(/^\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)$/);return m?`<a href="${esc(m[2])}" target="_blank" rel="noopener">${esc(m[1])}</a>`:esc(p)}).join("");
+const shopSm=([n,u,im])=>im?`<a class="shop sm" href="${esc(u)}" target="_blank" rel="noopener"><img src="${esc(im)}" alt="" loading="lazy">${esc(n)} ↗</a>`:`<a class="shop noi sm" href="${esc(u)}" target="_blank" rel="noopener">${esc(n)} ↗</a>`;
 const block=(cls,name,arr)=>arr&&arr.length?`<div class="kind ${cls}"><h4><i></i>${name}</h4><ul>${arr.map(p=>`<li>${lk(p)}</li>`).join("")}</ul></div>`:"";
 const card=x=>{
   let when=`${fmt(x.s)}${x.sApprox?"ごろ":""}〜${x.e?fmt(x.e):""}`,left="",alert="";
@@ -353,10 +353,9 @@ const card=x=>{
   const showD=K!=="goods",showG=K!=="digital";
   const shopQ=x.goods&&x.goods.length&&x.st!=="soon"?kwOf(x):null;
   const hero=x.img||((x.yt||[]).length&&ytId(x.yt[0][1])?"https://i.ytimg.com/vi/"+ytId(x.yt[0][1])+"/hqdefault.jpg":"")||((x.shops||[]).find(s=>s[2])||[])[2]||"";
-  const head=`<div class="top"><span class="tag st-${x.st}">${lab(x)}</span>${x.m.map(m=>`<span class="tag mk">${esc(mk[m]||m)}</span>`).join("")}</div>
-    <h3>${esc(x.t)}</h3>${(x.tg||[]).length?`<div class="tgs">${x.tg.map(t=>`<button type="button" class="tg" data-tg="${esc(t)}">#${esc(t)}</button>`).join("")}</div>`:""}
-    <div class="when">${when} ${left}</div>${hero?`<span class="cimg"><img src="${esc(hero)}" alt="" loading="lazy"></span>`:""}`;
-  const inner=`${alert}
+  const th1=x.img||((x.yt||[]).length&&ytId(x.yt[0][1])?"https://i.ytimg.com/vi/"+ytId(x.yt[0][1])+"/mqdefault.jpg":"")||((x.shops||[]).find(s=>s[2])||[])[2]||"";
+  const head=`<span class="sm1">${th1?`<img class="sthumb" src="${esc(th1)}" alt="" loading="lazy">`:""}<span class="sm1t"><span class="top"><span class="tag st-${x.st}">${lab(x)}</span>${x.m.map(m=>`<span class="tag mk">${esc(mk[m]||m)}</span>`).join("")}</span><h3>${esc(x.t)}</h3><span class="when">${when} ${left}</span>${(x.tg||[]).length?`<span class="tgs">${x.tg.map(t=>`<button type="button" class="tg" data-tg="${esc(t)}">#${esc(t)}</button>`).join("")}</span>`:""}<span class="tog2">詳しく</span></span></span>`;
+  const inner=`${hero?`<span class="cimg"><img src="${esc(hero)}" alt="" loading="lazy"></span>`:""}${alert}
     ${showD?block("k-d","デジタルコンテンツ",x.digital):""}
     ${showG?block("k-g","ダーツグッズ",x.goods):""}
     ${K==="all"?block("k-o","イベント・その他",x.other):""}
@@ -442,7 +441,7 @@ function todo(data){
   const soonLim=new Date(+now+7*864e5);
   const list=D.filter(x=>x.st==="on"||x.st==="check"||(x.st==="soon"&&P(x.s)<=soonLim));
   const row=x=>{const L=[],dg=x.digital||[],gd=x.goods||[];
-    if(x.todo&&x.todo.length){x.todo.forEach(o=>{if(o.e&&P(o.e)<now)return;const defl=o.k==="gd"?(x.shops||[]).map(([n,u])=>lnk(u,n)).join("<br>"):(o.k==="lt"||o.k==="fd")?lotLink(x,o.t):"";const h=o.u?lnk(o.u,o.ul||(isX(o.u)?"𝕏 応募の投稿":"公式ページ")):defl;
+    if(x.todo&&x.todo.length){x.todo.forEach(o=>{if(o.e&&P(o.e)<now)return;const defl=o.k==="gd"?(x.shops||[]).map(shopSm).join(" "):(o.k==="lt"||o.k==="fd")?lotLink(x,o.t):"";const h=o.u?lnk(o.u,o.ul||(isX(o.u)?"𝕏 応募の投稿":"公式ページ")):defl;
       const os=o.s&&P(o.s)>now?{s:o.s,S:P(o.s)}:null;L.push([o.k,"",o.t,h,o.e?P(o.e):null,os,o.e,o.pt!=null?o.pt:((o.s||o.e)?"":null),o.r,o.w])})}
     else{
     dg.filter(t=>/もらえ|プレゼント|獲得|特典|プレイ|累計|ポイント|シリアル|無料/.test(t)&&!/販売|再販|各\d|ファンダーツ|付属|カードに|カードごと|0Coin|会員/.test(t)).slice(0,2).forEach(t=>L.push(["pl","🎮遊ぶ",t]));
@@ -452,7 +451,7 @@ function todo(data){
     if(x.sub&&P(x.sub.e)>now&&x.sub.e!==x.e)L.push(["dl","⏰締め切り",`${x.sub.t}：${md(x.sub.e)}まで`,"",P(x.sub.e)]);
     {const pc=(x.pr||[]).filter(t=>/Coin|デジコン|デジタルコンテンツ/.test(t)&&!/^0Coin|無料/.test(t));const ds=dg.filter(t=>/販売|再販/.test(t));if(pc.length||ds.length)L.push(["dc","💿買う",pc.length?pc.slice(0,2).join("／"):ds[0].replace(/^【[^】]*】/,"")])}
     const sales=gd.filter(t=>/^【(予約販売|受注販売|販売|会場販売|会場先行販売|店舗販売)】|発売|販売中/.test(t));
-    if(sales.length||(x.shops||[]).length){const sh=(x.shops||[]).map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)} ↗</a>`).join("<br>");L.push(["gd","🛒買う",(sales[0]||"グッズ販売中").replace(/^【[^】]*】/,""),sh])}
+    if(sales.length||(x.shops||[]).length){const sh=(x.shops||[]).map(shopSm).join(" ");L.push(["gd","🛒買う",(sales[0]||"グッズ販売中").replace(/^【[^】]*】/,""),sh])}
     }
     const ph=(x.ph||[]).map(p=>({...p,S:P(p.s),E:P(p.e)})),cur=ph.find(p=>p.S<=now&&now<p.E),nxt=ph.filter(p=>p.S>now).sort((a,b)=>a.S-b.S)[0];
     if(nxt)L.push(["nx","🔜次の弾",`${nxt.t}：${md(nxt.s)}〜${md(nxt.e)}${nxt.d?"　"+nxt.d:""}`,"",null,nxt]);
@@ -549,11 +548,11 @@ function renderCat(){
     const ph=s=>/PHOENicA|フェニックス/.test(s.n+(s.shop||""));
     const list=CARDS.filter(s=>C==="pc"?ph(s):!ph(s));
     note.textContent=(C==="pc"?"お店で販売されたコラボのフェニックスカード（PHOENicA）です。":"お店で販売されたコラボのダーツライブカードです（ダーツセットに付いているカードは「ダーツセット」に入れています）。")+`全${list.length}件。価格は税込。`;
-    const sl=s=>s.shops&&s.shops.length?s.shops.map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)} ↗</a>`).join("<br>")+`<div class="cn">${esc(s.shop)}</div>`:esc(s.shop);
+    const sl=s=>s.shops&&s.shops.length?s.shops.map(shopSm).join(" ")+`<div class="cn">${esc(s.shop)}</div>`:esc(s.shop);
     body.innerHTML=tbl(["発売","カード","買えるお店","価格"],list.slice().sort((a,b)=>P(b.when)-P(a.when)).map(s=>[fmt(s.when)+(s.approx?"ごろ":""),`<b>${esc(s.n)}</b><br>${s.c?cname(s.c):""}<div class="cn">${esc(s.note||"")}</div><div class="links" style="padding-top:6px">${fmLinks(s.mq||(s.c?[].concat(kwOf(byId(s.c)))[0]:short(s.n)).replace(/ダーツライブカード|DARTSLIVE CARD/,"").trim()+" ダーツライブカード")}</div>`,sl(s),esc(s.price)]));
   }else{
     note.textContent="お店で販売されたコラボのダーツセットです。抽選のプレゼント品は含みません。価格は税込。";
-    body.innerHTML=tbl(["発売・予約","ダーツセット","買えるお店","価格"],SETS.slice().sort((a,b)=>P(b.when)-P(a.when)).map(s=>{const x=byId(s.c);const q=x&&x.st!=="soon"?`<div class="links" style="padding-top:6px">${adLinks(s.mq||(s.c?kwOf(byId(s.c)):short(s.n)))}</div>`:"";return [fmt(s.when)+(s.approx?"ごろ":""),`<b>${esc(s.n)}</b><br>${cname(s.c)}<div class="cn">${esc(s.note||"")}</div>${q}`,(s.shops&&s.shops.length?s.shops.map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)} ↗</a>`).join("<br>")+`<div class="cn">${esc(s.shop)}</div>`:esc(s.shop)),esc(s.price)]}));
+    body.innerHTML=tbl(["発売・予約","ダーツセット","買えるお店","価格"],SETS.slice().sort((a,b)=>P(b.when)-P(a.when)).map(s=>{const x=byId(s.c);const q=x&&x.st!=="soon"?`<div class="links" style="padding-top:6px">${adLinks(s.mq||(s.c?kwOf(byId(s.c)):short(s.n)))}</div>`:"";return [fmt(s.when)+(s.approx?"ごろ":""),`<b>${esc(s.n)}</b><br>${cname(s.c)}<div class="cn">${esc(s.note||"")}</div>${q}`,(s.shops&&s.shops.length?s.shops.map(shopSm).join(" ")+`<div class="cn">${esc(s.shop)}</div>`:esc(s.shop)),esc(s.price)]}));
   }
 }
 document.getElementById("catBody").addEventListener("click",e=>{if(e.target.closest(".more")){MORE=true;renderCat()}});

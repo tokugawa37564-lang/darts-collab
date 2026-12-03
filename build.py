@@ -174,15 +174,28 @@ def card(x, aff, prefix):
             return f'<a class="shop noi" href="{e(u)}" target="_blank" rel="noopener">{e(n)} ↗</a>'
         shops = '<div class="kind k-s"><h4><i></i>買えるお店</h4><div class="shops">' + "".join(shp(en) for en in x["shops"]) + "</div></div>"
     ads = ad_links(kw_of(x), aff) if x.get("goods") and st != "soon" else ""
-    return f'''<article class="card" id="{e(x["id"])}">
-<div class="top"><span class="tag st-{st}">{label(x, st)}</span>{mk}</div>
-{f'<a class="cimg" href="{e(x["l"][0][1])}" target="_blank" rel="noopener"><img src="{e(x["img"])}" alt="" loading="lazy"></a>' if x.get("img") and not x.get("yt") and x.get("l") else (f'<span class="cimg"><img src="{e(x["img"])}" alt="" loading="lazy"></span>' if x.get("img") and not x.get("yt") else "")}
-<h3>{e(x["t"])}</h3><div class="tgs">{tags}</div>
-<div class="when">{when}</div>
+    th = x.get("img") or ""
+    if not th:
+        for en in x.get("yt") or []:
+            m = _YTID.search(en[1] or "")
+            if m:
+                th = f"https://i.ytimg.com/vi/{m.group(1)}/mqdefault.jpg"
+                break
+    if not th:
+        for en in x.get("shops") or []:
+            if len(en) > 2 and en[2]:
+                th = en[2]
+                break
+    cimg = f'<a class="cimg" href="{e(x["l"][0][1])}" target="_blank" rel="noopener"><img src="{e(x["img"])}" alt="" loading="lazy"></a>' if x.get("img") and not x.get("yt") and x.get("l") else (f'<span class="cimg"><img src="{e(x["img"])}" alt="" loading="lazy"></span>' if x.get("img") and not x.get("yt") else "")
+    return f'''<details class="card" id="{e(x["id"])}">
+<summary><span class="sm1">{f'<img class="sthumb" src="{e(th)}" alt="" loading="lazy">' if th else ""}<span class="sm1t"><span class="top"><span class="tag st-{st}">{label(x, st)}</span>{mk}</span><h3>{e(x["t"])}</h3><span class="when">{when}</span><span class="tgs">{tags}</span><span class="tog2">詳しく</span></span></span></summary>
+<div class="in">
+{cimg}
 {block("k-d", "デジタルコンテンツ", x.get("digital"))}{block("k-g", "ダーツグッズ", x.get("goods"))}{block("k-o", "イベント・その他", x.get("other"))}{block("k-p", "金額", x.get("pr"))}{shops}{yt_html(x.get("yt"))}
 <div class="links">{links}{ads}</div>
 <p class="back"><a href="../../#c-{e(x["id"])}">トップページで見る</a></p>
-</article>'''
+</div>
+</details>'''
 
 
 CSS = """:root{color-scheme:light dark;--bg:light-dark(#fff,#0d0f0e);--ink:light-dark(#121413,#eef1ee);--sub:light-dark(#5a605c,#a3aca6);--line:light-dark(#e3e6e3,#262b28);--card:light-dark(#fff,#151917);--red:#d3202c;--green:#12804a;--chip:light-dark(#f1f3f1,#1d221f)}
@@ -192,9 +205,11 @@ header{background:#111312;color:#eef1ee;padding:28px max(5vw,16px)}header a{colo
 h1{font-size:clamp(26px,6vw,40px);line-height:1.3;margin:10px 0}.lead{color:#c8cfca;max-width:46em}
 main{max-width:860px;margin:0 auto;padding:20px max(5vw,16px) 40px}h2{font-size:22px;margin:32px 0 12px}
 .card{border:1px solid var(--line);border-radius:16px;padding:18px;margin:14px 0;background:var(--card)}
+details.card summary{cursor:pointer;list-style:none;display:block}details.card summary::-webkit-details-marker{display:none}
+.card .sm1{display:flex;gap:10px;align-items:flex-start}.card .sthumb{width:92px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:#1b1b1b}.card .sm1t{display:block;min-width:0}.card .tog2{display:inline-block;margin-top:5px;font-size:12px;color:var(--sub);border:1px solid var(--line);border-radius:999px;padding:1px 10px}.card .tog2::after{content:" ▾"}details.card[open] .tog2{display:none}.card .in{padding-top:6px}
 .top{display:flex;gap:6px;flex-wrap:wrap}.tag{font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px}
 .st-on{background:var(--red);color:#fff}.st-soon{background:var(--green);color:#fff}.st-end,.st-check{background:var(--chip);color:var(--sub)}.mk{border:1px solid var(--line);color:var(--sub)}
-h3{font-size:19px;margin:8px 0 4px;line-height:1.4}.when{color:var(--sub);font-size:14px}
+h3{font-size:16.5px;margin:2px 0 1px;line-height:1.4}.when{color:var(--sub);font-size:14px}
 .tgs{display:flex;flex-wrap:wrap;gap:4px 10px}.tg{color:var(--green);font-size:13px;text-decoration:none}
 .kind{border-top:1px solid var(--line);margin-top:12px;padding-top:10px}.kind h4{margin:0;font-size:14px}.kind ul{margin:6px 0 0;padding-left:1.3em}
 .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.links a{font-size:14px;border:1px solid var(--line);border-radius:10px;padding:8px 12px;text-decoration:none}
