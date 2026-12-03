@@ -137,6 +137,23 @@ def block(cls, name, arr):
 _YTID = _re.compile(r"(?:youtu\.be/|[?&]v=|/(?:embed|shorts|live)/)([\w-]{11})")
 
 
+_YTG = [
+    ("アワード", lambda t, k: k == "アワードムービー" or "アワード" in t),
+    ("ライブエフェクト", lambda t, k: k == "ライブエフェクト" or "ライブエフェクト" in t),
+    ("テーマ", lambda t, k: k == "テーマ" or "テーマ" in t),
+    ("ファンダーツ", lambda t, k: k == "ファンダーツ" or "ファンダーツ" in t),
+    ("商品・特典", lambda t, k: k in ("グッズ特典", "商品", "製品紹介")),
+]
+
+
+def yt_grp(en):
+    t, u, k = (list(en) + ["", "", ""])[:3]
+    for name, f in _YTG:
+        if f(t or "", k or ""):
+            return name
+    return "その他"
+
+
 def yt_html(arr):
     if not arr:
         return ""
@@ -150,12 +167,20 @@ def yt_html(arr):
         return (f'<figure class="ytc"><a class="ytp" href="{e(u)}" target="_blank" rel="noopener" aria-label="再生：{e(t)}">'
                 f'<img src="https://i.ytimg.com/vi/{vid}/mqdefault.jpg" alt="" loading="lazy"><span class="ytb">▶</span></a>'
                 f"<figcaption>{cap}</figcaption></figure>")
-    head = "".join(one(en) for en in arr[:4])
-    more = ""
-    if len(arr) > 4:
-        more = (f'<details class="ytm"><summary>ほかの動画（{len(arr) - 4}本）▾</summary><div class="ytg">'
-                + "".join(one(en) for en in arr[4:]) + "</div></details>")
-    return f'<div class="kind k-y"><h4><i></i>動画で見る</h4><div class="ytg">{head}</div>{more}</div>'
+    if len(arr) <= 2:
+        return '<div class="kind k-y"><h4><i></i>動画で見る</h4><div class="ytg">' + "".join(one(en) for en in arr) + "</div></div>"
+    groups = {}
+    for en in arr:
+        groups.setdefault(yt_grp(en), []).append(en)
+    parts = []
+    for name in [n for n, _ in _YTG] + ["その他"]:
+        if name not in groups:
+            continue
+        g = groups[name]
+        parts.append(f'<div class="ytgh">{e(name)}（{len(g)}本）</div><div class="ytg">' + "".join(one(en) for en in g[:4]) + "</div>")
+        if len(g) > 4:
+            parts.append(f'<details class="ytm"><summary>ほかの{e(name)}（{len(g) - 4}本）▾</summary><div class="ytg">' + "".join(one(en) for en in g[4:]) + "</div></details>")
+    return '<div class="kind k-y"><h4><i></i>動画で見る</h4>' + "".join(parts) + "</div>"
 
 
 def card(x, aff, prefix):
@@ -226,7 +251,7 @@ h3{font-size:16.5px;margin:2px 0 1px;line-height:1.4}.when{color:var(--sub);font
 .kind{border-top:1px solid var(--line);margin-top:12px;padding-top:10px}.kind h4{margin:0;font-size:14px}.kind ul{margin:6px 0 0;padding-left:1.3em}
 .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.links a{font-size:14px;border:1px solid var(--line);border-radius:10px;padding:8px 12px;text-decoration:none}
 .ad{border-color:#f0c2c6!important}.pr{font-size:10px;border:1px solid var(--line);border-radius:4px;padding:0 4px;margin-right:6px;color:var(--sub)}
-.ytg{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin-top:6px}
+.ytgh{font-size:13px;font-weight:700;color:var(--sub);margin:10px 0 0}.ytg{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin-top:6px}
 .ytc{margin:0}.ytp{display:block;position:relative;border-radius:8px;overflow:hidden;aspect-ratio:16/9;background:#1b1b1b}
 .ytp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .ytb{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:52px;height:36px;border-radius:10px;background:#e00;color:#fff;font-size:16px;line-height:36px;text-align:center;box-shadow:0 2px 8px rgba(0,0,0,.4)}
