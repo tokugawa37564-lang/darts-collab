@@ -152,7 +152,7 @@ def sec_v(cls, name, arr, vids, sec, imgs=None):
             return "bonus"
         if _re.search(r"プレイ|もらえる|条件|抽選|遊ぶ|店舗|ポスター|QR|累計", p) and "play" in cs:
             return "play"
-        if _re.search(r"販売|購入|再販|ストア|Coin|全\d+種|特典|配布|無料", p) and "main" in cs:
+        if _re.search(r"販売|購入|再販|ストア|Coin|全\d+種|特典|配布|無料|交換", p) and "main" in cs:
             return "main"
         if g == "ファンダーツ" and "main" in cs:
             return "main"
@@ -197,17 +197,20 @@ def sec_v(cls, name, arr, vids, sec, imgs=None):
         p = _re.sub(r"\s+", "", p0.lower())
         t = _re.sub(r"\s+", "", t0.lower())
         toks = set(_re.findall(r"「([^」]{2,})」", p))
+        weak = set()
         for w in WORDS:
             if w in p:
                 toks.add(w)
+                weak.add(w)
+        toks.update(_re.findall(r"\d+(?:億|万)?回|\d+pt", p))
         for w in _re.findall(r"[ァ-ヶー]{3,}", p):
             if w in ("ライブエフェクト", "サウンドライブエフェクト", "ファンダーツ", "クリケット", "ゲーム", "プレイ", "サウンド", "ダーツライブ"):
                 continue
             toks.add(w)
             w2 = _re.sub(r"(ブース|セット|テーマ|エフェクト|ムービー)$", "", w)
-            if len(w2) >= 3 and w2 != w:
+            if len(w2) >= 4 and w2 != w:
                 toks.add(w2)
-        sc = sum(10 for w in toks if w and w in t)
+        sc = sum(3 if w in weak else 10 for w in toks if w and w in t)
         if cls == "main" and _re.search(r"販売|再販|ストア", p):
             sc += 6
         best = 0
