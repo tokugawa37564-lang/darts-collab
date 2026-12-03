@@ -191,13 +191,31 @@ def card(x, aff, prefix):
     inl = set(_re.findall(r"\((https?://[^)\s]+)\)", " ".join(sum([x.get(f) or [] for f in ("digital", "goods", "other", "pr")], []))))
     shop_urls = {en[1] for en in x.get("shops", [])}
     seen_l = set()
-    link_parts = []
+    link_pairs = []
     for n, u in x.get("l", []):
         if u in shop_urls or u in inl or u in seen_l:
             continue
         seen_l.add(u)
-        link_parts.append(f'<a href="{e(u)}" target="_blank" rel="noopener">{e(n)} ↗</a>')
-    links = "".join(link_parts)
+        link_pairs.append((n, u))
+    sec_has = {"d": bool(x.get("digital")), "g": bool(x.get("goods")), "o": bool(x.get("other"))}
+    camp_txt = {f: " ".join(x.get(f) or []) for f in ("digital", "goods", "other")}
+    bucket = {"top": [], "d": [], "g": [], "o": [], "s": []}
+    for n, u in link_pairs:
+        b = "top"
+        if "dartshive.jp" in u or _re.search(r"ハイブ|セット|グッズ", n):
+            b = "g" if sec_has["g"] else ("s" if x.get("shops") else "top")
+        elif "x.com" in u or "twitter.com" in u or _re.search(r"応募|フォロー|リポスト", n):
+            for f, key in (("digital", "d"), ("goods", "g"), ("other", "o")):
+                if _re.search(r"抽選|応募|フォロー|リポスト", camp_txt[f]):
+                    b = key
+                    break
+        elif _re.search(r"デジコン|テーマ|エフェクト|Coin", n, _re.I):
+            b = "d"
+        if b in ("d", "g", "o") and not sec_has[b]:
+            b = "top"
+        bucket[b].append(f'<a href="{e(u)}" target="_blank" rel="noopener">{e(n)} ↗</a>')
+    def links_div(a):
+        return f'<div class="links">{"".join(a)}</div>' if a else ""
     shops = ""
     if x.get("shops"):
         def shp(en):
@@ -206,7 +224,7 @@ def card(x, aff, prefix):
             if im:
                 return f'<a class="shop" href="{e(u)}" target="_blank" rel="noopener"><img src="{e(im)}" alt="" loading="lazy">{e(n)} ↗</a>'
             return f'<a class="shop noi" href="{e(u)}" target="_blank" rel="noopener">{e(n)} ↗</a>'
-        shops = '<div class="kind k-s"><h4><i></i>買えるお店</h4><div class="shops">' + "".join(shp(en) for en in x["shops"]) + "</div></div>"
+        shops = '<div class="kind k-s"><h4><i></i>買えるお店</h4><div class="shops">' + "".join(shp(en) for en in x["shops"]) + "</div>" + links_div(bucket["s"]) + "</div>"
     _kw = kw_of(x)
     if isinstance(_kw, list):
         _kw = _kw[0] if _kw else ""
@@ -224,12 +242,16 @@ def card(x, aff, prefix):
                 th = en[2]
                 break
     cimg = f'<a class="cimg" href="{e(x["l"][0][1])}" target="_blank" rel="noopener"><img src="{e(x["img"])}" alt="" loading="lazy"></a>' if x.get("img") and not x.get("yt") and x.get("l") else (f'<span class="cimg"><img src="{e(x["img"])}" alt="" loading="lazy"></span>' if x.get("img") and not x.get("yt") else "")
+    ads_div = f'<div class="links">{ads}</div>' if ads else ""
     return f'''<details class="card" id="{e(x["id"])}">
 <summary><span class="sm1">{f'<img class="sthumb" src="{e(th)}" alt="" loading="lazy">' if th else ""}<span class="sm1t"><span class="top"><span class="tag st-{st}">{label(x, st)}</span>{mk}</span><h3>{e(x["t"])}</h3><span class="when">{when}</span><span class="tgs">{tags}</span><span class="tog2">詳しく</span></span></span></summary>
 <div class="in">
 {cimg}
-<div class="links">{links}{ads}</div>
-{block("k-d", "デジタルコンテンツ", x.get("digital"))}{block("k-g", "ダーツグッズ", x.get("goods"))}{block("k-o", "イベント・その他", x.get("other"))}{block("k-p", "金額", x.get("pr"))}{shops}{yt_html(x.get("yt"))}
+{links_div(bucket["top"])}
+{block("k-d", "デジタルコンテンツ", x.get("digital"))}{links_div(bucket["d"])}
+{block("k-g", "ダーツグッズ", x.get("goods"))}{links_div(bucket["g"])}{ads_div}
+{block("k-o", "イベント・その他", x.get("other"))}{links_div(bucket["o"])}
+{block("k-p", "金額", x.get("pr"))}{shops}{yt_html(x.get("yt"))}
 <p class="back"><a href="../../#c-{e(x["id"])}">トップページで見る</a></p>
 </div>
 </details>'''

@@ -359,16 +359,28 @@ const card=x=>{
   const head=`<span class="sm1">${th1?`<img class="sthumb" src="${esc(th1)}" alt="" loading="lazy">`:""}<span class="sm1t"><span class="top"><span class="tag st-${x.st}">${lab(x)}</span>${x.m.map(m=>`<span class="tag mk">${esc(mk[m]||m)}</span>`).join("")}</span><h3>${esc(x.t)}</h3><span class="when">${when} ${left}</span>${(x.tg||[]).length?`<span class="tgs">${x.tg.map(t=>`<button type="button" class="tg" data-tg="${esc(t)}">#${esc(t)}</button>`).join("")}</span>`:""}<span class="tog2">詳しく</span></span></span>`;
   const inl=new Set((JSON.stringify([x.digital||[],x.goods||[],x.other||[],x.pr||[]]).match(/https?:\/\/[^"\s\\)]+/g)||[]));
   const seenL=new Set();
-  const linkBtns=(x.l||[]).filter(([n,u])=>!(x.shops||[]).some(p=>p[1]===u)&&!inl.has(u)&&!seenL.has(u)&&seenL.add(u)).map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)} ↗</a>`).join("");
+  const linkPairs=(x.l||[]).filter(([n,u])=>!(x.shops||[]).some(p=>p[1]===u)&&!inl.has(u)&&!seenL.has(u)&&seenL.add(u));
   const adQ=Array.isArray(shopQ)?shopQ[0]:shopQ;
-  const linksHtml=(linkBtns||adQ)?`<div class="links">${linkBtns}${adQ?adLinks(adQ):""}</div>`:"";
+  const secHas={d:showD&&(x.digital||[]).length>0,g:showG&&(x.goods||[]).length>0,o:K==="all"&&(x.other||[]).length>0};
+  const campTxt=f=>(x[f]||[]).join(" ");
+  const bucket={top:[],d:[],g:[],o:[],s:[]};
+  linkPairs.forEach(([n,u])=>{
+    let b="top";
+    if(/dartshive\.jp/.test(u)||/ハイブ|セット|グッズ/.test(n))b=secHas.g?"g":((x.shops||[]).length?"s":"top");
+    else if(/x\.com|twitter\.com/.test(u)||/応募|フォロー|リポスト/.test(n)){for(const f of ["digital","goods","other"]){if(/抽選|応募|フォロー|リポスト/.test(campTxt(f))){b=f==="digital"?"d":f==="goods"?"g":"o";break}}}
+    else if(/デジコン|テーマ|エフェクト|Coin/i.test(n))b="d";
+    if((b==="d"&&!secHas.d)||(b==="g"&&!secHas.g)||(b==="o"&&!secHas.o))b="top";
+    bucket[b].push(`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)} ↗</a>`);
+  });
+  if(adQ)bucket[showG?"g":"top"].push(adLinks(adQ));
+  const linksDiv=a=>a.length?`<div class="links">${a.join("")}</div>`:"";
   const inner=`${hero?`<span class="cimg"><img src="${esc(hero)}" alt="" loading="lazy"></span>`:""}${alert}
-    ${linksHtml}
-    ${showD?block("k-d","デジタルコンテンツ",x.digital):""}
-    ${showG?block("k-g","ダーツグッズ",x.goods):""}
-    ${K==="all"?block("k-o","イベント・その他",x.other):""}
+    ${linksDiv(bucket.top)}
+    ${showD?block("k-d","デジタルコンテンツ",x.digital):""}${linksDiv(bucket.d)}
+    ${showG?block("k-g","ダーツグッズ",x.goods):""}${linksDiv(bucket.g)}
+    ${K==="all"?block("k-o","イベント・その他",x.other):""}${linksDiv(bucket.o)}
     ${block("k-p","金額",x.pr)}
-    ${x.shops&&x.shops.length?`<div class="kind k-s"><h4><i></i>買えるお店</h4><div class="shops">${x.shops.map(([n,u,im])=>im?`<a class="shop" href="${esc(u)}" target="_blank" rel="noopener"><img src="${esc(im)}" alt="" loading="lazy">${esc(n)} ↗</a>`:`<a class="shop noi" href="${esc(u)}" target="_blank" rel="noopener">${esc(n)} ↗</a>`).join("")}</div></div>`:""}
+    ${x.shops&&x.shops.length?`<div class="kind k-s"><h4><i></i>買えるお店</h4><div class="shops">${x.shops.map(([n,u,im])=>im?`<a class="shop" href="${esc(u)}" target="_blank" rel="noopener"><img src="${esc(im)}" alt="" loading="lazy">${esc(n)} ↗</a>`:`<a class="shop noi" href="${esc(u)}" target="_blank" rel="noopener">${esc(n)} ↗</a>`).join("")}</div>${linksDiv(bucket.s)}</div>`:""}
     ${(x.yt||[]).length?`<div class="kind k-y"><h4><i></i>動画で見る</h4>${ytv(x.yt)}</div>`:""}`;
   return `<details class="card" id="c-${esc(x.id)}"><summary>${head}</summary><div class="in">${inner}</div></details>`};
 const norm=s=>String(s).normalize("NFKC").toLowerCase().replace(/[\u30a1-\u30f6]/g,c=>String.fromCharCode(c.charCodeAt(0)-96)).replace(/[\s『』「」【】（）()・×]/g,"");
