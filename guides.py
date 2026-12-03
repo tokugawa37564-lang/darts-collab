@@ -160,6 +160,41 @@ GUIDES = [
     ("vtuber-collabs", "VTuberとのダーツコラボまとめ",
      "ホロライブ・にじさんじ・ぶいすぽっ！など、VTuberとのダーツコラボを年ごとにまとめました。ボイス入りの演出や描き下ろしイラストが楽しめます。",
      "@@LIST:VTuber@@"),
+    ("trinidad-james", "TRiNiDAD『James』シリーズ紹介　管理人愛用のジェームス・ベイリーモデル",
+     "オーストラリアのジェームス・ベイリー選手モデル、TRiNiDADのJamesシリーズ（初代Kシリーズ・Type2・Type3）を、スペックやカットの違いと一緒にまとめました。当サイト管理人の愛用バレルです。",
+     """
+<p>TRiNiDAD（トリニダード）の<strong>James（ジェームス）</strong>は、オーストラリアのプロダーツプレイヤー、<strong>ジェームス・ベイリー選手</strong>のシグネチャーバレルです。初代のKシリーズから、PROシリーズのType2、Type3と世代を重ねてきました。どの世代も<strong>最大径6.3mm・全長47〜48mmのセミロングストレート</strong>という骨格は共通で、「重くて長い王道ストレート」がシリーズの個性です。当サイト管理人が全世代愛用しているバレルでもあります。</p>
+
+<h2>初代：Kシリーズ JAMES（2018年）</h2>
+<p>シリーズの原点です。タングステン90%で、価格は8,963円（税込）でした。幅広のリングカットが全面に入った、クセのない正統派ストレートで、グリップ位置を選ばないのが特徴です。</p>
+<ul>
+<li><strong>2BA</strong>：バレル単体19.2g／全長47.0mm／最大径6.3mm</li>
+<li><strong>STEEL</strong>：バレル単体19.7g／全長48.0mm／最大径6.3mm（2018年4月14日発売）</li>
+</ul>
+<p>ダーツハイブでは現在どちらも品切れです。<a href="https://www.dartshive.jp/shopdetail/000000002577/" rel="noopener">Kシリーズ JAMES 2BA（ダーツハイブ）</a>／<a href="https://www.dartshive.jp/shopdetail/000000001138/" rel="noopener">Kシリーズ JAMES STEEL（ダーツハイブ）</a></p>
+
+<h2>James Type2（2019年12月21日発売）</h2>
+<p><img src="https://makeshop-multi-images.akamaized.net/dartshive/itemimages/000000021672_svNDfBo.jpg" alt="TRiNiDAD PRO James Type2 2BA" style="max-width:320px;width:100%"></p>
+<p>PROシリーズになってタングステン95%に上がり、価格は11,000円（税込）。初代から重量がアップし、カット構成が見直されました。<strong>後方はしっかりかかるリングカット、前方は手離れを良くするために薄めの刻み＋ザラザラ感のあるカット</strong>で、前に持っても安定して飛ばせるバランス設計になっています。</p>
+<ul>
+<li><strong>2BA</strong>：バレル単体20.0g／全長47.0mm／最大径6.3mm</li>
+<li><strong>STEEL</strong>：バレル単体20.5g／全長48.0mm／最大径6.3mm</li>
+</ul>
+<p>ダーツハイブでは現在どちらも品切れです。<a href="https://www.dartshive.jp/shopdetail/000000021672/" rel="noopener">James Type2 2BA（ダーツハイブ）</a>／<a href="https://www.dartshive.jp/shopdetail/000000021673/" rel="noopener">James Type2 STEEL（ダーツハイブ）</a></p>
+
+<h2>James Type3（2024年2月23日発売）</h2>
+<p><img src="https://makeshop-multi-images.akamaized.net/dartshive/itemimages/000000042468_mMCXREK.jpg" alt="TRiNiDAD PRO James Type3 2BA" style="max-width:320px;width:100%"></p>
+<p>現行モデルです。価格は11,999円（税込）。スペックの数字はType2とほぼ同じまま、メインカットがリングカットから<strong>ステップカット</strong>に変わり、細やかなカット構成で「吸い付くようなグリップ感」になりました。フロントグリップのジェームス選手に合わせた設計ですが、リアのシャークカットをメイングリップにしても使えます。</p>
+<ul>
+<li><strong>2BA</strong>：タングステン95%／バレル単体20.0g／全長48.0mm／最大径6.3mm／重心センター</li>
+<li><strong>STEEL</strong>：タングステン90%／単体重量20.5g（ポイント含む）／全長48.0mm／最大径6.3mm／重心セミフロント</li>
+</ul>
+<p>2026年12月時点、ダーツハイブでは2BAが品切れ、<strong>STEELは在庫あり</strong>です。<a href="https://www.dartshive.jp/shopdetail/000000042468/" rel="noopener">James Type3 2BA（ダーツハイブ）</a>／<a href="https://www.dartshive.jp/shopdetail/000000042467/" rel="noopener">James Type3 STEEL（ダーツハイブ）</a></p>
+
+<h2>3世代の共通点と選び方</h2>
+<p>3世代とも、最大径6.3mm・全長47〜48mm・バレル単体約20g前後という<strong>セミロングストレートの王道スペック</strong>でそろっています。世代ごとの違いは主にカットの感触で、初代は幅広リングカットの素直なかかり、Type2は前後のカットの役割分担、Type3はステップカットの吸い付くようなグリップ感が持ち味です。「長め・重めのストレートで、前を持ってしっかり飛ばしたい」という人に合うシリーズです。</p>
+<p>ほかのTRiNiDADバレルも気になる人は、当サイトの<a href="../../barrel/quiz/">バレルゲッサー</a>で色々なバレルを眺めてみてください。</p>
+"""),
 ]
 
 
