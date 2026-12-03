@@ -165,7 +165,7 @@ def yt_html(arr):
             return f'<a href="{e(u)}" target="_blank" rel="noopener">▶ {e(k or "動画")}：{e(t)}{("（" + e(prc) + "）") if prc else ""} ↗</a>'
         vid = m.group(1)
         cap = (f"<b>{e(k)}</b>" if k else "") + (f"<b class=\"prc\">{e(prc)}</b>" if prc else "") + e(t)
-        return (f'<figure class="ytc"><a class="ytp" href="{e(u)}" target="_blank" rel="noopener" aria-label="再生：{e(t)}">'
+        return (f'<figure class="ytc"><a class="ytp" href="{e(u)}" target="_blank" rel="noopener" data-yt="{vid}" aria-label="再生：{e(t)}">'
                 f'<img src="https://i.ytimg.com/vi/{vid}/mqdefault.jpg" alt="" loading="lazy"><span class="ytb">▶</span></a>'
                 f"<figcaption>{cap}</figcaption></figure>")
     if len(arr) <= 2:
@@ -341,6 +341,7 @@ def page(title, desc, path, body, upd, up, img=None):
 <div class="ribbon">非公式のファンまとめサイトです。ダーツライブ・フェニックス・各ダーツショップとは関係ありません。</div>
 {body}
 {FOOT.format(up=up, upd=e(upd))}
+<script>(function(){{function sw(b,ap){{if(!b.isConnected)return;var f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+b.dataset.yt+(ap?"?autoplay=1&rel=0&playsinline=1":"?rel=0&playsinline=1");f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.title=b.getAttribute("aria-label")||"YouTube";f.className="ytf";b.replaceWith(f)}}var io="IntersectionObserver" in window?new IntersectionObserver(function(es){{es.forEach(function(en){{if(!en.isIntersecting)return;io.unobserve(en.target);var b=en.target,im=b.querySelector("img");if(!im)return;if(im.complete&&im.naturalWidth)sw(b,false);else im.addEventListener("load",function(){{sw(b,false)}},{{once:true}})}})}},{{rootMargin:"200px"}}):null;document.querySelectorAll(".ytp[data-yt]").forEach(function(b){{if(io)io.observe(b)}});document.addEventListener("click",function(ev){{var b=ev.target.closest(".ytp[data-yt]");if(!b)return;ev.preventDefault();ev.stopPropagation();sw(b,true)}},true)}})();</script>
 </body></html>
 """
 
