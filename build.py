@@ -140,63 +140,142 @@ def sec_v(cls, name, arr, vids, sec, imgs=None):
         kind = en[2] if len(en) > 2 else ""
         c = "play" if kind == "プレイ特典" else "bonus" if kind == "グッズ特典" else "main"
         groups.setdefault((yt_grp(en), c), []).append(en)
-    used = set()
     used_img = set()
-    def put(key):
-        used.add(key)
-        return yt_html(groups[key])
+
     def pick(p, g):
-        cs = [c for c in ("main", "play", "bonus") if (g, c) in groups and (g, c) not in used]
+        cs = [c for c in ("main", "play", "bonus") if (g, c) in groups]
         if not cs:
             return None
         if _re.search(r"付属|同梱", p) and "bonus" in cs:
             return "bonus"
         if _re.search(r"セット|カード", p) and _re.search(r"特典|収録|付き", p) and "bonus" in cs:
             return "bonus"
-        if _re.search(r"プレイ|もらえる|条件|抽選", p) and "play" in cs:
+        if _re.search(r"プレイ|もらえる|条件|抽選|遊ぶ|店舗|ポスター|QR|累計", p) and "play" in cs:
             return "play"
-        if _re.search(r"販売|購入|再販|ストア|Coin|全\d+種", p) and "main" in cs:
+        if _re.search(r"販売|購入|再販|ストア|Coin|全\d+種|特典|配布|無料", p) and "main" in cs:
             return "main"
         if g == "ファンダーツ" and "main" in cs:
             return "main"
         return None
-    body = ""
-    for p in arr or []:
-        body += f"<ul><li>{lk(p)}</li></ul>"
+
+    def claims_for(p):
+        ks = []
         if sec == "g":
-            if _re.search(r"ファンダーツ", p) and ("ファンダーツ", "main") in groups and ("ファンダーツ", "main") not in used:
-                body += put(("ファンダーツ", "main"))
-            if _re.search(r"セット|カード|グッズ|商品|フィギュア", p) and ("商品・特典", "main") in groups and ("商品・特典", "main") not in used:
-                body += put(("商品・特典", "main"))
+            if _re.search(r"ファンダーツ", p) and ("ファンダーツ", "main") in groups:
+                ks.append((("ファンダーツ", "main"), 0))
+            if _re.search(r"セット|カード|グッズ|商品|フィギュア", p) and ("商品・特典", "main") in groups:
+                ks.append((("商品・特典", "main"), 0))
         else:
             hits = []
             for rex, g in ((r"ファンダーツ", "ファンダーツ"), (r"ライブエフェクト", "ライブエフェクト"), (r"アワード", "アワード"), (r"テーマ", "テーマ")):
                 m = _re.search(rex, p)
-                if m:
+                if m and not (g == "テーマ" and p[max(0, m.start() - 5):m.start()] == "ピクチャー"):
                     hits.append((m.start(), g))
             for _, g in sorted(hits):
                 c = pick(p, g)
                 if c:
-                    body += put((g, c))
-            if _re.search(r"プレイ|ポイント|もらえる", p) and ("その他", "play") in groups and ("その他", "play") not in used:
-                body += put(("その他", "play"))
-            for ix, im in enumerate(imgs or []):
-                if ix in used_img:
-                    continue
-                cap = im[1] if len(im) > 1 else ""
-                if any(k in cap and k in p for k in ("ライブエフェクト", "ファンダーツ", "アワード", "テーマ")):
-                    used_img.add(ix)
-                    body += f'<figure class="rfig"><img src="{e(im[0])}" alt="" loading="lazy"><figcaption>{e(cap)}</figcaption></figure>'
-            if _re.search(r"デジタルコンテンツ|販売|再販|ストア", p):
+                    ks.append(((g, c), 0))
+            if _re.search(r"プレイ|ポイント|もらえる", p) and ("その他", "play") in groups:
+                ks.append((("その他", "play"), 0))
+            have = {k for k, _ in ks}
+            for nm in [n for n, _ in _YTG] + ["その他"]:
+                c = pick(p, nm)
+                if c and (nm, c) in groups and (nm, c) not in have:
+                    ks.append(((nm, c), 1))
+                    have.add((nm, c))
+            if _re.search(r"デジタルコンテンツ|販売|再販|ストア|交換", p):
+                have = {k for k, _ in ks}
                 for nm in [n for n, _ in _YTG] + ["その他"]:
-                    if nm == "ファンダーツ":
-                        continue
-                    if (nm, "main") in groups and (nm, "main") not in used:
-                        body += put((nm, "main"))
+                    if nm != "ファンダーツ" and (nm, "main") in groups and (nm, "main") not in have:
+                        ks.append(((nm, "main"), 1))
+        return ks
+
+    STOP = ("ライブエフェクト", "ムービーテーマ", "アワード", "ダーツライブ", "コラボ", "クリケット", "01ゲーム", "プレイ", "ゲーム", "特典", "日本ダーツ祭り", "ファンダーツ", "ピクチャーテーマ", "サウンド", "dartslive")
+    WORDS = ("コンプリート", "特典", "抽選", "プレイ", "もらえる", "セット", "カード", "同梱", "カウントアップ", "投票", "勝利", "秋葉原", "シリアル", "店舗", "祭り", "対象", "再販", "新作", "販売", "ロゴ", "ムービーテーマ", "アワード", "復刻")
+
+    def score(p0, t0, cls=None):
+        p = _re.sub(r"\s+", "", p0.lower())
+        t = _re.sub(r"\s+", "", t0.lower())
+        toks = set(_re.findall(r"「([^」]{2,})」", p))
+        for w in WORDS:
+            if w in p:
+                toks.add(w)
+        for w in _re.findall(r"[ァ-ヶー]{3,}", p):
+            if w in ("ライブエフェクト", "サウンドライブエフェクト", "ファンダーツ", "クリケット", "ゲーム", "プレイ", "サウンド", "ダーツライブ"):
+                continue
+            toks.add(w)
+            w2 = _re.sub(r"(ブース|セット|テーマ|エフェクト|ムービー)$", "", w)
+            if len(w2) >= 3 and w2 != w:
+                toks.add(w2)
+        sc = sum(10 for w in toks if w and w in t)
+        if cls == "main" and _re.search(r"販売|再販|ストア", p):
+            sc += 6
+        best = 0
+        for i in range(len(p)):
+            for j in range(i + 4, len(p) + 1):
+                s = p[i:j]
+                if len(s) > best and s in t and not any(w in s or s in w for w in STOP):
+                    best = len(s)
+        return sc + best
+
+    all_claims = [claims_for(p) for p in arr or []]
+    assign = {}
+    leftovers = {}
+    for key, vids2 in groups.items():
+        claimers = []
+        for bi, ks in enumerate(all_claims):
+            for k, wild in ks:
+                if k == key:
+                    claimers.append((bi, wild))
+        if not claimers:
+            leftovers[key] = vids2
+            continue
+        per = {}
+        if len(claimers) == 1:
+            per[claimers[0][0]] = list(vids2)
+        else:
+            spec = [c for c in claimers if not c[1]]
+            wild = [c for c in claimers if c[1]]
+            pool = spec if spec else wild
+            rest = []
+            for en in vids2:
+                bb, bs = -1, 0
+                for bi, _w in pool:
+                    s = score((arr or [])[bi], en[0], key[1])
+                    if s > bs:
+                        bs, bb = s, bi
+                if bb >= 0:
+                    per.setdefault(bb, []).append(en)
+                else:
+                    rest.append(en)
+            if rest:
+                if wild:
+                    per.setdefault(wild[0][0], []).extend(rest)
+                elif len(spec) == 1:
+                    per.setdefault(spec[0][0], []).extend(rest)
+                else:
+                    leftovers[key] = rest
+        assign[key] = per
+
+    body = ""
+    for bi, p in enumerate(arr or []):
+        body += f"<ul><li>{lk(p)}</li></ul>"
+        for key in groups:
+            vs = assign.get(key, {}).get(bi)
+            if vs:
+                body += yt_html(vs)
+        for ix, im in enumerate(imgs or []):
+            if ix in used_img:
+                continue
+            cap = im[1] if len(im) > 1 else ""
+            if any(k in cap and k in p for k in ("ライブエフェクト", "ファンダーツ", "アワード", "テーマ")):
+                used_img.add(ix)
+                body += f'<figure class="rfig"><img src="{e(im[0])}" alt="" loading="lazy"><figcaption>{e(cap)}</figcaption></figure>'
     for nm in [n for n, _ in _YTG] + ["その他"]:
         for c in ("main", "play", "bonus"):
-            if (nm, c) in groups and (nm, c) not in used:
-                body += put((nm, c))
+            rest = leftovers.get((nm, c)) or []
+            if rest:
+                body += yt_html(rest)
     for ix, im in enumerate(imgs or []):
         if ix not in used_img:
             cap = im[1] if len(im) > 1 else ""
@@ -210,10 +289,10 @@ _YTID = _re.compile(r"(?:youtu\.be/|[?&]v=|/(?:embed|shorts|live)/)([\w-]{11})")
 
 
 _YTG = [
-    ("アワード", lambda t, k: k == "アワードムービー" or "アワード" in t),
-    ("ライブエフェクト", lambda t, k: k == "ライブエフェクト" or "ライブエフェクト" in t),
-    ("テーマ", lambda t, k: k == "テーマ" or "テーマ" in t),
-    ("ファンダーツ", lambda t, k: k == "ファンダーツ" or "ファンダーツ" in t),
+    ("アワード", lambda t, k: k == "アワードムービー" or "アワード" in t or "AWARD MOVIE" in t.upper()),
+    ("ライブエフェクト", lambda t, k: k == "ライブエフェクト" or "ライブエフェクト" in t or "LIVE EFFECT" in t.upper() or "LE-DARTSLIVE" in t.upper()),
+    ("テーマ", lambda t, k: k == "テーマ" or "テーマ" in t or "MOVIE THEME" in t.upper() or "MT-DARTSLIVE" in t.upper()),
+    ("ファンダーツ", lambda t, k: k == "ファンダーツ" or "ファンダーツ" in t or "FUN DARTS" in t.upper()),
     ("商品・特典", lambda t, k: k in ("グッズ特典", "商品", "製品紹介")),
 ]
 
