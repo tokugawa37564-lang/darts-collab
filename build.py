@@ -209,6 +209,12 @@ h3{font-size:19px;margin:8px 0 4px;line-height:1.4}.when{color:var(--sub);font-s
 .shop img{width:44px;height:44px;object-fit:cover;border-radius:6px;background:#fff}
 .shop.noi{padding:8px 12px}
 .back{font-size:13px;margin:10px 0 0}.back a{color:var(--sub)}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.tcard{display:block;border:1px solid var(--line);border-radius:12px;overflow:hidden;text-decoration:none;background:var(--card)}
+.tcard img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;background:#1b1b1b}
+.tcard .tn2{display:block;padding:8px 10px;font-weight:700;font-size:14px;line-height:1.4}
+.tcard .tn2 small{display:block;font-weight:400;color:var(--sub);font-size:12px}
+.tcard .noimg{width:100%;aspect-ratio:16/10;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#262b28,#151917);color:#8a938c;font-size:26px}
 .idx{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none}.idx a{display:block;border:1px solid var(--line);border-radius:999px;padding:6px 14px;text-decoration:none;background:var(--chip);font-size:14px}
 footer{border-top:1px solid var(--line);padding:24px max(5vw,16px);font-size:13px;color:var(--sub);max-width:860px;margin:0 auto}"""
 
@@ -511,8 +517,24 @@ def main():
             f.write(page(title, desc, p, body, upd, "../../"))
         urls.append((SITE + p, upd))
     # 一覧ページ
+    def rep_img(t):
+        xs = sorted((x for x in items if t in x.get("tg", [])), key=lambda x: P(x["s"]) or NOW, reverse=True)
+        for x in xs:
+            for en in x.get("shops") or []:
+                if len(en) > 2 and en[2]:
+                    return en[2]
+        for x in xs:
+            for en in x.get("yt") or []:
+                m = _YTID.search(en[1] or "")
+                if m:
+                    return f"https://i.ytimg.com/vi/{m.group(1)}/mqdefault.jpg"
+        return ""
     def lis(ts):
-        return '<ul class="idx">' + "".join(f'<li><a href="{slug(t)}/">{e(t)}（{cnt[t]}）</a></li>' for t in ts) + "</ul>"
+        def one(t):
+            im = rep_img(t)
+            pic = f'<img src="{e(im)}" alt="" loading="lazy">' if im else '<span class="noimg">🎯</span>'
+            return f'<a class="tcard" href="{slug(t)}/">{pic}<span class="tn2">{e(t)}<small>{cnt[t]}件</small></span></a>'
+        return '<div class="tgrid">' + "".join(one(t) for t in ts) + "</div>"
     body = f'''<header><a href="../">← ダーツコラボ情報まとめ</a><h1>作品・ジャンル別まとめ</h1>
 <p class="lead">ダーツライブ・フェニックス・ダーツハイブのコラボを、作品やジャンルごとにまとめたページの一覧です。（　）の中は掲載件数です。</p></header><main>
 <h2>作品・シリーズ</h2>{lis([t for t in tags if t not in GENRES])}
