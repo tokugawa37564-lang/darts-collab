@@ -163,7 +163,16 @@ def card(x, aff, prefix):
     when = fmt(x["s"]) + ("ごろ" if x.get("sApprox") else "") + "〜" + (fmt(x["e"]) if x.get("e") else "")
     tags = "".join(f'<a class="tg" href="{prefix}{slug(t)}/">#{e(t)}</a>' for t in x.get("tg", []))
     mk = "".join(f'<span class="tag mk">{e(MK.get(m, m))}</span>' for m in x["m"])
-    links = "".join(f'<a href="{e(u)}" target="_blank" rel="noopener">{e(n)} ↗</a>' for n, u in x.get("l", []) if u not in {en[1] for en in x.get("shops", [])})
+    inl = set(_re.findall(r"\((https?://[^)\s]+)\)", " ".join(sum([x.get(f) or [] for f in ("digital", "goods", "other", "pr")], []))))
+    shop_urls = {en[1] for en in x.get("shops", [])}
+    seen_l = set()
+    link_parts = []
+    for n, u in x.get("l", []):
+        if u in shop_urls or u in inl or u in seen_l:
+            continue
+        seen_l.add(u)
+        link_parts.append(f'<a href="{e(u)}" target="_blank" rel="noopener">{e(n)} ↗</a>')
+    links = "".join(link_parts)
     shops = ""
     if x.get("shops"):
         def shp(en):
@@ -173,7 +182,10 @@ def card(x, aff, prefix):
                 return f'<a class="shop" href="{e(u)}" target="_blank" rel="noopener"><img src="{e(im)}" alt="" loading="lazy">{e(n)} ↗</a>'
             return f'<a class="shop noi" href="{e(u)}" target="_blank" rel="noopener">{e(n)} ↗</a>'
         shops = '<div class="kind k-s"><h4><i></i>買えるお店</h4><div class="shops">' + "".join(shp(en) for en in x["shops"]) + "</div></div>"
-    ads = ad_links(kw_of(x), aff) if x.get("goods") and st != "soon" else ""
+    _kw = kw_of(x)
+    if isinstance(_kw, list):
+        _kw = _kw[0] if _kw else ""
+    ads = ad_links(_kw, aff) if x.get("goods") and st != "soon" else ""
     th = x.get("img") or ""
     if not th:
         for en in x.get("yt") or []:
@@ -191,8 +203,8 @@ def card(x, aff, prefix):
 <summary><span class="sm1">{f'<img class="sthumb" src="{e(th)}" alt="" loading="lazy">' if th else ""}<span class="sm1t"><span class="top"><span class="tag st-{st}">{label(x, st)}</span>{mk}</span><h3>{e(x["t"])}</h3><span class="when">{when}</span><span class="tgs">{tags}</span><span class="tog2">詳しく</span></span></span></summary>
 <div class="in">
 {cimg}
-{block("k-d", "デジタルコンテンツ", x.get("digital"))}{block("k-g", "ダーツグッズ", x.get("goods"))}{block("k-o", "イベント・その他", x.get("other"))}{block("k-p", "金額", x.get("pr"))}{shops}{yt_html(x.get("yt"))}
 <div class="links">{links}{ads}</div>
+{block("k-d", "デジタルコンテンツ", x.get("digital"))}{block("k-g", "ダーツグッズ", x.get("goods"))}{block("k-o", "イベント・その他", x.get("other"))}{block("k-p", "金額", x.get("pr"))}{shops}{yt_html(x.get("yt"))}
 <p class="back"><a href="../../#c-{e(x["id"])}">トップページで見る</a></p>
 </div>
 </details>'''
