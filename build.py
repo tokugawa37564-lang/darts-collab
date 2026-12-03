@@ -115,10 +115,47 @@ def ad_links(q, aff):
     return out
 
 
+import re as _re
+def lk(s):
+    parts = _re.split(r'(\[[^\]]+\]\(https?://[^)\s]+\))', str(s))
+    out = []
+    for p in parts:
+        m = _re.fullmatch(r'\[([^\]]+)\]\((https?://[^)\s]+)\)', p)
+        if m:
+            out.append(f'<a href="{e(m.group(2))}" target="_blank" rel="noopener">{e(m.group(1))}</a>')
+        else:
+            out.append(e(p))
+    return "".join(out)
+
+
 def block(cls, name, arr):
     if not arr:
         return ""
-    return f'<div class="kind {cls}"><h4><i></i>{name}</h4><ul>' + "".join(f"<li>{e(p)}</li>" for p in arr) + "</ul></div>"
+    return f'<div class="kind {cls}"><h4><i></i>{name}</h4><ul>' + "".join(f"<li>{lk(p)}</li>" for p in arr) + "</ul></div>"
+
+
+_YTID = _re.compile(r"(?:youtu\.be/|[?&]v=|/(?:embed|shorts|live)/)([\w-]{11})")
+
+
+def yt_html(arr):
+    if not arr:
+        return ""
+    def one(en):
+        t, u, k = (list(en) + ["", "", ""])[:3]
+        m = _YTID.search(u or "")
+        if not m:
+            return f'<a href="{e(u)}" target="_blank" rel="noopener">▶ {e(k or "動画")}：{e(t)} ↗</a>'
+        vid = m.group(1)
+        cap = (f"<b>{e(k)}</b>" if k else "") + e(t)
+        return (f'<figure class="ytc"><a class="ytp" href="{e(u)}" target="_blank" rel="noopener" aria-label="再生：{e(t)}">'
+                f'<img src="https://i.ytimg.com/vi/{vid}/mqdefault.jpg" alt="" loading="lazy"><span class="ytb">▶</span></a>'
+                f"<figcaption>{cap}</figcaption></figure>")
+    head = "".join(one(en) for en in arr[:4])
+    more = ""
+    if len(arr) > 4:
+        more = (f'<details class="ytm"><summary>ほかの動画（{len(arr) - 4}本）▾</summary><div class="ytg">'
+                + "".join(one(en) for en in arr[4:]) + "</div></details>")
+    return f'<div class="kind k-y"><h4><i></i>動画で見る</h4><div class="ytg">{head}</div>{more}</div>'
 
 
 def card(x, aff, prefix):
@@ -126,16 +163,22 @@ def card(x, aff, prefix):
     when = fmt(x["s"]) + ("ごろ" if x.get("sApprox") else "") + "〜" + (fmt(x["e"]) if x.get("e") else "")
     tags = "".join(f'<a class="tg" href="{prefix}{slug(t)}/">#{e(t)}</a>' for t in x.get("tg", []))
     mk = "".join(f'<span class="tag mk">{e(MK.get(m, m))}</span>' for m in x["m"])
-    links = "".join(f'<a href="{e(u)}" target="_blank" rel="noopener">{e(n)} ↗</a>' for n, u in x.get("l", []) if u not in {v for _, v in x.get("shops", [])})
+    links = "".join(f'<a href="{e(u)}" target="_blank" rel="noopener">{e(n)} ↗</a>' for n, u in x.get("l", []) if u not in {en[1] for en in x.get("shops", [])})
     shops = ""
     if x.get("shops"):
-        shops = '<div class="kind k-s"><h4><i></i>買えるお店</h4><div class="links">' + "".join(f'<a href="{e(u)}" target="_blank" rel="noopener">{e(n)} ↗</a>' for n, u in x["shops"]) + "</div></div>"
+        def shp(en):
+            n, u = en[0], en[1]
+            im = en[2] if len(en) > 2 else ""
+            if im:
+                return f'<a class="shop" href="{e(u)}" target="_blank" rel="noopener"><img src="{e(im)}" alt="" loading="lazy">{e(n)} ↗</a>'
+            return f'<a class="shop noi" href="{e(u)}" target="_blank" rel="noopener">{e(n)} ↗</a>'
+        shops = '<div class="kind k-s"><h4><i></i>買えるお店</h4><div class="shops">' + "".join(shp(en) for en in x["shops"]) + "</div></div>"
     ads = ad_links(kw_of(x), aff) if x.get("goods") and st != "soon" else ""
     return f'''<article class="card" id="{e(x["id"])}">
 <div class="top"><span class="tag st-{st}">{label(x, st)}</span>{mk}</div>
 <h3>{e(x["t"])}</h3><div class="tgs">{tags}</div>
 <div class="when">{when}</div>
-{block("k-d", "デジタルコンテンツ", x.get("digital"))}{block("k-g", "ダーツグッズ", x.get("goods"))}{block("k-o", "イベント・その他", x.get("other"))}{block("k-p", "金額", x.get("pr"))}{shops}
+{block("k-d", "デジタルコンテンツ", x.get("digital"))}{block("k-g", "ダーツグッズ", x.get("goods"))}{block("k-o", "イベント・その他", x.get("other"))}{block("k-p", "金額", x.get("pr"))}{shops}{yt_html(x.get("yt"))}
 <div class="links">{links}{ads}</div>
 <p class="back"><a href="../../#c-{e(x["id"])}">トップページで見る</a></p>
 </article>'''
@@ -155,6 +198,16 @@ h3{font-size:19px;margin:8px 0 4px;line-height:1.4}.when{color:var(--sub);font-s
 .kind{border-top:1px solid var(--line);margin-top:12px;padding-top:10px}.kind h4{margin:0;font-size:14px}.kind ul{margin:6px 0 0;padding-left:1.3em}
 .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.links a{font-size:14px;border:1px solid var(--line);border-radius:10px;padding:8px 12px;text-decoration:none}
 .ad{border-color:#f0c2c6!important}.pr{font-size:10px;border:1px solid var(--line);border-radius:4px;padding:0 4px;margin-right:6px;color:var(--sub)}
+.ytg{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin-top:6px}
+.ytc{margin:0}.ytp{display:block;position:relative;border-radius:8px;overflow:hidden;aspect-ratio:16/9;background:#1b1b1b}
+.ytp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ytb{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:52px;height:36px;border-radius:10px;background:#e00;color:#fff;font-size:16px;line-height:36px;text-align:center;box-shadow:0 2px 8px rgba(0,0,0,.4)}
+.ytc figcaption{font-size:12.5px;line-height:1.45;margin-top:4px}.ytc figcaption b{font-size:11px;border:1px solid var(--line);border-radius:4px;padding:0 4px;margin-right:4px;color:var(--sub)}
+.ytm{margin-top:6px}.ytm>summary{cursor:pointer;font-size:13px;color:var(--sub);display:inline-block;border:1px solid var(--line);border-radius:999px;padding:3px 12px}
+.shops{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.shop{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:10px;padding:6px 10px 6px 6px;text-decoration:none;font-size:14px}
+.shop img{width:44px;height:44px;object-fit:cover;border-radius:6px;background:#fff}
+.shop.noi{padding:8px 12px}
 .back{font-size:13px;margin:10px 0 0}.back a{color:var(--sub)}
 .idx{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none}.idx a{display:block;border:1px solid var(--line);border-radius:999px;padding:6px 14px;text-decoration:none;background:var(--chip);font-size:14px}
 footer{border-top:1px solid var(--line);padding:24px max(5vw,16px);font-size:13px;color:var(--sub);max-width:860px;margin:0 auto}"""
@@ -212,7 +265,7 @@ BARREL_CSS = """.gacha{border:2px solid var(--line);border-radius:20px;padding:2
 .bls{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
 .bl{border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:var(--card)}.bl .bb{font-size:12px;color:var(--sub);font-weight:700}.bl h3{font-size:16px;margin:2px 0 6px;line-height:1.4}
 .sp{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:13px;color:var(--sub);margin:0 0 8px}.sp b{color:var(--ink)}
-.bl .links{margin-top:6px}.bl .links a{font-size:13px;padding:6px 10px}"""
+.bl .links{margin-top:6px}.bl .links a{font-size:13px;padding:6px 10px}.bl .bimg{display:block;width:100%;height:auto;border-radius:10px;margin:0 0 8px;background:#fff}"""
 
 
 def barrel_page(upd, urls):
@@ -230,8 +283,9 @@ def barrel_page(upd, urls):
         kind = "w" if x.get("w") else "b"
         price = f'{x["p"]:,}円' if x.get("p") else "—"
         pl = f'<span>選手モデル：<b>{e(x["player"])}</b></span>' if x.get("player") else ""
+        im = f'<img class="bimg" src="{e(x["img"])}" alt="{e(x["n"])}" loading="lazy">' if x.get("img") else ""
         lis.append(f'''<li class="bl" data-g="{x.get("g") or ""}" data-p="{x.get("p") or ""}" data-k="{kind}">
-<div class="bb">{e(x["b"])}</div><h3>{e(x["n"])}</h3>
+<div class="bb">{e(x["b"])}</div><h3>{e(x["n"])}</h3>{im}
 <div class="sp"><span>重さ <b>{num(x.get("g"), "g")}</b></span><span><b>{e(mat)}</b></span><span>長さ <b>{num(x.get("len"), "mm")}</b></span><span>最大径 <b>{num(x.get("dia"), "mm")}</b></span><span>価格 <b>{price}</b></span>{pl}</div>
 <div class="links"><a href="{e(x["u"])}" target="_blank" rel="noopener">ダーツハイブで見る ↗</a></div></li>''')
     flt = lambda key, opts: f'<div class="flt" data-f="{key}">' + "".join(f'<button type="button" data-v="{v}" aria-pressed="{"true" if v == "all" else "false"}">{t}</button>' for v, t in opts) + "</div>"
@@ -261,7 +315,7 @@ box.querySelectorAll("button").forEach(function(x){{x.setAttribute("aria-pressed
 go.addEventListener("click",function(){{var c=list();if(!c.length)return;go.disabled=true;var t=0,n=12;
 (function tick(){{var li=c[Math.floor(Math.random()*c.length)];
 if(t<n){{res.innerHTML='<div class="spin">'+li.querySelector("h3").textContent+'</div>';t++;setTimeout(tick,60+t*12)}}
-else{{res.innerHTML="";var cl=li.cloneNode(true);var w=document.createElement("div");w.className="bl";w.innerHTML=cl.innerHTML;res.appendChild(w);go.disabled=false;go.textContent="もう1本引く 🎯"}}}})()}});
+else{{res.innerHTML="";var cl=li.cloneNode(true);var w=document.createElement("div");w.className="bl";w.innerHTML=cl.innerHTML;var im=w.querySelector("img.bimg");if(im){{im.loading="eager"}}res.appendChild(w);go.disabled=false;go.textContent="もう1本引く 🎯"}}}})()}});
 upd()}})();</script>
 </main>'''
     os.makedirs(os.path.join(ROOT, "barrel"), exist_ok=True)
@@ -280,7 +334,7 @@ input[type=range]{width:100%;accent-color:var(--red);height:32px}
 .qb{display:block;width:100%;font:inherit;font-size:18px;font-weight:800;background:var(--red);color:#fff;border:0;border-radius:999px;padding:13px;margin:10px 0;cursor:pointer}.qb.sub{background:var(--ink);color:var(--bg)}
 .rv{border:2px solid var(--line);border-radius:16px;padding:14px 16px;margin:12px 0;background:var(--card)}.rv h3{margin:0 0 4px;font-size:17px;line-height:1.4}.rv .pt{font-size:28px;font-weight:900;color:var(--red)}
 .bar{position:relative;height:10px;background:var(--chip);border-radius:999px;margin:12px 0 22px}.bar i{position:absolute;top:-4px;width:4px;height:18px;border-radius:2px}.bar .a{background:var(--green)}.bar .g{background:var(--red)}.bar em{position:absolute;top:16px;font-size:11px;font-style:normal;color:var(--sub);transform:translateX(-50%);white-space:nowrap}
-.stp{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:10px 0 0}.stp button{font:inherit;font-weight:800;font-size:15px;border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:10px;padding:10px 0;cursor:pointer}.qt{background:var(--red);color:#fff;border-radius:999px;padding:2px 10px;font-size:13px;margin-left:4px}.chs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}.ch{font:inherit;font-weight:700;font-size:15px;border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:12px 8px;cursor:pointer}.ch.ok{border-color:var(--green);background:var(--green);color:#fff}.ch.ng{border-color:var(--red);color:var(--red)}.rv .links a{font-size:14px}.fin{text-align:center}.fin .tot{font-size:44px;font-weight:900}.fin ol{text-align:left;padding-left:1.4em;font-size:14px}"""
+.stp{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:10px 0 0}.stp button{font:inherit;font-weight:800;font-size:15px;border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:10px;padding:10px 0;cursor:pointer}.qt{background:var(--red);color:#fff;border-radius:999px;padding:2px 10px;font-size:13px;margin-left:4px}.chs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}.ch{font:inherit;font-weight:700;font-size:15px;border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:12px 8px;cursor:pointer}.ch.ok{border-color:var(--green);background:var(--green);color:#fff}.ch.ng{border-color:var(--red);color:var(--red)}.rv .links a{font-size:14px}.fin{text-align:center}.fin .tot{font-size:44px;font-weight:900}.fin ol{text-align:left;padding-left:1.4em;font-size:14px}.mfx{position:fixed;inset:0;z-index:60;pointer-events:none;overflow:hidden;display:flex;align-items:center;justify-content:center}.mfx .msky{position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,8,24,.55) 0%,rgba(120,20,40,.35) 45%,rgba(255,122,26,.45) 100%)}.mfx .mrays{position:absolute;left:50%;bottom:-32vmax;width:64vmax;height:64vmax;margin-left:-32vmax;border-radius:50%;background:repeating-conic-gradient(from -90deg,rgba(255,170,40,.35) 0 8deg,rgba(255,255,255,0) 8deg 16deg);animation:mspin 14s linear infinite}.mfx .msun{position:absolute;left:50%;bottom:-15vmax;width:34vmax;height:34vmax;margin-left:-17vmax;border-radius:50%;background:radial-gradient(circle at 50% 38%,#ffb03a 0%,#ff7a1a 45%,#e60026 100%);box-shadow:0 0 80px rgba(255,122,26,.8);animation:mrise 1.1s cubic-bezier(.2,.8,.3,1) both}.mfx .mtxt{position:relative;text-align:center;animation:mpop .45s cubic-bezier(.2,2.2,.4,1)}.mfx .mrs{font-size:clamp(34px,9vw,64px);font-weight:900;letter-spacing:.14em;color:#fff;text-shadow:0 3px 0 #b3001b,0 10px 34px rgba(230,0,38,.65)}.mfx .mjp{display:inline-block;margin-top:10px;font-size:clamp(16px,4.4vw,24px);font-weight:900;color:#fff;background:linear-gradient(180deg,#e60026,#b3001b);padding:9px 20px;border-radius:999px;border:3px solid #ffd94d;box-shadow:0 10px 40px rgba(230,0,38,.5)}.mfx.off{opacity:0;transition:opacity .6s}@keyframes mrise{from{transform:translateY(46%)}to{transform:translateY(0)}}@keyframes mspin{to{transform:rotate(360deg)}}@keyframes mpop{from{transform:scale(.4);opacity:0}}.mglow img{box-shadow:0 0 0 3px #ffd94d,0 0 34px rgba(255,180,0,.85);border-radius:12px}"""
 
 
 QUIZ_JS = r'''(function(){
@@ -299,7 +353,8 @@ function v2p(v){return Math.round(Math.exp(LO+(HI-LO)*v/1000)/100)*100}
 function p2v(p){return Math.max(0,Math.min(1000,(Math.log(p)-LO)/(HI-LO)*1000))}
 function v2g(v){return Math.round((GL+(GH-GL)*v/1000)*10)/10}
 function g2v(g){return Math.max(0,Math.min(1000,(g-GL)/(GH-GL)*1000))}
-function photo(x){var box=document.getElementById("ph");box.innerHTML='<span class="a8ad '+AID+'"></span>';
+function spFx(x){var TTL=x.n.indexOf("RAPIER")>=0?"RAPIER":(x.n.indexOf("RISING")>=0?"RISING SUN":"村松治樹");var o=document.createElement("div");o.className="mfx";o.innerHTML='<div class="msky"></div><div class="mrays"></div><div class="msun"></div><div class="mtxt"><div class="mrs">'+TTL+'</div><div class="mjp">\uD83C\uDF05 村松治樹 使用バレル出現！</div></div>';el.appendChild(o);var ph=document.getElementById("ph");if(ph)ph.classList.add("mglow");setTimeout(function(){o.classList.add("off");if(ph)ph.classList.remove("mglow");setTimeout(function(){o.remove()},600)},2600)}
+function photo(x){var box=document.getElementById("ph");box.innerHTML='<span class="a8ad '+AID+'"></span>';if(x.pl&&String(x.pl).indexOf("村松")===0)spFx(x);
  try{if(window.a8adscript){a8adscript("body").showAd({"req":{"mat":PM,"alt":"商品リンク","id":AID},"goods":{"ejp":x.u,"imu":x.i}});}}catch(e){}
  setTimeout(function(){if(!box.querySelector("img")){box.innerHTML='<a href="'+esc(a8(x.u,PM))+'" target="_blank" rel="nofollow sponsored noopener"><img src="'+esc(x.i)+'" alt="バレルの写真"></a>'}
   var im=box.querySelector("img");if(im){im.onerror=function(){box.innerHTML='<p style="color:#666">写真を読み込めませんでした</p>'}}},1500)}
@@ -339,6 +394,58 @@ function start(){qs=pick();k=0;sum=0;hist=[];q()}
 start()})();'''
 
 
+def _quiz_ogp(path, count):
+    """バレルゲッサーのOGP画像（1200x630）を本数入りで生成する。失敗しても続行。"""
+    try:
+        from PIL import Image, ImageDraw, ImageFont
+        import math
+        BOLD = "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc"
+        REG = "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc"
+        def F(p, sz):
+            try:
+                return ImageFont.truetype(p, sz, index=0)
+            except Exception:
+                return ImageFont.truetype(p, sz)
+        W, H = 1200, 630
+        img = Image.new("RGB", (W, H), (13, 15, 18))
+        dr = ImageDraw.Draw(img)
+        # dartboard (right)
+        cx, cy, R = 945, 315, 262
+        order = [20, 1, 18, 4, 13, 6, 10, 15, 2, 17, 3, 19, 7, 16, 8, 11, 14, 9, 12, 5]
+        dr.ellipse([cx - R - 14, cy - R - 14, cx + R + 14, cy + R + 14], fill=(30, 32, 36))
+        for i in range(20):
+            a0 = -90 - 9 + i * 18
+            a1 = a0 + 18
+            base = (16, 16, 16) if i % 2 == 0 else (232, 220, 192)
+            ring = (200, 30, 45) if i % 2 == 0 else (20, 140, 80)
+            for r1, col in [(1.0, ring), (0.93, base), (0.62, ring), (0.55, base), (0.14, base)]:
+                dr.pieslice([cx - R * r1, cy - R * r1, cx + R * r1, cy + R * r1], a0, a1, fill=col)
+        dr.ellipse([cx - R * 0.14, cy - R * 0.14, cx + R * 0.14, cy + R * 0.14], fill=(20, 140, 80))
+        dr.ellipse([cx - R * 0.065, cy - R * 0.065, cx + R * 0.065, cy + R * 0.065], fill=(200, 30, 45))
+        # pill
+        dr.rounded_rectangle([55, 48, 330, 112], radius=32, fill=(208, 24, 40))
+        dr.ellipse([78, 66, 110, 98], outline=(255, 255, 255), width=5)
+        dr.ellipse([88, 76, 100, 88], fill=(255, 255, 255))
+        dr.text((122, 62), "ソフトダーツ", font=F(BOLD, 34), fill=(255, 255, 255))
+        # title
+        dr.text((50, 140), "バレル", font=F(BOLD, 118), fill=(255, 255, 255))
+        dr.text((50, 268), "ゲッサー", font=F(BOLD, 118), fill=(255, 255, 255))
+        dr.text((55, 412), "写真を見て", font=F(BOLD, 38), fill=(200, 204, 210))
+        dr.text((55, 458), "値段・メーカー・重さを当てろ！", font=F(BOLD, 40), fill=(53, 194, 110))
+        # chips
+        chips = [f"{count}本", "全5問", "25,000点満点"]
+        x = 55
+        for c in chips:
+            fnt = F(BOLD, 30)
+            tw = dr.textlength(c, font=fnt)
+            dr.rounded_rectangle([x, 522, x + tw + 36, 574], radius=12, fill=(35, 38, 44))
+            dr.text((x + 18, 532), c, font=fnt, fill=(255, 255, 255))
+            x += tw + 52
+        dr.text((55, 592), "darts-collab.com ・ ダーツコラボ情報まとめ", font=F(REG, 24), fill=(150, 155, 163))
+        img.save(path, "PNG")
+    except Exception:
+        pass
+
 def quiz_page(upd, urls):
     """barrels.json の写真付きバレルで、値段当てゲーム（barrel/quiz/）を作る。"""
     p = os.path.join(ROOT, "barrels.json")
@@ -351,7 +458,7 @@ def quiz_page(upd, urls):
         aff = json.load(open(os.path.join(ROOT, "data.json"), encoding="utf-8")).get("aff", {})
     except Exception:
         aff = {}
-    data = [{"n": x["n"], "b": x["b"], "g": x.get("g"), "w": x.get("w"), "m": x.get("mat"), "l": x.get("len"), "d": x.get("dia"), "p": x["p"], "u": x["u"], "i": x["img"]} for x in bs]
+    data = [{"n": x["n"], "b": x["b"], "g": x.get("g"), "w": x.get("w"), "m": x.get("mat"), "l": x.get("len"), "d": x.get("dia"), "p": x["p"], "u": x["u"], "i": x["img"], "pl": x.get("player")} for x in bs]
     js_data = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
     text_mat = aff.get("dartshive_a8mat", "")
     allb = json.load(open(p, encoding="utf-8"))["barrels"]
@@ -359,7 +466,8 @@ def quiz_page(upd, urls):
     js_brands = json.dumps(brands, ensure_ascii=False).replace("</", "<\\/")
     body = f'<header><a href="../">← ランダムバレル</a>\n<h1>バレルゲッサー</h1><p class="lead">ダーツハイブで売っているソフトダーツ用バレルの写真とスペックを見て、<b>値段・メーカー・重さ</b>のどれかを当てるゲームです。問題ごとに何を当てるかが変わります。全5問、1問5,000点。</p></header><main>\n<div class="qz" id="qz"><p style="text-align:center;color:var(--sub)">読み込み中…</p></div>\n<p class="note" style="color:var(--sub);font-size:13px;margin-top:24px">写真・値段・スペックはダーツハイブの商品ページのものです（{len(data)}本・{e(upd)}時点）。値段は変わることがあります。重さはバレル単体の重さです。写真はA8.netの商品リンクで表示しています。</p>\n<script src="//statics.a8.net/ad/ad.js"></script>\n<script>' + QUIZ_JS.replace("__DATA__", js_data).replace("__BRANDS__", js_brands).replace("__TM__", text_mat) + '</script>\n</main>'
     os.makedirs(os.path.join(ROOT, "barrel", "quiz"), exist_ok=True)
-    html = page("バレルゲッサー（値段・メーカー・重さ当て）", "ダーツハイブで売っているソフトダーツ用バレルの写真とスペックを見て、値段・メーカー・重さを当てるゲーム。全5問、1問5,000点。", "barrel/quiz/", body, upd, "../../", img=SITE + "barrel/quiz/ogp.png")
+    _quiz_ogp(os.path.join(ROOT, "barrel", "quiz", "ogp.png"), len(data))
+    html = page("バレルゲッサー（値段・メーカー・重さ当て）", "ダーツハイブで売っているソフトダーツ用バレルの写真とスペックを見て、値段・メーカー・重さを当てるゲーム。全5問、1問5,000点。", "barrel/quiz/", body, upd, "../../", img=SITE + "barrel/quiz/ogp.png?c=" + str(len(data)))
     html = html.replace("</style>", QUIZ_CSS + "</style>", 1)
     with open(os.path.join(ROOT, "barrel", "quiz", "index.html"), "w", encoding="utf-8") as fo:
         fo.write(html)
