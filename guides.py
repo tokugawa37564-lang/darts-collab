@@ -223,7 +223,17 @@ def listing(tags):
             s = (i.get("s") or "")[:10].replace("-", "/")
             dig = (i.get("digital") or [""])[0]
             dig = dig[:60] + ("…" if len(dig) > 60 else "")
-            out.append(f'<li><a href="../../#c-{e(i["id"])}"><b>{e(i["t"])}</b></a>（{e(mk)}{"・" + e(s) + "〜" if s else ""}）' + (f'<br><span style="font-size:14px;color:var(--sub)">{e(dig)}</span>' if dig else "") + "</li>")
+            im = ""
+            for en in i.get("shops") or []:
+                if len(en) > 2 and en[2]:
+                    im = en[2]; break
+            if not im:
+                for en in i.get("yt") or []:
+                    mm = re.search(r"(?:youtu\.be/|[?&]v=|/(?:embed|shorts|live)/)([\w-]{11})", en[1] or "")
+                    if mm:
+                        im = f"https://i.ytimg.com/vi/{mm.group(1)}/mqdefault.jpg"; break
+            pic = f'<img src="{e(im)}" alt="" loading="lazy">' if im else ""
+            out.append(f'<li class="lrow">{pic}<div><a href="../../#c-{e(i["id"])}"><b>{e(i["t"])}</b></a>（{e(mk)}{"・" + e(s) + "〜" if s else ""}）' + (f'<br><span style="font-size:14px;color:var(--sub)">{e(dig)}</span>' if dig else "") + "</div></li>")
         out.append("</ul>")
     out.append('<p>作品ごとのページは<a href="../../tag/">作品・ジャンル別まとめ</a>から見られます。</p>')
     return "\n".join(out)
@@ -243,7 +253,7 @@ def main():
         p = os.path.join(gdir, slug)
         os.makedirs(p, exist_ok=True)
         with open(os.path.join(p, "index.html"), "w", encoding="utf-8") as f:
-            f.write(build.page(title, desc, f"guide/{slug}/", body, upd, "../../").replace("</style>", ".article h2{border-left:5px solid var(--red);padding-left:10px}.article h3{font-size:17px;margin:20px 0 6px}.article p,.article li{line-height:1.9}.article a{color:var(--green)}</style>", 1))
+            f.write(build.page(title, desc, f"guide/{slug}/", body, upd, "../../").replace("</style>", ".lrow{display:flex;gap:12px;align-items:flex-start;list-style:none;margin:14px 0}.lrow img{width:104px;height:78px;object-fit:cover;border-radius:8px;background:#1b1b1b;flex:none}.article ul{padding-left:0}.article h2{border-left:5px solid var(--red);padding-left:10px}.article h3{font-size:17px;margin:20px 0 6px}.article p,.article li{line-height:1.9}.article a{color:var(--green)}</style>", 1))
     import build as _b
     def gimg(slug, body_html):
         m = re.search(r"@@LIST:(.+)@@", body_html)
