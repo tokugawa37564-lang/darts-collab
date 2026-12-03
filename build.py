@@ -159,11 +159,12 @@ def yt_html(arr):
         return ""
     def one(en):
         t, u, k = (list(en) + ["", "", ""])[:3]
+        prc = en[3] if len(en) > 3 else ""
         m = _YTID.search(u or "")
         if not m:
-            return f'<a href="{e(u)}" target="_blank" rel="noopener">▶ {e(k or "動画")}：{e(t)} ↗</a>'
+            return f'<a href="{e(u)}" target="_blank" rel="noopener">▶ {e(k or "動画")}：{e(t)}{("（" + e(prc) + "）") if prc else ""} ↗</a>'
         vid = m.group(1)
-        cap = (f"<b>{e(k)}</b>" if k else "") + e(t)
+        cap = (f"<b>{e(k)}</b>" if k else "") + (f"<b class=\"prc\">{e(prc)}</b>" if prc else "") + e(t)
         return (f'<figure class="ytc"><a class="ytp" href="{e(u)}" target="_blank" rel="noopener" aria-label="再生：{e(t)}">'
                 f'<img src="https://i.ytimg.com/vi/{vid}/mqdefault.jpg" alt="" loading="lazy"><span class="ytb">▶</span></a>'
                 f"<figcaption>{cap}</figcaption></figure>")
@@ -277,7 +278,7 @@ h3{font-size:16.5px;margin:2px 0 1px;line-height:1.4}.when{color:var(--sub);font
 .ytc{margin:0}.ytp{display:block;position:relative;border-radius:8px;overflow:hidden;aspect-ratio:16/9;background:#1b1b1b}
 .ytp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .ytb{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:52px;height:36px;border-radius:10px;background:#e00;color:#fff;font-size:16px;line-height:36px;text-align:center;box-shadow:0 2px 8px rgba(0,0,0,.4)}
-.ytc figcaption{font-size:12.5px;line-height:1.45;margin-top:4px}.ytc figcaption b{font-size:11px;border:1px solid var(--line);border-radius:4px;padding:0 4px;margin-right:4px;color:var(--sub)}
+.ytc figcaption{font-size:12.5px;line-height:1.45;margin-top:4px}.ytc figcaption b{font-size:11px;border:1px solid var(--line);border-radius:4px;padding:0 4px;margin-right:4px;color:var(--sub)}.ytc figcaption b.prc{background:#f2b31b;color:#111;border-color:#f2b31b;font-weight:700}
 .ytm{margin-top:6px}.ytm>summary{cursor:pointer;font-size:13px;color:var(--sub);display:inline-block;border:1px solid var(--line);border-radius:999px;padding:3px 12px}
 .shops{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
 .shop{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:10px;padding:6px 10px 6px 6px;text-decoration:none;font-size:14px}
