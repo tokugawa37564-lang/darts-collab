@@ -134,6 +134,37 @@ def block(cls, name, arr):
     return f'<div class="kind {cls}"><h4><i></i>{name}</h4><ul>' + "".join(f"<li>{lk(p)}</li>" for p in arr) + "</ul></div>"
 
 
+def sec_v(cls, name, arr, vids, sec):
+    groups = {}
+    for en in vids or []:
+        groups.setdefault(yt_grp(en), []).append(en)
+    used = set()
+    if sec == "g":
+        matchers = [(r"ファンダーツ", "ファンダーツ"), (r"セット|カード|グッズ|商品|フィギュア", "商品・特典")]
+    else:
+        matchers = [(r"ファンダーツ", "ファンダーツ"), (r"ライブエフェクト", "ライブエフェクト"), (r"アワード", "アワード"), (r"テーマ", "テーマ")]
+    def grp_html(g):
+        used.add(g)
+        return yt_html(groups[g])
+    body = ""
+    for p in arr or []:
+        body += f"<ul><li>{lk(p)}</li></ul>"
+        hits = []
+        for rex, g in matchers:
+            if g in groups and g not in used:
+                m = _re.search(rex, p)
+                if m:
+                    hits.append((m.start(), g))
+        for _, g in sorted(hits):
+            body += grp_html(g)
+    for nm in [n for n, _ in _YTG] + ["その他"]:
+        if nm in groups and nm not in used:
+            body += grp_html(nm)
+    if not body and not arr:
+        return ""
+    return f'<div class="kind {cls}"><h4><i></i>{name}</h4>{body}</div>'
+
+
 _YTID = _re.compile(r"(?:youtu\.be/|[?&]v=|/(?:embed|shorts|live)/)([\w-]{11})")
 
 
@@ -263,8 +294,8 @@ def card(x, aff, prefix):
 <div class="in">
 {cimg}
 {links_div(bucket["top"])}
-{block("k-d", "デジタルコンテンツ", x.get("digital"))}{links_div(bucket["d"])}{dcimg_html(x)}{yt_html(v_d)}
-{block("k-g", "ダーツグッズ", x.get("goods"))}{links_div(bucket["g"])}{ads_div}{yt_html(v_g)}{shops_seg}
+{sec_v("k-d", "デジタルコンテンツ", x.get("digital"), v_d, "d")}{links_div(bucket["d"])}{dcimg_html(x)}
+{sec_v("k-g", "ダーツグッズ", x.get("goods"), v_g, "g")}{links_div(bucket["g"])}{ads_div}{shops_seg}
 {block("k-o", "イベント・その他", x.get("other"))}{links_div(bucket["o"])}
 {block("k-p", "金額", x.get("pr"))}{shops_tail}
 <p class="back"><a href="../../#c-{e(x["id"])}">トップページで見る</a></p>
