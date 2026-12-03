@@ -54,8 +54,8 @@ function v2p(v){return Math.round(Math.exp(LO+(HI-LO)*v/1000)/100)*100}
 function p2v(p){return Math.max(0,Math.min(1000,(Math.log(p)-LO)/(HI-LO)*1000))}
 function v2g(v){return Math.round((GL+(GH-GL)*v/1000)*10)/10}
 function g2v(g){return Math.max(0,Math.min(1000,(g-GL)/(GH-GL)*1000))}
-function spFx(){var o=document.createElement("div");o.className="mfx";o.innerHTML='<div class="msky"></div><div class="mrays"></div><div class="msun"></div><div class="mtxt"><div class="mrs">RISING SUN</div><div class="mjp">\uD83C\uDF05 村松治樹 使用バレル出現！</div></div>';el.appendChild(o);var ph=document.getElementById("ph");if(ph)ph.classList.add("mglow");setTimeout(function(){o.classList.add("off");if(ph)ph.classList.remove("mglow");setTimeout(function(){o.remove()},600)},2600)}
-function photo(x){var box=document.getElementById("ph");box.innerHTML='<span class="a8ad '+AID+'"></span>';if(x.pl&&String(x.pl).indexOf("村松")===0)spFx();
+function spFx(x){var TTL=x.n.indexOf("RAPIER")>=0?"RAPIER":(x.n.indexOf("RISING")>=0?"RISING SUN":"村松治樹");var o=document.createElement("div");o.className="mfx";o.innerHTML='<div class="msky"></div><div class="mrays"></div><div class="msun"></div><div class="mtxt"><div class="mrs">'+TTL+'</div><div class="mjp">\uD83C\uDF05 村松治樹 使用バレル出現！</div></div>';el.appendChild(o);var ph=document.getElementById("ph");if(ph)ph.classList.add("mglow");setTimeout(function(){o.classList.add("off");if(ph)ph.classList.remove("mglow");setTimeout(function(){o.remove()},600)},2600)}
+function photo(x){var box=document.getElementById("ph");box.innerHTML='<span class="a8ad '+AID+'"></span>';if(x.pl&&String(x.pl).indexOf("村松")===0)spFx(x);
  try{if(window.a8adscript){a8adscript("body").showAd({"req":{"mat":PM,"alt":"商品リンク","id":AID},"goods":{"ejp":x.u,"imu":x.i}});}}catch(e){}
  setTimeout(function(){if(!box.querySelector("img")){box.innerHTML='<a href="'+esc(a8(x.u,PM))+'" target="_blank" rel="nofollow sponsored noopener"><img src="'+esc(x.i)+'" alt="バレルの写真"></a>'}
   var im=box.querySelector("img");if(im){im.onerror=function(){box.innerHTML='<p style="color:#666">写真を読み込めませんでした</p>'}}},1500)}
