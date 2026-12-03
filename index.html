@@ -483,7 +483,7 @@ function todo(data){
   const CATS=[["pl","🎮 プレイして貰う"],["fd","🎯 ファンダーツ"],["lt","🎁 応募・抽選"],["dl","⏰ 締め切り"],["dc","💿 デジコンを買う"],["gd","🛒 グッズを買う"],["nx","🔜 これから始まる弾"]];
   const th=(x,k)=>{const ov=x.th&&x.th[k];if(ov)return ov;const PK={pl:["ライブエフェクト","テーマ","プレイ特典","ファンダーツ"],fd:["ファンダーツ"],dc:["デジコン"],gd:["商品","グッズ特典"],lt:["グッズ特典","プレイ特典","ファンダーツ"]}[k]||[];const vs=x.yt||[];const hit=PK.map(kd=>vs.find(v=>v[2]===kd)).find(Boolean)||(k==="pl"?vs.find(v=>/ライブエフェクト|テーマ/.test(v[0])):null);if(hit&&ytId(hit[1]))return "https://i.ytimg.com/vi/"+ytId(hit[1])+"/mqdefault.jpg";return x.img||(vs.length&&ytId(vs[0][1])?"https://i.ytimg.com/vi/"+ytId(vs[0][1])+"/mqdefault.jpg":"")||((x.shops||[]).find(s=>s[2])||[])[2]||""};
   const cut=t=>t.length>70?t.slice(0,68)+"…":t;
-  const fmtT=t=>{const i=t.indexOf("→");if(i<0)return `<b class="rw">${esc(t)}</b>`;return `<b class="rw">${esc(t.slice(i+1).trim())}</b><span class="cd">${esc(t.slice(0,i).trim())}</span>`};
+  const fmtT=t=>{const i=t.indexOf("→");const post=/投稿|ポスト|ツイート/.test(t);const hl=s=>{let h=esc(s);if(post)h=h.replace(/#([^\s#「」、。・/]+)/g,(m,g)=>`<a href="https://twitter.com/intent/tweet?text=${encodeURIComponent("#"+g)}" target="_blank" rel="noopener">#${g}</a>`);return h};if(i<0)return `<b class="rw">${hl(t)}</b>`;return `<b class="rw">${hl(t.slice(i+1).trim())}</b><span class="cd">${hl(t.slice(0,i).trim())}</span>`};
   const out=m=>{const all=list.filter(x=>genreOf(x)===m).flatMap(row);
     const r=CATS.map(([k,h])=>{const es=all.filter(e=>e.k===k).sort((a,b)=>a.o-b.o);if(!es.length)return "";
       const gs=[];es.forEach(e=>{const g=gs.find(g=>g.x.id===e.x.id&&g.dl===e.dl&&g.p===e.p);g?g.items.push(e):gs.push({x:e.x,dl:e.dl,k:e.k,p:e.p,items:[e]})});
