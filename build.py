@@ -225,7 +225,7 @@ GA = """<script async src="https://pagead2.googlesyndication.com/pagead/js/adsby
 
 FOOT = """<footer><p>当サイトは個人が運営する非公式のまとめで、各社の公式サイトではありません。期間や内容は変わることがあるので、参加・購入の前に各リンク先の公式ページで確認してください。作品名・商標は各権利者のものです。</p>
 <p>当サイトはアフィリエイトプログラムに参加しており、リンク経由の購入で運営者が紹介料を受け取ることがあります。Amazonのアソシエイトとして、当サイトは適格販売により収入を得ています。</p>
-<p><a href="{up}privacy.html">運営者情報・プライバシーポリシー</a>　<a href="{up}">トップページ</a>　<a href="{up}tag/">作品・ジャンル一覧</a>　<a href="{up}guide/">読み物</a>　<a href="{up}barrel/">ランダムバレル</a>　<a href="{up}barrel/quiz/">バレルゲッサー</a></p>
+<p><a href="{up}privacy.html">運営者情報・プライバシーポリシー</a>　<a href="{up}">トップページ</a>　<a href="{up}tag/">作品・ジャンル一覧</a>　<a href="{up}guide/">読み物</a>　<a href="{up}barrel/">ランダムバレル</a>　<a href="{up}barrel/quiz/">バレルゲッサー</a>　<a href="{up}arrange/">アレンジゲーム</a></p>
 <p>最終更新：{upd}</p></footer>"""
 
 
@@ -479,6 +479,137 @@ def quiz_page(upd, urls):
         fo.write(html)
     urls.append((SITE + "barrel/quiz/", upd))
 
+ARRANGE_JS = r"""
+var D=[];
+for(var n=1;n<=20;n++){D.push({l:""+n,v:n,d:0,t:0});D.push({l:"D"+n,v:2*n,d:1,t:0});D.push({l:"T"+n,v:3*n,d:0,t:1});}
+D.push({l:"BULL",v:50,d:0,t:0,bull:1});D.push({l:"OUTER BULL",v:25,d:0,t:0,bull:0});
+var PREF=["T20","T19","T18","T17","BULL","T16","T15","20","19","18","T14","T13","T12","17","16","15","T11","T10","14","13","12","11","10","OUTER BULL","9","8","7","6","5","4","3","2","1"];
+function byLabel(l){for(var i=0;i<D.length;i++)if(D[i].l===l)return D[i];}
+var SET={out:"double",bull:"fat",darts:"any",show:true};
+function isFin(d){if(SET.out==="master"){return d.d||d.t||d.bull;}return d.d||(d.bull&&SET.bull==="fat");}
+function dartVal(l){var d=byLabel(l);if(d.bull&&SET.bull==="fat")return 50;return d.v;}
+function fin(r,k){
+  if(k===1){for(var i=0;i<D.length;i++){var d=D[i];if(isFin(d)&&dartVal(d.l)===r)return [d];}return null;}
+  for(var pi=0;pi<PREF.length;pi++){var dd=byLabel(PREF[pi]);var v=dartVal(dd.l);if(v<r-1){var rest=fin(r-v,k-1);if(rest)return [dd].concat(rest);}}
+  return null;
+}
+function route(r){var ks=SET.darts==="2"?[2]:[1,2,3];for(var i=0;i<ks.length;i++){var f=fin(r,ks[i]);if(f)return f;}return null;}
+function fmt(rt){return rt.map(function(d){return d.l}).join(" \u2192 ");}
+function rnd(a){return a[Math.floor(Math.random()*a.length)];}
+var POOL=[170,167,164,161,160,140,136,132,130,127,124,121,120,117,116,110,108,107,104,101,100,99,98,97,96,95,90,88,85,84,81,80,78,76,75,72,70,68,66,65,64,62,61,60,58,57,56,54,52,51,50,48,46,45,44,42,41,40,39,38,36,34,33,32,30,28,27,26,24,22,20,18,16,14,12,10,8,6,4,2];
+function pool(){return POOL.filter(function(r){var rt=route(r);if(!rt)return false;if(SET.darts==="2")return rt.length===2;return true;});}
+var S={screen:"settings",qi:0,score:0,target:0,thrown:[],phase:"play",msg:""};
+function start(){var p=pool();if(!p.length)p=POOL;S={screen:"play",qi:1,score:0,target:rnd(p),thrown:[],phase:"play",msg:""};render();}
+function remain(){var r=S.target;for(var i=0;i<S.thrown.length;i++)r-=dartVal(S.thrown[i]);return r;}
+function maxDarts(){return SET.darts==="2"?2:3;}
+function throwDart(l){
+  if(S.phase!=="play")return;
+  S.thrown.push(l);
+  var r=remain(),last=byLabel(l);
+  if(r===0){
+    if(isFin(last)){S.phase="judged";S.msg="\u2b55 上がり！ "+fmt(S.thrown.map(byLabel));S.score+=1000;}
+    else{S.phase="judged";S.msg="\u274c 0になったけど上がり目じゃない…（おすすめ: "+fmt(route(S.target))+"）";}
+  }else if(r<0||r===1){S.phase="judged";S.msg="\u274c バースト…（おすすめ: "+fmt(route(S.target))+"）";}
+  else if(S.thrown.length>=maxDarts()){S.phase="judged";S.msg="\u274c 上がれなかった…（おすすめ: "+fmt(route(S.target))+"）";}
+  render();
+}
+function undo(){if(S.phase!=="play")return;S.thrown.pop();render();}
+function nextQ(){
+  if(S.qi>=5){S.screen="done";render();return;}
+  var p=pool();if(!p.length)p=POOL;
+  S.qi++;S.target=rnd(p);S.thrown=[];S.phase="play";S.msg="";render();
+}
+var ORDER=[20,1,18,4,13,6,10,15,2,17,3,19,7,16,8,11,14,9,12,5];
+function pol(cx,cy,r,a){var rad=(a-90)*Math.PI/180;return [cx+r*Math.cos(rad),cy+r*Math.sin(rad)];}
+function sector(cx,cy,r1,r2,a0,a1){
+  var p1=pol(cx,cy,r2,a0),p2=pol(cx,cy,r2,a1),p3=pol(cx,cy,r1,a1),p4=pol(cx,cy,r1,a0);
+  return "M"+p1[0].toFixed(1)+" "+p1[1].toFixed(1)+" A"+r2+" "+r2+" 0 0 1 "+p2[0].toFixed(1)+" "+p2[1].toFixed(1)+" L"+p3[0].toFixed(1)+" "+p3[1].toFixed(1)+" A"+r1+" "+r1+" 0 0 0 "+p4[0].toFixed(1)+" "+p4[1].toFixed(1)+" Z";
+}
+function board(){
+  var cx=130,cy=130,svg="";
+  svg+='<circle cx="130" cy="130" r="128" fill="#1a1a1a"/>';
+  for(var i=0;i<20;i++){
+    var n=ORDER[i],a0=i*18-9,a1=i*18+9,even=i%2===0;
+    var cS=even?"#e8dcc0":"#222222",cD=even?"#c1272d":"#1e7d46";
+    svg+='<path class="seg" data-l="D'+n+'" d="'+sector(cx,cy,88,112,a0,a1)+'" fill="'+cD+'"/>';
+    svg+='<path class="seg" data-l="'+n+'" d="'+sector(cx,cy,64,88,a0,a1)+'" fill="'+cS+'"/>';
+    svg+='<path class="seg" data-l="T'+n+'" d="'+sector(cx,cy,40,64,a0,a1)+'" fill="'+cD+'"/>';
+    svg+='<path class="seg" data-l="'+n+'" d="'+sector(cx,cy,20,40,a0,a1)+'" fill="'+cS+'"/>';
+    var tp=pol(cx,cy,121,i*18);
+    svg+='<text x="'+tp[0].toFixed(1)+'" y="'+(tp[1]+4).toFixed(1)+'" font-size="11" font-weight="700" fill="#f4f6f4" text-anchor="middle">'+n+'</text>';
+  }
+  if(SET.bull==="fat"){
+    svg+='<circle class="seg" data-l="BULL" cx="130" cy="130" r="20" fill="#1e7d46"/>';
+    svg+='<circle class="seg" data-l="BULL" cx="130" cy="130" r="11" fill="#c1272d"/>';
+  }else{
+    svg+='<circle class="seg" data-l="OUTER BULL" cx="130" cy="130" r="20" fill="#1e7d46"/>';
+    svg+='<circle class="seg" data-l="BULL" cx="130" cy="130" r="11" fill="#c1272d"/>';
+  }
+  return '<svg viewBox="0 0 260 260" style="width:100%;max-width:400px;display:block;margin:6px auto;">'+svg+'</svg>';
+}
+function chip(g,v,label){
+  var on=SET[g]===v;
+  return '<button class="agchip'+(on?" on":"")+'" data-g="'+g+'" data-v="'+v+'">'+label+'</button>';
+}
+function render(){
+  var el=document.getElementById("ag");if(!el)return;
+  if(S.screen==="settings"){
+    el.innerHTML='<div class="agset">'
+    +'<div class="aglab">アウト方式</div><div>'+chip("out","double","ダブルアウト")+chip("out","master","マスターアウト")+'</div>'
+    +'<div class="aglab">ブル</div><div>'+chip("bull","fat","ファットブル（全部50）")+chip("bull","sep","セパレートブル（25/50）")+'</div>'
+    +'<div class="aglab">本数</div><div>'+chip("darts","any","おまかせ（1〜3本）")+chip("darts","2","2本で上がる")+'</div>'
+    +'<div class="aglab">残り点数の表示</div><div>'+chip("show",true,"表示する")+chip("show",false,"隠す（上級者）")+'</div>'
+    +'<div style="text-align:center;margin-top:16px;"><button class="agbtn" id="agStart">このルールでスタート</button></div></div>';
+    var cs=el.querySelectorAll(".agchip");
+    for(var i=0;i<cs.length;i++){cs[i].onclick=function(){var g=this.dataset.g,v=this.dataset.v;if(g==="show")SET.show=(v==="true");else SET[g]=v;render();};}
+    document.getElementById("agStart").onclick=start;return;
+  }
+  if(S.screen==="done"){
+    el.innerHTML='<div style="text-align:center;"><div style="font-size:20px;font-weight:900;">結果発表</div><div style="font-size:44px;font-weight:900;margin:10px 0;">'+S.score+'<span style="font-size:18px;"> 点</span></div><p>'+(S.score>=5000?"全問上がり！アレンジ完璧やで":"なかなかやるなあ")+'</p><button class="agbtn" id="agBack">ルール選択に戻る</button></div>';
+    document.getElementById("agBack").onclick=function(){S.screen="settings";render();};return;
+  }
+  var r=remain();
+  var chips=S.thrown.map(function(l,i){return '<span class="agthrown">'+(i+1)+'本目 '+l+'</span>';}).join("");
+  for(var k=S.thrown.length;k<maxDarts();k++){chips+='<span class="agthrown empty">'+(k+1)+'本目 ―</span>';}
+  var remShow=(S.phase==="play"&&!SET.show)?"？？？":(S.phase==="play"?r:S.target);
+  el.innerHTML='<div style="display:flex;justify-content:space-between;font-size:13px;color:var(--sub);"><span>第'+S.qi+'問 / 5問</span><span>'+S.score+'点</span></div>'
+    +'<div style="text-align:center;"><span style="font-size:14px;color:var(--sub);">残り</span> <span style="font-size:44px;font-weight:900;">'+remShow+'</span> <span style="font-size:14px;color:var(--sub);">点'+(S.phase==="play"?"":"（出題 "+S.target+"）")+'</span></div>'
+    +board()
+    +'<div style="text-align:center;margin-top:2px;">'+chips+'</div>'
+    +(S.phase==="play"
+      ?'<div style="text-align:center;margin-top:10px;"><button class="agundo" id="agUndo">\u21a9 1本戻す</button></div>'
+      :'<div style="margin-top:12px;font-size:15px;text-align:center;">'+S.msg+'</div><div style="text-align:center;"><button class="agbtn" id="agNext">'+(S.qi>=5?"結果を見る":"次の問題")+'</button></div>');
+  var segs=el.querySelectorAll(".seg");
+  for(var i=0;i<segs.length;i++){segs[i].style.cursor="pointer";segs[i].onclick=function(){throwDart(this.dataset.l);};}
+  var u=document.getElementById("agUndo");if(u)u.onclick=undo;
+  var nx=document.getElementById("agNext");if(nx)nx.onclick=nextQ;
+}
+render();
+"""
+
+ARRANGE_CSS = """
+.aglab{margin-top:14px;font-size:13px;font-weight:700;color:var(--sub)}
+.agchip{font:inherit;font-size:14px;font-weight:700;border-radius:999px;padding:8px 14px;margin:0 6px 6px 0;cursor:pointer;border:1px solid var(--line);background:var(--chip);color:var(--ink)}
+.agchip.on{background:var(--red);border-color:var(--red);color:#fff}
+.agbtn{font:inherit;font-weight:900;font-size:16px;background:var(--red);color:#fff;border:0;border-radius:999px;padding:12px 28px;cursor:pointer;margin-top:10px}
+.agundo{font:inherit;font-size:13px;background:none;border:1px solid var(--line);border-radius:999px;padding:6px 16px;color:var(--ink);cursor:pointer}
+.agthrown{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:2px 10px;margin-right:6px;font-size:13px;font-weight:700}
+.agthrown.empty{border-style:dashed;color:var(--sub);font-weight:400}
+"""
+
+
+def arrange_page(upd, urls):
+    body = ('<header><a href="../">← ダーツコラボ情報まとめ</a>\n<h1>アレンジゲーム</h1>'
+            '<p class="lead">残り点数を、ダーツボードをタップして3本以内に上がる練習ゲームです。'
+            'アウト方式（ダブルアウト／マスターアウト）、ブルの数え方、本数の縛り、残り点数を隠す上級者モードが選べます。全5問、1問1,000点。</p></header>'
+            '<main>\n<div id="ag"><p style="text-align:center;color:var(--sub)">読み込み中…</p></div>\n'
+            '<script>' + ARRANGE_JS + '</script>\n</main>')
+    os.makedirs(os.path.join(ROOT, "arrange"), exist_ok=True)
+    html = page("アレンジゲーム（上がり方の練習）", "残り点数をダーツボードのタップで上がる練習ゲーム。ダブルアウト／マスターアウト、ファットブル／セパレートブル、2本縛り、残り点数隠しモード対応。", "arrange/", body, upd, "../")
+    html = html.replace("</style>", ARRANGE_CSS + "</style>", 1)
+    with open(os.path.join(ROOT, "arrange", "index.html"), "w", encoding="utf-8") as fo:
+        fo.write(html)
+    urls.append((SITE + "arrange/", upd))
 
 def main():
     d = json.load(open(os.path.join(ROOT, "data.json"), encoding="utf-8"))
@@ -550,6 +681,7 @@ def main():
                     urls.append((SITE + f"guide/{g}/", upd))
     barrel_page(upd, urls)
     quiz_page(upd, urls)
+    arrange_page(upd, urls)
     urls.append((SITE + "privacy.html", upd))
     with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
