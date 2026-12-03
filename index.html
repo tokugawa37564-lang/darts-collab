@@ -87,6 +87,7 @@ h2{font-size:clamp(22px,3vw,28px);margin:0 0 18px;font-weight:900}
 .kind li{margin:2px 0}
 .links{margin-top:auto;display:flex;flex-wrap:wrap;gap:8px;padding-top:4px}
 .links a{font-size:14px;text-decoration:none;border:1px solid var(--line);border-radius:8px;padding:8px 12px;min-height:40px;display:inline-flex;align-items:center}
+.cimg{display:block;margin:10px 0 4px;border-radius:10px;overflow:hidden}.cimg img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#1b1b1b}
 .shops{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}.shop{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:10px;padding:6px 10px 6px 6px;text-decoration:none;font-size:14px;color:var(--ink)}.shop img{width:44px;height:44px;object-fit:cover;border-radius:6px;background:#fff}.shop.noi{padding:8px 12px}
 .links a:hover{border-color:var(--ink)}
 .links a.ad{border-color:light-dark(#f0c9cc,#4a2226)}
@@ -352,7 +353,7 @@ const card=x=>{
   const shopQ=x.goods&&x.goods.length&&x.st!=="soon"?kwOf(x):null;
   const head=`<div class="top"><span class="tag st-${x.st}">${lab(x)}</span>${x.m.map(m=>`<span class="tag mk">${esc(mk[m]||m)}</span>`).join("")}</div>
     <h3>${esc(x.t)}</h3>${(x.tg||[]).length?`<div class="tgs">${x.tg.map(t=>`<button type="button" class="tg" data-tg="${esc(t)}">#${esc(t)}</button>`).join("")}</div>`:""}
-    <div class="when">${when} ${left}</div>`;
+    <div class="when">${when} ${left}</div>${x.img&&!(x.yt||[]).length?`<a class="cimg" href="${esc((x.l||[])[0]?x.l[0][1]:"#")}" target="_blank" rel="noopener"><img src="${esc(x.img)}" alt="" loading="lazy"></a>`:""}`;
   const inner=`${alert}
     ${showD?block("k-d","デジタルコンテンツ",x.digital):""}
     ${showG?block("k-g","ダーツグッズ",x.goods):""}

@@ -176,6 +176,7 @@ def card(x, aff, prefix):
     ads = ad_links(kw_of(x), aff) if x.get("goods") and st != "soon" else ""
     return f'''<article class="card" id="{e(x["id"])}">
 <div class="top"><span class="tag st-{st}">{label(x, st)}</span>{mk}</div>
+{f'<a class="cimg" href="{e(x["l"][0][1])}" target="_blank" rel="noopener"><img src="{e(x["img"])}" alt="" loading="lazy"></a>' if x.get("img") and not x.get("yt") and x.get("l") else (f'<span class="cimg"><img src="{e(x["img"])}" alt="" loading="lazy"></span>' if x.get("img") and not x.get("yt") else "")}
 <h3>{e(x["t"])}</h3><div class="tgs">{tags}</div>
 <div class="when">{when}</div>
 {block("k-d", "デジタルコンテンツ", x.get("digital"))}{block("k-g", "ダーツグッズ", x.get("goods"))}{block("k-o", "イベント・その他", x.get("other"))}{block("k-p", "金額", x.get("pr"))}{shops}{yt_html(x.get("yt"))}
@@ -209,6 +210,8 @@ h3{font-size:19px;margin:8px 0 4px;line-height:1.4}.when{color:var(--sub);font-s
 .shop img{width:44px;height:44px;object-fit:cover;border-radius:6px;background:#fff}
 .shop.noi{padding:8px 12px}
 .back{font-size:13px;margin:10px 0 0}.back a{color:var(--sub)}
+.cimg{display:block;margin:10px 0 4px;border-radius:10px;overflow:hidden}
+.cimg img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#1b1b1b}
 .tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
 .tcard{display:block;border:1px solid var(--line);border-radius:12px;overflow:hidden;text-decoration:none;background:var(--card)}
 .tcard img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;background:#1b1b1b}
@@ -654,6 +657,9 @@ def main():
             for en in x.get("shops") or []:
                 if len(en) > 2 and en[2]:
                     return en[2]
+        for x in xs:
+            if x.get("img"):
+                return x["img"]
         for x in xs:
             for en in x.get("yt") or []:
                 m = _YTID.search(en[1] or "")

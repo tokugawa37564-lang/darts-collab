@@ -227,6 +227,8 @@ def listing(tags):
             for en in i.get("shops") or []:
                 if len(en) > 2 and en[2]:
                     im = en[2]; break
+            if not im and i.get("img"):
+                im = i["img"]
             if not im:
                 for en in i.get("yt") or []:
                     mm = re.search(r"(?:youtu\.be/|[?&]v=|/(?:embed|shorts|live)/)([\w-]{11})", en[1] or "")
