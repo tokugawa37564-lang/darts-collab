@@ -137,29 +137,54 @@ def block(cls, name, arr):
 def sec_v(cls, name, arr, vids, sec):
     groups = {}
     for en in vids or []:
-        groups.setdefault(yt_grp(en), []).append(en)
+        kind = en[2] if len(en) > 2 else ""
+        c = "play" if kind == "プレイ特典" else "bonus" if kind == "グッズ特典" else "main"
+        groups.setdefault((yt_grp(en), c), []).append(en)
     used = set()
-    if sec == "g":
-        matchers = [(r"ファンダーツ", "ファンダーツ"), (r"セット|カード|グッズ|商品|フィギュア", "商品・特典")]
-    else:
-        matchers = [(r"ファンダーツ", "ファンダーツ"), (r"ライブエフェクト", "ライブエフェクト"), (r"アワード", "アワード"), (r"テーマ", "テーマ")]
-    def grp_html(g):
-        used.add(g)
-        return yt_html(groups[g])
+    def put(key):
+        used.add(key)
+        return yt_html(groups[key])
+    def pick(p, g):
+        cs = [c for c in ("main", "play", "bonus") if (g, c) in groups and (g, c) not in used]
+        if not cs:
+            return None
+        if _re.search(r"付属|同梱", p) and "bonus" in cs:
+            return "bonus"
+        if _re.search(r"プレイ|もらえる|条件|抽選", p) and "play" in cs:
+            return "play"
+        if _re.search(r"販売|購入|再販|ストア|Coin", p) and "main" in cs:
+            return "main"
+        if g == "ファンダーツ" and "main" in cs:
+            return "main"
+        return None
     body = ""
     for p in arr or []:
         body += f"<ul><li>{lk(p)}</li></ul>"
-        hits = []
-        for rex, g in matchers:
-            if g in groups and g not in used:
+        if sec == "g":
+            if _re.search(r"ファンダーツ", p) and ("ファンダーツ", "main") in groups and ("ファンダーツ", "main") not in used:
+                body += put(("ファンダーツ", "main"))
+            if _re.search(r"セット|カード|グッズ|商品|フィギュア", p) and ("商品・特典", "main") in groups and ("商品・特典", "main") not in used:
+                body += put(("商品・特典", "main"))
+        else:
+            hits = []
+            for rex, g in ((r"ファンダーツ", "ファンダーツ"), (r"ライブエフェクト", "ライブエフェクト"), (r"アワード", "アワード"), (r"テーマ", "テーマ")):
                 m = _re.search(rex, p)
                 if m:
                     hits.append((m.start(), g))
-        for _, g in sorted(hits):
-            body += grp_html(g)
+            for _, g in sorted(hits):
+                c = pick(p, g)
+                if c:
+                    body += put((g, c))
+            if _re.search(r"デジタルコンテンツ|販売|再販|ストア", p):
+                for nm in [n for n, _ in _YTG] + ["その他"]:
+                    if nm == "ファンダーツ":
+                        continue
+                    if (nm, "main") in groups and (nm, "main") not in used:
+                        body += put((nm, "main"))
     for nm in [n for n, _ in _YTG] + ["その他"]:
-        if nm in groups and nm not in used:
-            body += grp_html(nm)
+        for c in ("main", "play", "bonus"):
+            if (nm, c) in groups and (nm, c) not in used:
+                body += put((nm, c))
     if not body and not arr:
         return ""
     return f'<div class="kind {cls}"><h4><i></i>{name}</h4>{body}</div>'
@@ -285,8 +310,8 @@ def card(x, aff, prefix):
     cimg = f'<a class="cimg" href="{e(x["l"][0][1])}" target="_blank" rel="noopener"><img src="{e(x["img"])}" alt="" loading="lazy"></a>' if x.get("img") and not x.get("yt") and x.get("l") else (f'<span class="cimg"><img src="{e(x["img"])}" alt="" loading="lazy"></span>' if x.get("img") and not x.get("yt") else "")
     ads_div = f'<div class="links">{ads}</div>' if ads else ""
     _yt = x.get("yt") or []
-    v_d = [en for en in _yt if yt_grp(en) not in ("ファンダーツ", "商品・特典")]
-    v_g = [en for en in _yt if yt_grp(en) in ("ファンダーツ", "商品・特典")]
+    v_d = [en for en in _yt if yt_grp(en) != "商品・特典"]
+    v_g = [en for en in _yt if yt_grp(en) == "商品・特典"]
     shops_seg = shops if sec_has["g"] else ""
     shops_tail = "" if sec_has["g"] else shops
     return f'''<details class="card" id="{e(x["id"])}">
