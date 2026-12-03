@@ -2268,13 +2268,8 @@
     "スポーツ・人物"
    ],
    "mq": "プレイヤーグッズ",
-   "yt": [
-    [
-     "カードコレクション 特典アワード紹介（PHOENicAコラボカード）",
-     "https://www.youtube.com/watch?v=CWFylL9ys_8",
-     "紹介動画"
-    ]
-   ]
+   "yt": [],
+   "img": "https://dl.cdn.dartslive.com/com/wp-content/uploads/2025/07/11102144/250729_collab_01.jpg"
   },
   {
    "id": "sanrio",
@@ -2982,6 +2977,11 @@
     [
      "鬼滅の刃コラボ THE FINAL 2024 会場限定アイテム",
      "https://www.youtube.com/watch?v=3Zg4vCgjwrM",
+     "紹介動画"
+    ],
+    [
+     "カードコレクション 特典アワード紹介（PHOENicAコラボカード）",
+     "https://www.youtube.com/watch?v=CWFylL9ys_8",
      "紹介動画"
     ]
    ]
@@ -15486,7 +15486,7 @@
    "goods": [],
    "other": [],
    "pr": [
-    "金額は告知の投稿に記載なし"
+    "ライブエフェクト 各2,000Coin"
    ],
    "l": [
     [

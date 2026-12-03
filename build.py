@@ -249,10 +249,10 @@ def sec_v(cls, name, arr, vids, sec, imgs=None):
                 else:
                     rest.append(en)
             if rest:
-                if wild:
-                    per.setdefault(wild[0][0], []).extend(rest)
-                elif len(spec) == 1:
+                if spec:
                     per.setdefault(spec[0][0], []).extend(rest)
+                elif wild:
+                    per.setdefault(wild[0][0], []).extend(rest)
                 else:
                     leftovers[key] = rest
         assign[key] = per
