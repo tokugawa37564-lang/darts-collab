@@ -88,6 +88,7 @@ h2{font-size:clamp(22px,3vw,28px);margin:0 0 18px;font-weight:900}
 .links{margin-top:auto;display:flex;flex-wrap:wrap;gap:8px;padding-top:4px}
 .links a{font-size:14px;text-decoration:none;border:1px solid var(--line);border-radius:8px;padding:8px 12px;min-height:40px;display:inline-flex;align-items:center}
 .cimg{display:block;margin:10px 0 4px;border-radius:10px;overflow:hidden}.cimg img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#1b1b1b}
+.td details>summary .sm1{display:flex;align-items:center;gap:10px}.td .sthumb{width:92px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:#1b1b1b}.td .sm1t{display:block;min-width:0}
 .shops{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}.shop{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:10px;padding:6px 10px 6px 6px;text-decoration:none;font-size:14px;color:var(--ink)}.shop img{width:44px;height:44px;object-fit:cover;border-radius:6px;background:#fff}.shop.noi{padding:8px 12px}
 .links a:hover{border-color:var(--ink)}
 .links a.ad{border-color:light-dark(#f0c9cc,#4a2226)}
@@ -351,9 +352,10 @@ const card=x=>{
   if(x.sub&&P(x.sub.e)>now)alert=`<div class="alert"><b>${esc(x.sub.t)}</b>：${fmt(x.sub.e)}まで（あと${days(P(x.sub.e))}日）</div>`;
   const showD=K!=="goods",showG=K!=="digital";
   const shopQ=x.goods&&x.goods.length&&x.st!=="soon"?kwOf(x):null;
+  const hero=x.img||((x.yt||[]).length&&ytId(x.yt[0][1])?"https://i.ytimg.com/vi/"+ytId(x.yt[0][1])+"/hqdefault.jpg":"")||((x.shops||[]).find(s=>s[2])||[])[2]||"";
   const head=`<div class="top"><span class="tag st-${x.st}">${lab(x)}</span>${x.m.map(m=>`<span class="tag mk">${esc(mk[m]||m)}</span>`).join("")}</div>
     <h3>${esc(x.t)}</h3>${(x.tg||[]).length?`<div class="tgs">${x.tg.map(t=>`<button type="button" class="tg" data-tg="${esc(t)}">#${esc(t)}</button>`).join("")}</div>`:""}
-    <div class="when">${when} ${left}</div>${x.img&&!(x.yt||[]).length?`<a class="cimg" href="${esc((x.l||[])[0]?x.l[0][1]:"#")}" target="_blank" rel="noopener"><img src="${esc(x.img)}" alt="" loading="lazy"></a>`:""}`;
+    <div class="when">${when} ${left}</div>${hero?`<span class="cimg"><img src="${esc(hero)}" alt="" loading="lazy"></span>`:""}`;
   const inner=`${alert}
     ${showD?block("k-d","デジタルコンテンツ",x.digital):""}
     ${showG?block("k-g","ダーツグッズ",x.goods):""}
@@ -362,7 +364,7 @@ const card=x=>{
     ${x.shops&&x.shops.length?`<div class="kind k-s"><h4><i></i>買えるお店</h4><div class="shops">${x.shops.map(([n,u,im])=>im?`<a class="shop" href="${esc(u)}" target="_blank" rel="noopener"><img src="${esc(im)}" alt="" loading="lazy">${esc(n)} ↗</a>`:`<a class="shop noi" href="${esc(u)}" target="_blank" rel="noopener">${esc(n)} ↗</a>`).join("")}</div></div>`:""}
     ${(x.yt||[]).length?`<div class="kind k-y"><h4><i></i>動画で見る</h4>${ytv(x.yt)}</div>`:""}
     <div class="links">${(x.l||[]).filter(([n,u])=>!(x.shops||[]).some(p=>p[1]===u)).map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)} ↗</a>`).join("")}${shopQ?adLinks(shopQ):""}</div>`;
-  return x.st==="end"?`<details class="card" id="c-${esc(x.id)}"><summary>${head}</summary><div class="in">${inner}</div></details>`:`<article class="card" id="c-${esc(x.id)}">${head}${inner}</article>`};
+  return `<details class="card" id="c-${esc(x.id)}"><summary>${head}</summary><div class="in">${inner}</div></details>`};
 const norm=s=>String(s).normalize("NFKC").toLowerCase().replace(/[\u30a1-\u30f6]/g,c=>String.fromCharCode(c.charCodeAt(0)-96)).replace(/[\s『』「」【】（）()・×]/g,"");
 const mkOf=x=>{const s=new Set(x.m.filter(m=>m!=="ダーツハイブ"));if(x.m.includes("ダーツハイブ")){const t=JSON.stringify(x);if(/PHOENicA|フェニックス/.test(t))s.add("PHOENIX");if(/ダーツライブ|DARTSLIVE/.test(t)||!s.size)s.add("DARTSLIVE")}return[...s]};
 const list=document.getElementById("list");
@@ -460,6 +462,7 @@ function todo(data){
     return L.map(([k,l,t,h,dt,np,es,pt,r,w])=>({k,l,t,h,x,w,r:k==="nx"&&np?`${np.t||""}スタート`:r,p:k==="nx"?"":pt!=null?pt:(cur?cur.t:""),dl:np?`<b class="g">${md(np.s)}から</b>（あと${days(np.S)}日）`:dt?`<b>〜${md(es||x.sub.e)}</b>（あと${days(dt)}日）`:dl,o:np?+np.S:(x.st==="soon"?1e15:0)+ +(dt||e)}))};
   const YK={pl:["プレイ特典"],fd:["ファンダーツ"],dc:["デジコン"],gd:["グッズ特典","商品"]};
   const CATS=[["pl","🎮 プレイして貰う"],["fd","🎯 ファンダーツ"],["lt","🎁 応募・抽選"],["dl","⏰ 締め切り"],["dc","💿 デジコンを買う"],["gd","🛒 グッズを買う"],["nx","🔜 これから始まる弾"]];
+  const th=x=>x.img||((x.yt||[]).length&&ytId(x.yt[0][1])?"https://i.ytimg.com/vi/"+ytId(x.yt[0][1])+"/mqdefault.jpg":"")||((x.shops||[]).find(s=>s[2])||[])[2]||"";
   const cut=t=>t.length>70?t.slice(0,68)+"…":t;
   const fmtT=t=>{const i=t.indexOf("→");if(i<0)return `<b class="rw">${esc(t)}</b>`;return `<b class="rw">${esc(t.slice(i+1).trim())}</b><span class="cd">${esc(t.slice(0,i).trim())}</span>`};
   const out=m=>{const all=list.filter(x=>genreOf(x)===m).flatMap(row);
@@ -468,7 +471,7 @@ function todo(data){
       const rwOf=t=>{const i=t.indexOf("→");return (i<0?t:t.slice(i+1)).trim()};
       const short2=t=>t.length>26?t.slice(0,25)+"…":t;
       const one=e=>`<span class="tdt">${fmtT(e.x.todo?e.t:cut(e.t))}</span>${e.w?`<span class="tdw">⚠ ${esc(e.w)}</span>`:""}${e.h?`<span class="tdd" style="display:block;margin-top:3px">${e.h}</span>`:""}`;
-      return `<div class="td"><div class="tch">${h}<span>${es.length}件</span></div><ul>${gs.map(g=>`<li><details><summary><span class="sm1"><a class="tn" href="#c-${esc(g.x.id)}">${esc(nm(g.x))}${g.p?`（${esc(g.p)}）`:""}</a><span class="dl2">${g.dl}</span></span><ul class="sm2">${g.items.map(e=>`<li>${esc(e.r||short2(rwOf(e.t)))}</li>${e.w?`<li class="tw">${esc(e.w.split("（")[0])}</li>`:""}`).join("")}</ul><span class="tog">詳しく</span></summary><div class="tdx">${g.items.map(e=>`<div class="tdi2">${one(e)}</div>`).join("")}${(v=>v.length?`<div class="tyt"><div class="tyh">▶ 動画で見る</div>${ytv(v,2)}</div>`:"")((g.x.yt||[]).filter(v=>YK[g.k]&&YK[g.k].includes(v[2])))}${(o=>o?`<div class="tof">🔗 ${lnk(o[1],"公式ページ")}</div>`:"")(offOf(g.x))}<button type="button" class="tclose">閉じる ▴</button></div></details></li>`).join("")}</ul></div>`}).join("");
+      return `<div class="td"><div class="tch">${h}<span>${es.length}件</span></div><ul>${gs.map(g=>`<li><details><summary><span class="sm1">${th(g.x)?`<img class="sthumb" src="${esc(th(g.x))}" alt="" loading="lazy">`:""}<span class="sm1t"><a class="tn" href="#c-${esc(g.x.id)}">${esc(nm(g.x))}${g.p?`（${esc(g.p)}）`:""}</a><span class="dl2">${g.dl}</span></span></span><span class="tog">詳しく</span></summary><div class="tdx"><ul class="sm2">${g.items.map(e=>`<li>${esc(e.r||short2(rwOf(e.t)))}</li>${e.w?`<li class="tw">${esc(e.w.split("（")[0])}</li>`:""}`).join("")}</ul>${g.items.map(e=>`<div class="tdi2">${one(e)}</div>`).join("")}${(v=>v.length?`<div class="tyt"><div class="tyh">▶ 動画で見る</div>${ytv(v,2)}</div>`:"")((g.x.yt||[]).filter(v=>YK[g.k]&&YK[g.k].includes(v[2])))}${(o=>o?`<div class="tof">🔗 ${lnk(o[1],"公式ページ")}</div>`:"")(offOf(g.x))}<button type="button" class="tclose">閉じる ▴</button></div></details></li>`).join("")}</ul></div>`}).join("");
     return r||`<p class="note">いま開催中でやることはありません。</p>`};
   {const W="日月火水木金土",today=`${now.getMonth()+1}/${now.getDate()}(${W[now.getDay()]})`;
    const fut=s=>s&&P(s)>now?P(s):null;
