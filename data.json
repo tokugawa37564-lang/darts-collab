@@ -3419,6 +3419,28 @@
    ],
    "tg": [
     "食べ物・飲み物"
+   ],
+   "yt": [
+    [
+     "クエルボ コラボキャンペーン アイテム紹介 - BULL EFFECT",
+     "https://www.youtube.com/watch?v=FZT5ntPtKiE",
+     "紹介動画"
+    ],
+    [
+     "クエルボ コラボキャンペーン アイテム紹介 - AWARD SET",
+     "https://www.youtube.com/watch?v=JEV0EwJ_SYQ",
+     "紹介動画"
+    ],
+    [
+     "クエルボ コラボキャンペーン アイテム紹介 - TRIPLE EFFECT",
+     "https://www.youtube.com/watch?v=XusSZ5_LB7U",
+     "紹介動画"
+    ],
+    [
+     "クエルボ コラボキャンペーン",
+     "https://www.youtube.com/watch?v=KyL_dp4VSj0",
+     "紹介動画"
+    ]
    ]
   },
   {
@@ -4219,8 +4241,57 @@
     "アニメ",
     "キャラクター"
    ],
-   "yt": [],
-   "img": "https://www.nippon-animation.co.jp/nasys/wp-content/uploads/2024/07/darts_th.jpg"
+   "yt": [
+    [
+     "COJI-COJI みんないっしょ ライブエフェクト（01ゲーム）",
+     "https://www.youtube.com/watch?v=CHqOq4tUEwU",
+     "グッズ特典"
+    ],
+    [
+     "COJI-COJI みんないっしょ ライブエフェクト（クリケット）",
+     "https://www.youtube.com/watch?v=-bTwWDFG-90",
+     "グッズ特典"
+    ],
+    [
+     "COJI-COJI みんないっしょ ダーツライブテーマ",
+     "https://www.youtube.com/watch?v=WyxDUwZEGxs",
+     "グッズ特典"
+    ],
+    [
+     "COJI-COJI え？悪いの？ ライブエフェクト（01ゲーム）",
+     "https://www.youtube.com/watch?v=l12BqvxHi_s",
+     "グッズ特典"
+    ],
+    [
+     "COJI-COJI え？悪いの？ ライブエフェクト（クリケット）",
+     "https://www.youtube.com/watch?v=GGzimXwWVwM",
+     "グッズ特典"
+    ],
+    [
+     "COJI-COJI え？悪いの？ ダーツライブテーマ",
+     "https://www.youtube.com/watch?v=uLjnp5mLqog",
+     "グッズ特典"
+    ],
+    [
+     "COJI-COJI ビューン ライブエフェクト（01ゲーム）",
+     "https://www.youtube.com/watch?v=R1FFfIlpOXw",
+     "グッズ特典"
+    ],
+    [
+     "COJI-COJI ビューン ライブエフェクト（クリケット）",
+     "https://www.youtube.com/watch?v=RAQY_0OVU6w",
+     "グッズ特典"
+    ],
+    [
+     "COJI-COJI ビューン ダーツライブテーマ",
+     "https://www.youtube.com/watch?v=QKGcTUfA-Jk",
+     "グッズ特典"
+    ]
+   ],
+   "img": "https://www.nippon-animation.co.jp/nasys/wp-content/uploads/2024/07/darts_th.jpg",
+   "digital": [
+    "ダーツセット付属のダーツライブカードに、デザインごとのライブエフェクト（01ゲーム／クリケット）とダーツライブテーマを収録"
+   ]
   },
   {
    "id": "tigerbunny",
@@ -6291,7 +6362,8 @@
    "tg": [
     "映画",
     "キャラクター"
-   ]
+   ],
+   "img": "https://gigaplus.makeshop.jp/dartshive/special/2024_minions/images/minions_zodiac_1200re.jpg"
   },
   {
    "id": "sanrio24",
@@ -6776,7 +6848,8 @@
    "tg": [
     "ゲーム",
     "初音ミク"
-   ]
+   ],
+   "img": "https://makeshop-multi-images.akamaized.net/dartshive/shopimages/64/95/1_000000019564.jpg"
   },
   {
    "id": "fatehf",
@@ -7591,7 +7664,19 @@
     "アニメ",
     "パトレイバー"
    ],
-   "img": "https://vs.phoenixdarts.com/img/cpn/mission201504/main_0413.jpg"
+   "img": "https://vs.phoenixdarts.com/img/cpn/mission201504/main_0413.jpg",
+   "yt": [
+    [
+     "【パトレイバー】パトレイバー COUNT-UP",
+     "https://www.youtube.com/watch?v=BCZWGzLpzSU",
+     "紹介動画"
+    ],
+    [
+     "【パトレイバー】カスタムアイテム紹介",
+     "https://www.youtube.com/watch?v=Z24wmtvGs4o",
+     "紹介動画"
+    ]
+   ]
   },
   {
    "id": "dbzf",
@@ -7625,7 +7710,14 @@
     "映画",
     "ドラゴンボール"
    ],
-   "img": "https://vs.phoenixdarts.com/img/main/app_talk_thumb.png"
+   "img": "https://vs.phoenixdarts.com/img/main/app_talk_thumb.png",
+   "yt": [
+    [
+     "【PHOENIX STORE】ドラゴンボールZ 復活の「F」 コラボカード販売 プロモーション",
+     "https://www.youtube.com/watch?v=PXq8emzi-XU",
+     "紹介動画"
+    ]
+   ]
   },
   {
    "id": "trinidad",
@@ -7946,7 +8038,8 @@
     "お店",
     "ゲーム",
     "ストリートファイター"
-   ]
+   ],
+   "img": "https://www.kaikatsu.jp/info/images/2018/11/STFV_Darts_2.jpg"
   },
   {
    "id": "jiqoo3",
@@ -8921,7 +9014,8 @@
     "アニメ",
     "キャラクター"
    ],
-   "yt": []
+   "yt": [],
+   "img": "https://gigaplus.makeshop.jp/dartshive/special/bonobono_collabo/img/tablet_mv.png"
   },
   {
    "id": "choshu",
@@ -10402,7 +10496,21 @@
     "ゲーム",
     "ソニック"
    ],
-   "img": "https://dl.cdn.dartslive.com/com/wp-content/uploads/2022/10/12200413/221006_sonic_kv.jpg"
+   "img": "https://dl.cdn.dartslive.com/com/wp-content/uploads/2022/10/12200413/221006_sonic_kv.jpg",
+   "yt": [
+    [
+     "ソニックフロンティア ライブエフェクト（01ゲーム）",
+     "https://www.youtube.com/watch?v=Li438pLPCT4",
+     "ライブエフェクト",
+     "マイル交換"
+    ],
+    [
+     "ソニックフロンティア ライブエフェクト（クリケット）",
+     "https://www.youtube.com/watch?v=uTXNNBCv7EE",
+     "ライブエフェクト",
+     "マイル交換"
+    ]
+   ]
   },
   {
    "id": "lupin2015",
@@ -10524,7 +10632,14 @@
     "アニメ",
     "バキ"
    ],
-   "img": "https://vs.phoenixdarts.com/img/event/cpn_hanmabaki/sns_thumb.jpg"
+   "img": "https://vs.phoenixdarts.com/img/event/cpn_hanmabaki/sns_thumb.jpg",
+   "yt": [
+    [
+     "【バキ×フェニックスダーツ】コラボキャンペーン",
+     "https://www.youtube.com/watch?v=SpO3BJhlgMU",
+     "紹介動画"
+    ]
+   ]
   },
   {
    "id": "trinidad19",
@@ -10941,7 +11056,14 @@
     "ダーツ"
    ],
    "mq": "WOOAH",
-   "kw": "K-POP"
+   "kw": "K-POP",
+   "yt": [
+    [
+     "Wooah コラボキャンペーン アイテム紹介 - BULL EFFECT",
+     "https://www.youtube.com/watch?v=92h51qkVwug",
+     "紹介動画"
+    ]
+   ]
   },
   {
    "id": "pbrands25",
@@ -11196,7 +11318,8 @@
      "https://www.famitsu.com/news/201211/19024622.html"
     ]
    ],
-   "goods": []
+   "goods": [],
+   "img": "https://www.famitsu.com/images/000/024/622/l_.jpg"
   },
   {
    "id": "sw2013071",
@@ -11334,7 +11457,8 @@
    ],
    "goods": [
     "【抽選】10名にDMCバレル（Hawk/Maverick/Saber選択）"
-   ]
+   ],
+   "img": "http://dev-stg-www.kaikatsu.jp.s3-website-ap-northeast-1.amazonaws.com/info/images/2018/11/DartsCP_2013_12_Main.JPG"
   },
   {
    "id": "sw2014081",
@@ -11399,7 +11523,8 @@
    ],
    "goods": [
     "【抽選】10名にウルトラストリートファイターIV(PS3/Xbox360)"
-   ]
+   ],
+   "img": "http://dev-stg-www.kaikatsu.jp.s3-website-ap-northeast-1.amazonaws.com/info/images/2018/11/DartsCP_2014_09_Main.png"
   },
   {
    "id": "sw2015021",
@@ -11463,7 +11588,8 @@
    ],
    "goods": [
     "【抽選】5名にモンスターハンター4G(3DS)"
-   ]
+   ],
+   "img": "http://dev-stg-www.kaikatsu.jp.s3-website-ap-northeast-1.amazonaws.com/info/images/2018/11/MH4GDarts.png"
   },
   {
    "id": "sw2015081",
@@ -11491,7 +11617,8 @@
    ],
    "goods": [
     "【ランキング】順位賞（抽選なし）"
-   ]
+   ],
+   "img": "http://dev-stg-www.kaikatsu.jp.s3-website-ap-northeast-1.amazonaws.com/info/images/2018/11/da-tucampaign4.png"
   },
   {
    "id": "sw2016071",
@@ -11793,7 +11920,8 @@
    "state": "end",
    "goods": [
     "【抽選】くじ"
-   ]
+   ],
+   "img": "https://event.dartslive.jp/img/article/%E3%83%8F%E3%82%A4%E3%83%8D%E3%82%B1%E3%83%B3.jpg"
   },
   {
    "id": "sw2017121",
@@ -12059,7 +12187,24 @@
    "goods": [
     "【抽選】30名"
    ],
-   "img": "https://event.dartslive.jp/images/tit_event.jpg"
+   "img": "https://event.dartslive.jp/images/tit_event.jpg",
+   "yt": [
+    [
+     "Summer CP LE jbstyle. ライブエフェクト（クリケット）",
+     "https://www.youtube.com/watch?v=JqQrcQkjXyM",
+     "プレイ特典"
+    ],
+    [
+     "Summer CP jbstyle. アワードムービー［HAT TRICK］",
+     "https://www.youtube.com/watch?v=3OUCsIGLLa8",
+     "プレイ特典"
+    ],
+    [
+     "Summer CP award jbstyle. ライブエフェクト（クリケット）",
+     "https://www.youtube.com/watch?v=Ul484GEXrgI",
+     "プレイ特典"
+    ]
+   ]
   },
   {
    "id": "sw2021031",
@@ -12172,7 +12317,15 @@
     ]
    ],
    "goods": [],
-   "img": "https://dl.cdn.dartslive.com/com/wp-content/uploads/2022/03/23165056/220330_01.jpg"
+   "img": "https://dl.cdn.dartslive.com/com/wp-content/uploads/2022/03/23165056/220330_01.jpg",
+   "yt": [
+    [
+     "ダーツ女子 ライブエフェクト（01ゲーム）",
+     "https://www.youtube.com/watch?v=hI24GwLcpFI",
+     "プレイ特典",
+     "無料"
+    ]
+   ]
   },
   {
    "id": "sw2023081",
@@ -13320,7 +13473,8 @@
      "https://www.dartshive.jp/shopdetail/000000046679/",
      "https://makeshop-multi-images.akamaized.net/dartshive/shopimages/79/66/1_000000046679.jpg"
     ]
-   ]
+   ],
+   "img": "https://gigaplus.makeshop.jp/dartshive/special/2024_dl_playergoods_resale/img/main_pc.png"
   },
   {
    "id": "pg5",
@@ -13683,7 +13837,8 @@
      "https://www.dartshive.jp/shopdetail/000000041401/",
      "https://makeshop-multi-images.akamaized.net/dartshive/shopimages/01/14/1_000000041401.jpg"
     ]
-   ]
+   ],
+   "img": "https://gigaplus.makeshop.jp/dartshive/special/2023_playergoods4/images/mv_pc.png"
   },
   {
    "id": "pg3",
@@ -13897,7 +14052,8 @@
      "https://www.dartshive.jp/shopdetail/000000036097/",
      "https://makeshop-multi-images.akamaized.net/dartshive/shopimages/97/60/1_000000036097.jpg"
     ]
-   ]
+   ],
+   "img": "https://gigaplus.makeshop.jp/dartshive/special/2022_dartsliveplayers/images/ogp.jpg"
   },
   {
    "id": "hivepg26",
@@ -14797,7 +14953,8 @@
      "https://www.dartshive.jp/shopdetail/000000043295/",
      "https://makeshop-multi-images.akamaized.net/dartshive/shopimages/95/32/1_000000043295.jpg"
     ]
-   ]
+   ],
+   "img": "https://gigaplus.makeshop.jp/dartshive/special/sd2024_goods/img/ogp.jpg"
   },
   {
    "id": "sd2025",
@@ -14831,7 +14988,8 @@
      "https://www.dartshive.jp/shopdetail/000000053964/",
      "https://makeshop-multi-images.akamaized.net/dartshive/shopimages/64/39/1_000000053964.jpg"
     ]
-   ]
+   ],
+   "img": "https://gigaplus.makeshop.jp/dartshive/special/2025_superdarts/img/superdarts2025_1024.jpg"
   },
   {
    "id": "dl20",
@@ -15021,7 +15179,8 @@
      "https://www.dartshive.jp/shopdetail/000000018237/",
      "https://makeshop-multi-images.akamaized.net/dartshive/shopimages/37/82/1_000000018237.jpg"
     ]
-   ]
+   ],
+   "img": "https://makeshop-multi-images.akamaized.net/dartshive/itemimages/000000018237_R5x50Do.jpg"
   },
   {
    "id": "ultra",
@@ -15223,7 +15382,8 @@
      "https://www.dartshive.jp/shopdetail/000000045426",
      "https://makeshop-multi-images.akamaized.net/dartshive/shopimages/26/54/1_000000045426.jpg"
     ]
-   ]
+   ],
+   "img": "https://makeshop-multi-images.akamaized.net/dartshive/shopimages/26/54/1_000000045426.jpg"
   },
   {
    "id": "newyear24",
@@ -15742,6 +15902,32 @@
    "tg": [
     "ダーツ",
     "お店"
+   ],
+   "yt": [
+    [
+     "エリアチャンピオンシップ 一次予選店舗 LE",
+     "https://www.youtube.com/watch?v=rkj2R7BtmWY",
+     "プレイ特典",
+     "無料"
+    ],
+    [
+     "エリアチャンピオンシップ 予選店舗 LE②",
+     "https://www.youtube.com/watch?v=C_j5VOQYle0",
+     "プレイ特典",
+     "無料"
+    ],
+    [
+     "エリアチャンピオンシップ 参加賞 LE",
+     "https://www.youtube.com/watch?v=1FDW02eeqkk",
+     "プレイ特典",
+     "無料"
+    ],
+    [
+     "九州・沖縄エリア エリアチャンピオン 山田勇樹選手 LE",
+     "https://www.youtube.com/watch?v=L_z8CjhIcRk",
+     "プレイ特典",
+     "無料"
+    ]
    ]
   },
   {
@@ -15775,7 +15961,15 @@
     "ダーツ",
     "キャラクター"
    ],
-   "mq": "DARTSLIVE サウンドミニチュアコレクション"
+   "mq": "DARTSLIVE サウンドミニチュアコレクション",
+   "yt": [
+    [
+     "DARTSLIVEサウンドミニチュアコレクションのアワード出すまで帰れません",
+     "https://www.youtube.com/watch?v=8x_NTpaxZnQ",
+     "紹介動画"
+    ]
+   ],
+   "img": "https://dl.cdn.dartslive.com/com/wp-content/uploads/2025/05/19151227/250521_01.jpg"
   },
   {
    "id": "search25",
