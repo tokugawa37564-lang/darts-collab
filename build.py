@@ -736,6 +736,10 @@ def main():
         xs = sorted((x for x in items if t in x.get("tg", [])), key=lambda x: P(x["s"]) or NOW, reverse=True)
         for x in xs:
             for en in x.get("shops") or []:
+                if len(en) > 2 and en[2] and t in (en[0] or ""):
+                    return en[2]
+        for x in xs:
+            for en in x.get("shops") or []:
                 if len(en) > 2 and en[2]:
                     return en[2]
         for x in xs:
