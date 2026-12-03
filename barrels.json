@@ -7270,6 +7270,32 @@
    "u": "https://www.dartshive.jp/shopdetail/000000034927/",
    "player": null,
    "img": "https://makeshop-multi-images.akamaized.net/dartshive/itemimages/000000034927_T4igIFJ.jpg"
+  },
+  {
+   "n": "DISCOVERY LABEL Pupo Teng Lieh 2BA",
+   "b": "COSMO DARTS",
+   "g": 20.0,
+   "w": 90,
+   "mat": null,
+   "len": 48.0,
+   "dia": 7.1,
+   "p": 22000,
+   "u": "https://www.dartshive.jp/shopdetail/000000039599/",
+   "player": "プポ・テン・リェ",
+   "img": "https://makeshop-multi-images.akamaized.net/dartshive/itemimages/000000039599_ybA1cAf.jpg"
+  },
+  {
+   "n": "Shintaro Inoue v2 2BA",
+   "b": "COSMO DARTS",
+   "g": 17.5,
+   "w": 90,
+   "mat": null,
+   "len": 41.0,
+   "dia": 6.9,
+   "p": 28600,
+   "u": "https://www.dartshive.jp/shopdetail/000000053606/",
+   "player": "井上晋太郎",
+   "img": "https://makeshop-multi-images.akamaized.net/dartshive/itemimages/000000053606_qeLWy4M.jpg"
   }
  ]
 }
