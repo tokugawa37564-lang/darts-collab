@@ -374,14 +374,15 @@ const card=x=>{
   });
   if(adQ)bucket[showG?"g":"top"].push(adLinks(adQ));
   const linksDiv=a=>a.length?`<div class="links">${a.join("")}</div>`:"";
+  const vD=(x.yt||[]).filter(v=>!["ファンダーツ","商品・特典"].includes(ytGrp(v)));
+  const vG=(x.yt||[]).filter(v=>["ファンダーツ","商品・特典"].includes(ytGrp(v)));
+  const shopsSeg=(x.shops&&x.shops.length)?`<div class="shops" style="margin-top:8px">${x.shops.map(([n,u,im])=>im?`<a class="shop" href="${esc(u)}" target="_blank" rel="noopener"><img src="${esc(im)}" alt="" loading="lazy">${esc(n)} ↗</a>`:`<a class="shop noi" href="${esc(u)}" target="_blank" rel="noopener">${esc(n)} ↗</a>`).join("")}</div>${linksDiv(bucket.s)}`:(bucket.s.length?linksDiv(bucket.s):"");
   const inner=`${hero?`<span class="cimg"><img src="${esc(hero)}" alt="" loading="lazy"></span>`:""}${alert}
     ${linksDiv(bucket.top)}
-    ${showD?block("k-d","デジタルコンテンツ",x.digital):""}${linksDiv(bucket.d)}
-    ${showG?block("k-g","ダーツグッズ",x.goods):""}${linksDiv(bucket.g)}
+    ${showD?block("k-d","デジタルコンテンツ",x.digital):""}${linksDiv(bucket.d)}${showD&&vD.length?ytv(vD):""}
+    ${showG?block("k-g","ダーツグッズ",x.goods):""}${linksDiv(bucket.g)}${showG&&vG.length?ytv(vG):""}${showG?shopsSeg:""}
     ${K==="all"?block("k-o","イベント・その他",x.other):""}${linksDiv(bucket.o)}
-    ${block("k-p","金額",x.pr)}
-    ${x.shops&&x.shops.length?`<div class="kind k-s"><h4><i></i>買えるお店</h4><div class="shops">${x.shops.map(([n,u,im])=>im?`<a class="shop" href="${esc(u)}" target="_blank" rel="noopener"><img src="${esc(im)}" alt="" loading="lazy">${esc(n)} ↗</a>`:`<a class="shop noi" href="${esc(u)}" target="_blank" rel="noopener">${esc(n)} ↗</a>`).join("")}</div>${linksDiv(bucket.s)}</div>`:""}
-    ${(x.yt||[]).length?`<div class="kind k-y"><h4><i></i>動画で見る</h4>${ytv(x.yt)}</div>`:""}`;
+    ${block("k-p","金額",x.pr)}${showG?"":shopsSeg}`;
   return `<details class="card" id="c-${esc(x.id)}"><summary>${head}</summary><div class="in">${inner}</div></details>`};
 const norm=s=>String(s).normalize("NFKC").toLowerCase().replace(/[\u30a1-\u30f6]/g,c=>String.fromCharCode(c.charCodeAt(0)-96)).replace(/[\s『』「」【】（）()・×]/g,"");
 const mkOf=x=>{const s=new Set(x.m.filter(m=>m!=="ダーツハイブ"));if(x.m.includes("ダーツハイブ")){const t=JSON.stringify(x);if(/PHOENicA|フェニックス/.test(t))s.add("PHOENIX");if(/ダーツライブ|DARTSLIVE/.test(t)||!s.size)s.add("DARTSLIVE")}return[...s]};

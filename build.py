@@ -169,7 +169,7 @@ def yt_html(arr):
                 f'<img src="https://i.ytimg.com/vi/{vid}/mqdefault.jpg" alt="" loading="lazy"><span class="ytb">▶</span></a>'
                 f"<figcaption>{cap}</figcaption></figure>")
     if len(arr) <= 2:
-        return '<div class="kind k-y"><h4><i></i>動画で見る</h4><div class="ytg">' + "".join(one(en) for en in arr) + "</div></div>"
+        return '<div class="ytg">' + "".join(one(en) for en in arr) + "</div>"
     groups = {}
     for en in arr:
         groups.setdefault(yt_grp(en), []).append(en)
@@ -181,7 +181,7 @@ def yt_html(arr):
         parts.append(f'<div class="ytgh">{e(name)}（{len(g)}本）</div><div class="ytg">' + "".join(one(en) for en in g[:4]) + "</div>")
         if len(g) > 4:
             parts.append(f'<details class="ytm"><summary>ほかの{e(name)}（{len(g) - 4}本）▾</summary><div class="ytg">' + "".join(one(en) for en in g[4:]) + "</div></details>")
-    return '<div class="kind k-y"><h4><i></i>動画で見る</h4>' + "".join(parts) + "</div>"
+    return "".join(parts)
 
 
 def card(x, aff, prefix):
@@ -225,7 +225,7 @@ def card(x, aff, prefix):
             if im:
                 return f'<a class="shop" href="{e(u)}" target="_blank" rel="noopener"><img src="{e(im)}" alt="" loading="lazy">{e(n)} ↗</a>'
             return f'<a class="shop noi" href="{e(u)}" target="_blank" rel="noopener">{e(n)} ↗</a>'
-        shops = '<div class="kind k-s"><h4><i></i>買えるお店</h4><div class="shops">' + "".join(shp(en) for en in x["shops"]) + "</div>" + links_div(bucket["s"]) + "</div>"
+        shops = '<div class="shops" style="margin-top:8px">' + "".join(shp(en) for en in x["shops"]) + "</div>" + links_div(bucket["s"])
     _kw = kw_of(x)
     if isinstance(_kw, list):
         _kw = _kw[0] if _kw else ""
@@ -244,15 +244,20 @@ def card(x, aff, prefix):
                 break
     cimg = f'<a class="cimg" href="{e(x["l"][0][1])}" target="_blank" rel="noopener"><img src="{e(x["img"])}" alt="" loading="lazy"></a>' if x.get("img") and not x.get("yt") and x.get("l") else (f'<span class="cimg"><img src="{e(x["img"])}" alt="" loading="lazy"></span>' if x.get("img") and not x.get("yt") else "")
     ads_div = f'<div class="links">{ads}</div>' if ads else ""
+    _yt = x.get("yt") or []
+    v_d = [en for en in _yt if yt_grp(en) not in ("ファンダーツ", "商品・特典")]
+    v_g = [en for en in _yt if yt_grp(en) in ("ファンダーツ", "商品・特典")]
+    shops_seg = shops if sec_has["g"] else ""
+    shops_tail = "" if sec_has["g"] else shops
     return f'''<details class="card" id="{e(x["id"])}">
 <summary><span class="sm1">{f'<img class="sthumb" src="{e(th)}" alt="" loading="lazy">' if th else ""}<span class="sm1t"><span class="top"><span class="tag st-{st}">{label(x, st)}</span>{mk}</span><h3>{e(x["t"])}</h3><span class="when">{when}</span><span class="tgs">{tags}</span><span class="tog2">詳しく</span></span></span></summary>
 <div class="in">
 {cimg}
 {links_div(bucket["top"])}
-{block("k-d", "デジタルコンテンツ", x.get("digital"))}{links_div(bucket["d"])}
-{block("k-g", "ダーツグッズ", x.get("goods"))}{links_div(bucket["g"])}{ads_div}
+{block("k-d", "デジタルコンテンツ", x.get("digital"))}{links_div(bucket["d"])}{yt_html(v_d)}
+{block("k-g", "ダーツグッズ", x.get("goods"))}{links_div(bucket["g"])}{ads_div}{yt_html(v_g)}{shops_seg}
 {block("k-o", "イベント・その他", x.get("other"))}{links_div(bucket["o"])}
-{block("k-p", "金額", x.get("pr"))}{shops}{yt_html(x.get("yt"))}
+{block("k-p", "金額", x.get("pr"))}{shops_tail}
 <p class="back"><a href="../../#c-{e(x["id"])}">トップページで見る</a></p>
 </div>
 </details>'''
