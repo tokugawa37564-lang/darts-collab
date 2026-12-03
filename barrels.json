@@ -4540,6 +4540,58 @@
    "u": "https://www.dartshive.jp/shopdetail/000000034681/",
    "player": "小宮山亜美",
    "img": "https://makeshop-multi-images.akamaized.net/dartshive/itemimages/000000034681_Mlj9Kni.jpg"
+  },
+  {
+   "n": "KITTEN2 RAINBOW 2BA 16.5g",
+   "b": "MONSTER",
+   "g": 16.5,
+   "w": 90,
+   "mat": null,
+   "len": 38.0,
+   "dia": 7.0,
+   "p": 19800,
+   "u": "https://www.dartshive.jp/shopdetail/000000059473/",
+   "player": null,
+   "img": "https://makeshop-multi-images.akamaized.net/dartshive/itemimages/0000000594733_chcuPpq.jpg"
+  },
+  {
+   "n": "GHOST2 BLACK/GOLD 2BA 16.5g",
+   "b": "MONSTER",
+   "g": 16.5,
+   "w": 90,
+   "mat": null,
+   "len": 42.0,
+   "dia": 7.4,
+   "p": 19800,
+   "u": "https://www.dartshive.jp/shopdetail/000000059472/",
+   "player": null,
+   "img": "https://makeshop-multi-images.akamaized.net/dartshive/itemimages/0000000594723_Lfdk70G.jpg"
+  },
+  {
+   "n": "LEVERET3 RAINBOW 2BA 17.5g",
+   "b": "MONSTER",
+   "g": 17.5,
+   "w": 90,
+   "mat": null,
+   "len": 43.5,
+   "dia": 7.4,
+   "p": 19800,
+   "u": "https://www.dartshive.jp/shopdetail/000000059470/",
+   "player": null,
+   "img": "https://makeshop-multi-images.akamaized.net/dartshive/itemimages/0000000594703_88ty3W1.jpg"
+  },
+  {
+   "n": "LEVERET3 GOLD 2BA 18.5g",
+   "b": "MONSTER",
+   "g": 18.5,
+   "w": 90,
+   "mat": null,
+   "len": 43.5,
+   "dia": 7.4,
+   "p": 19800,
+   "u": "https://www.dartshive.jp/shopdetail/000000059471/",
+   "player": null,
+   "img": "https://makeshop-multi-images.akamaized.net/dartshive/itemimages/0000000594713_iMkTWrA.jpg"
   }
  ]
 }
