@@ -154,6 +154,15 @@ def yt_grp(en):
     return "その他"
 
 
+def dcimg_html(x):
+    out = []
+    for en in x.get("dcimg") or []:
+        u = en[0]
+        lb = en[1] if len(en) > 1 else ""
+        out.append(f'<figure class="rfig"><img src="{e(u)}" alt="" loading="lazy">{"<figcaption>" + e(lb) + "</figcaption>" if lb else ""}</figure>')
+    return "".join(out)
+
+
 def yt_html(arr):
     if not arr:
         return ""
@@ -254,7 +263,7 @@ def card(x, aff, prefix):
 <div class="in">
 {cimg}
 {links_div(bucket["top"])}
-{block("k-d", "デジタルコンテンツ", x.get("digital"))}{links_div(bucket["d"])}{yt_html(v_d)}
+{block("k-d", "デジタルコンテンツ", x.get("digital"))}{links_div(bucket["d"])}{dcimg_html(x)}{yt_html(v_d)}
 {block("k-g", "ダーツグッズ", x.get("goods"))}{links_div(bucket["g"])}{ads_div}{yt_html(v_g)}{shops_seg}
 {block("k-o", "イベント・その他", x.get("other"))}{links_div(bucket["o"])}
 {block("k-p", "金額", x.get("pr"))}{shops_tail}
@@ -279,7 +288,7 @@ h3{font-size:16.5px;margin:2px 0 1px;line-height:1.4}.when{color:var(--sub);font
 .kind{border-top:1px solid var(--line);margin-top:12px;padding-top:10px}.kind h4{margin:0;font-size:14px}.kind ul{margin:6px 0 0;padding-left:1.3em}
 .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.links a{font-size:14px;border:1px solid var(--line);border-radius:10px;padding:8px 12px;text-decoration:none}
 .ad{border-color:#f0c2c6!important}.pr{font-size:10px;border:1px solid var(--line);border-radius:4px;padding:0 4px;margin-right:6px;color:var(--sub)}
-.ytgh{font-size:13px;font-weight:700;color:var(--sub);margin:10px 0 0}.ytg{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin-top:6px}
+.ytgh{font-size:13px;font-weight:700;color:var(--sub);margin:10px 0 0}.ytg{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin-top:6px}.rfig{margin:8px 0 0}.rfig img{width:100%;border-radius:10px;display:block}.rfig figcaption{font-size:12px;color:var(--sub);margin-top:2px}
 .ytc{margin:0}.ytp{display:block;position:relative;border-radius:8px;overflow:hidden;aspect-ratio:16/9;background:#1b1b1b}
 .ytp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .ytb{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:52px;height:36px;border-radius:10px;background:#e00;color:#fff;font-size:16px;line-height:36px;text-align:center;box-shadow:0 2px 8px rgba(0,0,0,.4)}
