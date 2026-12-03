@@ -134,13 +134,14 @@ def block(cls, name, arr):
     return f'<div class="kind {cls}"><h4><i></i>{name}</h4><ul>' + "".join(f"<li>{lk(p)}</li>" for p in arr) + "</ul></div>"
 
 
-def sec_v(cls, name, arr, vids, sec):
+def sec_v(cls, name, arr, vids, sec, imgs=None):
     groups = {}
     for en in vids or []:
         kind = en[2] if len(en) > 2 else ""
         c = "play" if kind == "プレイ特典" else "bonus" if kind == "グッズ特典" else "main"
         groups.setdefault((yt_grp(en), c), []).append(en)
     used = set()
+    used_img = set()
     def put(key):
         used.add(key)
         return yt_html(groups[key])
@@ -179,6 +180,13 @@ def sec_v(cls, name, arr, vids, sec):
                     body += put((g, c))
             if _re.search(r"プレイ|ポイント|もらえる", p) and ("その他", "play") in groups and ("その他", "play") not in used:
                 body += put(("その他", "play"))
+            for ix, im in enumerate(imgs or []):
+                if ix in used_img:
+                    continue
+                cap = im[1] if len(im) > 1 else ""
+                if any(k in cap and k in p for k in ("ライブエフェクト", "ファンダーツ", "アワード", "テーマ")):
+                    used_img.add(ix)
+                    body += f'<figure class="rfig"><img src="{e(im[0])}" alt="" loading="lazy"><figcaption>{e(cap)}</figcaption></figure>'
             if _re.search(r"デジタルコンテンツ|販売|再販|ストア", p):
                 for nm in [n for n, _ in _YTG] + ["その他"]:
                     if nm == "ファンダーツ":
@@ -189,6 +197,10 @@ def sec_v(cls, name, arr, vids, sec):
         for c in ("main", "play", "bonus"):
             if (nm, c) in groups and (nm, c) not in used:
                 body += put((nm, c))
+    for ix, im in enumerate(imgs or []):
+        if ix not in used_img:
+            cap = im[1] if len(im) > 1 else ""
+            body += f'<figure class="rfig"><img src="{e(im[0])}" alt="" loading="lazy"><figcaption>{e(cap)}</figcaption></figure>'
     if not body and not arr:
         return ""
     return f'<div class="kind {cls}"><h4><i></i>{name}</h4>{body}</div>'
@@ -323,7 +335,7 @@ def card(x, aff, prefix):
 <div class="in">
 {cimg}
 {links_div(bucket["top"])}
-{sec_v("k-d", "デジタルコンテンツ", x.get("digital"), v_d, "d")}{links_div(bucket["d"])}{dcimg_html(x)}
+{sec_v("k-d", "デジタルコンテンツ", x.get("digital"), v_d, "d", x.get("dcimg"))}{links_div(bucket["d"])}
 {sec_v("k-g", "ダーツグッズ", x.get("goods"), v_g, "g")}{links_div(bucket["g"])}{ads_div}{shops_seg}
 {block("k-o", "イベント・その他", x.get("other"))}{links_div(bucket["o"])}
 {block("k-p", "金額", x.get("pr"))}{shops_tail}
