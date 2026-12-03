@@ -5736,6 +5736,45 @@
    "u": "https://www.dartshive.jp/shopdetail/000000042172/",
    "player": null,
    "img": "https://makeshop-multi-images.akamaized.net/dartshive/itemimages/0000000421723_MJJlz69.jpg"
+  },
+  {
+   "n": "Josh Rock 2BA 18g",
+   "b": "MISSION DARTS",
+   "g": 16.0,
+   "w": 95,
+   "mat": null,
+   "len": 50.0,
+   "dia": 6.35,
+   "p": 14800,
+   "u": "https://www.dartshive.jp/shopdetail/000000042482/",
+   "player": "ジョシュ・ロック",
+   "img": "https://makeshop-multi-images.akamaized.net/dartshive/itemimages/000000042482_oYQuazQ.jpg"
+  },
+  {
+   "n": "THE ONE-POSEIDON 2BA 18.5g CHAMPION EDITION",
+   "b": "Bulls Fighter",
+   "g": 18.5,
+   "w": 90,
+   "mat": null,
+   "len": 43.0,
+   "dia": 7.3,
+   "p": 19800,
+   "u": "https://www.dartshive.jp/shopdetail/000000055533/",
+   "player": "チェ・ミンソク",
+   "img": "https://makeshop-multi-images.akamaized.net/dartshive/itemimages/000000055533_ImZeYv8.jpg"
+  },
+  {
+   "n": "THE ONE-POSEIDON 2BA 18.5g",
+   "b": "Bulls Fighter",
+   "g": 18.5,
+   "w": 90,
+   "mat": null,
+   "len": 43.0,
+   "dia": 7.3,
+   "p": 18700,
+   "u": "https://www.dartshive.jp/shopdetail/000000053328/",
+   "player": "チェ・ミンソク",
+   "img": "https://makeshop-multi-images.akamaized.net/dartshive/itemimages/000000053328_Do3layC.jpg"
   }
  ]
 }

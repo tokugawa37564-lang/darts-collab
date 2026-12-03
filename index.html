@@ -321,7 +321,8 @@ const short=t=>{const m=String(t).match(/[『「〈]([^』」〉]+)[』」〉]/)
 const kwOf=x=>x?(x.mq||(x.tg||[]).filter(t=>!GEN.includes(t)).slice(-1)[0]||short(x.t)):"";
 const fmLinks=q=>Array.isArray(q)?q.map(fmLinks).join(""):`<a class="ad" href="${esc("https://jp.mercari.com/search?"+(AFF.mercari?"afid="+encodeURIComponent(AFF.mercari)+"&":"")+"keyword="+encodeURIComponent(q)+"&category_id=773")}" target="_blank" rel="sponsored noopener"><span class="pr">PR</span>メルカリで「${esc(q)}」を探す ↗</a>`;
 const adLinks=q=>Array.isArray(q)?q.map(adLinks).join(""):fmLinks(q)+(AFF.amazon?`<a class="ad" href="${esc(amz(q))}" target="_blank" rel="sponsored noopener"><span class="pr">PR</span>Amazonで探す ↗</a>`:"")+((AFF.rakuten||AFF.moshimo_a_id||AFF.rakuten_a8)?`<a class="ad" href="${esc(rkt(q))}"${AFF.rakuten_a8?` data-a8="${esc(rktU(q))}"`:""} target="_blank" rel="sponsored noopener"><span class="pr">PR</span>楽天で「${esc(q)}」を探す ↗</a>`:"");
-const block=(cls,name,arr)=>arr&&arr.length?`<div class="kind ${cls}"><h4><i></i>${name}</h4><ul>${arr.map(p=>`<li>${esc(p)}</li>`).join("")}</ul></div>`:"";
+const lk=s=>String(s).split(/(\[[^\]]+\]\(https?:\/\/[^)\s]+\))/).map(p=>{const m=p.match(/^\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)$/);return m?`<a href="${esc(m[2])}" target="_blank" rel="noopener">${esc(m[1])}</a>`:esc(p)}).join("");
+const block=(cls,name,arr)=>arr&&arr.length?`<div class="kind ${cls}"><h4><i></i>${name}</h4><ul>${arr.map(p=>`<li>${lk(p)}</li>`).join("")}</ul></div>`:"";
 const card=x=>{
   let when=`${fmt(x.s)}${x.sApprox?"ごろ":""}〜${x.e?fmt(x.e):""}`,left="",alert="";
   if(x.st==="on"&&x.e)left=`<span class="left">あと${days(P(x.e))}日</span>`;
