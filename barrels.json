@@ -5788,6 +5788,71 @@
    "u": "https://www.dartshive.jp/shopdetail/000000058000/",
    "player": "嶋内優樹",
    "img": "https://makeshop-multi-images.akamaized.net/dartshive/itemimages/0000000580003_o4B8nYp.jpg"
+  },
+  {
+   "n": "RISING SUN G10.5 2BA",
+   "b": "TARGET",
+   "g": 21.5,
+   "w": 95,
+   "mat": null,
+   "len": 45.0,
+   "dia": 7.45,
+   "p": 22800,
+   "u": "https://www.dartshive.jp/shopdetail/000000057044/",
+   "player": "村松治樹",
+   "img": "https://makeshop-multi-images.akamaized.net/dartshive/itemimages/0000000570443_0uR8SOG.jpg"
+  },
+  {
+   "n": "RISING SUN G10 2BA",
+   "b": "TARGET",
+   "g": 21.5,
+   "w": 95,
+   "mat": null,
+   "len": 45.0,
+   "dia": 7.4,
+   "p": 22800,
+   "u": "https://www.dartshive.jp/shopdetail/000000053355/",
+   "player": "村松治樹",
+   "img": "https://makeshop-multi-images.akamaized.net/dartshive/itemimages/000000053355_inSxxJU.jpg"
+  },
+  {
+   "n": "RISING SUN G9 NO GROOVE 2BA",
+   "b": "TARGET",
+   "g": 19.0,
+   "w": 95,
+   "mat": null,
+   "len": 45.0,
+   "dia": 7.4,
+   "p": 17800,
+   "u": "https://www.dartshive.jp/shopdetail/000000049200/",
+   "player": "村松治樹",
+   "img": "https://makeshop-multi-images.akamaized.net/dartshive/itemimages/000000049200_Hw7hCvZ.jpg"
+  },
+  {
+   "n": "RISING SUN 80 G6 2BA",
+   "b": "TARGET",
+   "g": 15.0,
+   "w": 80,
+   "mat": null,
+   "len": 42.5,
+   "dia": 6.8,
+   "p": 8200,
+   "u": "https://www.dartshive.jp/shopdetail/000000033091/",
+   "player": "村松治樹",
+   "img": "https://makeshop-multi-images.akamaized.net/dartshive/itemimages/000000033091_M6oU0tp.jpg"
+  },
+  {
+   "n": "RISING SUN 80 G4 2BA",
+   "b": "TARGET",
+   "g": 17.5,
+   "w": 80,
+   "mat": null,
+   "len": 42.5,
+   "dia": 7.8,
+   "p": 6925,
+   "u": "https://www.dartshive.jp/shopdetail/000000024774/",
+   "player": "村松治樹",
+   "img": "https://makeshop-multi-images.akamaized.net/dartshive/itemimages/000000024774_ZReGUrd.jpg"
   }
  ]
 }
