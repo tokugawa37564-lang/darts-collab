@@ -1107,7 +1107,7 @@ box.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed"
 go.addEventListener("click",function(){var c=list();if(!c.length)return;go.disabled=true;var t=0,n=12;
 (function tick(){var li=c[Math.floor(Math.random()*c.length)];
 if(t<n){res.innerHTML='<div class="spin">'+li.querySelector("h3").textContent+'</div>';t++;setTimeout(tick,60+t*12)}
-else{res.innerHTML="";var cl=li.cloneNode(true);var w=document.createElement("div");w.className="bl";w.innerHTML=cl.innerHTML;res.appendChild(w);go.disabled=false;go.textContent="もう1本引く 🎯"}})()});
+else{res.innerHTML="";var cl=li.cloneNode(true);var w=document.createElement("div");w.className="bl";w.innerHTML=cl.innerHTML;var im=w.querySelector("img.bimg");if(im){im.loading="eager"}res.appendChild(w);go.disabled=false;go.textContent="もう1本引く 🎯"}})()});
 upd()})();</script>
 </main><script>(function(){var i=new Image();i.onerror=function(){document.querySelectorAll('a[href*="a8ejpredirect="]').forEach(function(a){var m=a.href.match(/a8ejpredirect=([^&]+)/);if(m){a.href=a.dataset.direct||decodeURIComponent(m[1]);var p=a.querySelector(".pr");if(p)p.remove()}})};i.src="https://www12.a8.net/0.gif?a8mat=4BGWQ7+EPVT6A+2BM0+BW8O2"})();</script>
 <footer><p>当サイトは個人が運営する非公式のまとめで、各社の公式サイトではありません。期間や内容は変わることがあるので、参加・購入の前に各リンク先の公式ページで確認してください。作品名・商標は各権利者のものです。</p>
