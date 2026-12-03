@@ -150,9 +150,11 @@ def sec_v(cls, name, arr, vids, sec):
             return None
         if _re.search(r"付属|同梱", p) and "bonus" in cs:
             return "bonus"
+        if _re.search(r"セット|カード", p) and _re.search(r"特典|収録|付き", p) and "bonus" in cs:
+            return "bonus"
         if _re.search(r"プレイ|もらえる|条件|抽選", p) and "play" in cs:
             return "play"
-        if _re.search(r"販売|購入|再販|ストア|Coin", p) and "main" in cs:
+        if _re.search(r"販売|購入|再販|ストア|Coin|全\d+種", p) and "main" in cs:
             return "main"
         if g == "ファンダーツ" and "main" in cs:
             return "main"
@@ -175,6 +177,8 @@ def sec_v(cls, name, arr, vids, sec):
                 c = pick(p, g)
                 if c:
                     body += put((g, c))
+            if _re.search(r"プレイ|ポイント|もらえる", p) and ("その他", "play") in groups and ("その他", "play") not in used:
+                body += put(("その他", "play"))
             if _re.search(r"デジタルコンテンツ|販売|再販|ストア", p):
                 for nm in [n for n, _ in _YTG] + ["その他"]:
                     if nm == "ファンダーツ":
