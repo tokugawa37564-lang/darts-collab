@@ -398,6 +398,16 @@
      "1,000Coin"
     ],
     [
+     "ソニック・ザ・ヘッジホッグ ダーツセット付属カード｜ダーツライブテーマ",
+     "https://www.youtube.com/watch?v=womLSnN0HnU",
+     "グッズ特典"
+    ],
+    [
+     "ぷよぷよ ダーツセット付属カード｜ダーツライブテーマ",
+     "https://www.youtube.com/watch?v=CCMqJ29EqDA",
+     "グッズ特典"
+    ],
+    [
      "ムービーテーマ ソニック×シャドウ ジェネレーションズ（再販）",
      "https://www.youtube.com/watch?v=MU9_RM5S22U",
      "デジコン",
@@ -412,18 +422,6 @@
     [
      "ムービーテーマ ぷよぷよ!!クエスト ドラコケンタウロス（再販）",
      "https://www.youtube.com/watch?v=P5BsO5nCD-8",
-     "デジコン",
-     "1,000Coin"
-    ],
-    [
-     "ムービーテーマ ぷよぷよ!!クエスト ウィッチ（再販）",
-     "https://www.youtube.com/watch?v=83rfvz3LQ30",
-     "デジコン",
-     "1,000Coin"
-    ],
-    [
-     "ムービーテーマ ぷよぷよ!!クエスト シェゾ（再販）",
-     "https://www.youtube.com/watch?v=IBXSyipQE_4",
      "デジコン",
      "1,000Coin"
     ],
@@ -499,9 +497,10 @@
      "グッズ特典"
     ],
     [
-     "ソニック・ザ・ヘッジホッグ ダーツセット付属カード｜ダーツライブテーマ",
-     "https://www.youtube.com/watch?v=womLSnN0HnU",
-     "グッズ特典"
+     "ムービーテーマ ぷよぷよ!!クエスト ウィッチ（再販）",
+     "https://www.youtube.com/watch?v=83rfvz3LQ30",
+     "デジコン",
+     "1,000Coin"
     ],
     [
      "ぷよぷよ ダーツセット付属カード｜ライブエフェクト",
@@ -509,9 +508,10 @@
      "グッズ特典"
     ],
     [
-     "ぷよぷよ ダーツセット付属カード｜ダーツライブテーマ",
-     "https://www.youtube.com/watch?v=CCMqJ29EqDA",
-     "グッズ特典"
+     "ムービーテーマ ぷよぷよ!!クエスト シェゾ（再販）",
+     "https://www.youtube.com/watch?v=IBXSyipQE_4",
+     "デジコン",
+     "1,000Coin"
     ]
    ],
    "dcimg": [
@@ -667,9 +667,9 @@
      "1,000Coin"
     ],
     [
-     "ライブエフェクト BLEACH ユーハバッハ（01ゲーム）",
-     "https://www.youtube.com/watch?v=SpMUJC-U9Ns",
-     "デジコン",
+     "BLEACH 石田雨竜 LE-DARTSLIVE3 LIVE EFFECT CR",
+     "https://www.youtube.com/watch?v=165ya8GwAd4",
+     "ライブエフェクト",
      "900Coin"
     ],
     [
@@ -677,6 +677,12 @@
      "https://www.youtube.com/watch?v=jTNcHbdzpwQ",
      "デジコン",
      "1,000Coin"
+    ],
+    [
+     "ライブエフェクト BLEACH ユーハバッハ（01ゲーム）",
+     "https://www.youtube.com/watch?v=SpMUJC-U9Ns",
+     "デジコン",
+     "900Coin"
     ],
     [
      "BLEACH 黒崎一護 LE-DARTSLIVE3 LIVE EFFECT 01",
@@ -687,12 +693,6 @@
     [
      "BLEACH 黒崎一護 LE-DARTSLIVE3 LIVE EFFECT CR",
      "https://www.youtube.com/watch?v=ZbqGeOQbR6Q",
-     "ライブエフェクト",
-     "900Coin"
-    ],
-    [
-     "BLEACH 石田雨竜 LE-DARTSLIVE3 LIVE EFFECT CR",
-     "https://www.youtube.com/watch?v=165ya8GwAd4",
      "ライブエフェクト",
      "900Coin"
     ],
@@ -1162,46 +1162,10 @@
      "カード付属"
     ],
     [
-     "ストリートファイター6 ダーツライブカード 「春麗」ダーツライブテーマ",
-     "https://www.youtube.com/watch?v=2lcVWoPUDgE",
+     "ストリートファイター6 ダーツライブカード 「キャミィ」 ダーツライブテーマ",
+     "https://www.youtube.com/watch?v=UV-gu6aGQes",
      "テーマ",
      "カード付属"
-    ],
-    [
-     "ムービーテーマ SF6 JURI",
-     "https://www.youtube.com/watch?v=WG67SiPMrR8",
-     "デジコン",
-     "1,200Coin"
-    ],
-    [
-     "サウンドライブエフェクト SF6 A.K.I.（クリケット）",
-     "https://www.youtube.com/watch?v=5IeI8V6bKiU",
-     "デジコン",
-     "1,500Coin"
-    ],
-    [
-     "サウンドライブエフェクト SF6 ザンギエフ（クリケット）",
-     "https://www.youtube.com/watch?v=8hBPS5T8yYc",
-     "デジコン",
-     "1,500Coin"
-    ],
-    [
-     "サウンドライブエフェクト SF6 ジュリ（クリケット）",
-     "https://www.youtube.com/watch?v=VsGtuvVLlIY",
-     "デジコン",
-     "1,500Coin"
-    ],
-    [
-     "ライブエフェクト SF6 キービジュアル（クリケット）",
-     "https://www.youtube.com/watch?v=Q4ptQzIR-Ps",
-     "デジコン",
-     "1,500Coin"
-    ],
-    [
-     "アワード STREET FIGHTER 6［LOW TON］",
-     "https://www.youtube.com/watch?v=IuYMP4EVpyo",
-     "デジコン",
-     "1,000Coin"
     ],
     [
      "ストリートファイター6 ダーツライブカード 「ジェイミー」 ダーツライブテーマ",
@@ -1210,68 +1174,14 @@
      "カード付属"
     ],
     [
-     "ストリートファイター6 ダーツライブカード 「春麗」 ライブエフェクト",
-     "https://www.youtube.com/watch?v=XbZpqXcdbTk",
-     "ライブエフェクト",
-     "カード付属"
-    ],
-    [
-     "ストリートファイター6 ダーツライブカード 「キンバリー」 ライブエフェクト",
-     "https://www.youtube.com/watch?v=IRAd2UNQbZY",
-     "ライブエフェクト",
-     "カード付属"
-    ],
-    [
-     "ストリートファイター6 ダーツライブカード 「キンバリー」 ダーツライブテーマ",
-     "https://www.youtube.com/watch?v=k0vM7EY3TBQ",
-     "テーマ",
-     "カード付属"
-    ],
-    [
-     "ストリートファイター6 ダーツライブカード 「ケン」 ライブエフェクト",
-     "https://www.youtube.com/watch?v=ou1nrOMQCoU",
-     "ライブエフェクト",
-     "カード付属"
-    ],
-    [
-     "ストリートファイター6 ダーツライブカード 「ケン」 ダーツライブテーマ",
-     "https://www.youtube.com/watch?v=HO-m1xaW-FU",
-     "テーマ",
-     "カード付属"
-    ],
-    [
-     "ストリートファイター6 ダーツライブカード 「ブランカ」 ライブエフェクト",
-     "https://www.youtube.com/watch?v=onkckiwhvWY",
-     "ライブエフェクト",
-     "カード付属"
-    ],
-    [
-     "ストリートファイター6 ダーツライブカード 「ブランカ」 ダーツライブテーマ",
-     "https://www.youtube.com/watch?v=G8MYTZZu0Bo",
-     "テーマ",
-     "カード付属"
-    ],
-    [
-     "ストリートファイター6 ダーツライブカード 「キャミィ」 ダーツライブテーマ",
-     "https://www.youtube.com/watch?v=UV-gu6aGQes",
-     "テーマ",
-     "カード付属"
-    ],
-    [
-     "ライブエフェクト SF6 キービジュアル（01ゲーム）",
-     "https://www.youtube.com/watch?v=sBMeoDSx8qE",
+     "サウンドライブエフェクト SF6 A.K.I.（01ゲーム）",
+     "https://www.youtube.com/watch?v=g1FZZwez36A",
      "デジコン",
      "1,500Coin"
     ],
     [
-     "ファンダーツ SF6 トリプルコンボスペシャル",
-     "https://www.youtube.com/watch?v=OtweS6mMcGM",
-     "デジコン",
-     "無料"
-    ],
-    [
-     "サウンドライブエフェクト SF6 A.K.I.（01ゲーム）",
-     "https://www.youtube.com/watch?v=g1FZZwez36A",
+     "サウンドライブエフェクト SF6 A.K.I.（クリケット）",
+     "https://www.youtube.com/watch?v=5IeI8V6bKiU",
      "デジコン",
      "1,500Coin"
     ],
@@ -1282,10 +1192,100 @@
      "1,500Coin"
     ],
     [
+     "サウンドライブエフェクト SF6 ザンギエフ（クリケット）",
+     "https://www.youtube.com/watch?v=8hBPS5T8yYc",
+     "デジコン",
+     "1,500Coin"
+    ],
+    [
+     "アワード STREET FIGHTER 6［LOW TON］",
+     "https://www.youtube.com/watch?v=IuYMP4EVpyo",
+     "デジコン",
+     "1,000Coin"
+    ],
+    [
+     "ストリートファイター6 ダーツライブカード 「春麗」ダーツライブテーマ",
+     "https://www.youtube.com/watch?v=2lcVWoPUDgE",
+     "テーマ",
+     "カード付属"
+    ],
+    [
      "サウンドライブエフェクト SF6 ジュリ（01ゲーム）",
      "https://www.youtube.com/watch?v=CyTD6ZiGY28",
      "デジコン",
      "1,500Coin"
+    ],
+    [
+     "サウンドライブエフェクト SF6 ジュリ（クリケット）",
+     "https://www.youtube.com/watch?v=VsGtuvVLlIY",
+     "デジコン",
+     "1,500Coin"
+    ],
+    [
+     "ストリートファイター6 ダーツライブカード 「キンバリー」 ダーツライブテーマ",
+     "https://www.youtube.com/watch?v=k0vM7EY3TBQ",
+     "テーマ",
+     "カード付属"
+    ],
+    [
+     "ライブエフェクト SF6 キービジュアル（01ゲーム）",
+     "https://www.youtube.com/watch?v=sBMeoDSx8qE",
+     "デジコン",
+     "1,500Coin"
+    ],
+    [
+     "ストリートファイター6 ダーツライブカード 「ケン」 ダーツライブテーマ",
+     "https://www.youtube.com/watch?v=HO-m1xaW-FU",
+     "テーマ",
+     "カード付属"
+    ],
+    [
+     "ライブエフェクト SF6 キービジュアル（クリケット）",
+     "https://www.youtube.com/watch?v=Q4ptQzIR-Ps",
+     "デジコン",
+     "1,500Coin"
+    ],
+    [
+     "ストリートファイター6 ダーツライブカード 「ブランカ」 ダーツライブテーマ",
+     "https://www.youtube.com/watch?v=G8MYTZZu0Bo",
+     "テーマ",
+     "カード付属"
+    ],
+    [
+     "ムービーテーマ SF6 JURI",
+     "https://www.youtube.com/watch?v=WG67SiPMrR8",
+     "デジコン",
+     "1,200Coin"
+    ],
+    [
+     "ストリートファイター6 ダーツライブカード 「春麗」 ライブエフェクト",
+     "https://www.youtube.com/watch?v=XbZpqXcdbTk",
+     "ライブエフェクト",
+     "カード付属"
+    ],
+    [
+     "ファンダーツ SF6 トリプルコンボスペシャル",
+     "https://www.youtube.com/watch?v=OtweS6mMcGM",
+     "デジコン",
+     "無料"
+    ],
+    [
+     "ストリートファイター6 ダーツライブカード 「キンバリー」 ライブエフェクト",
+     "https://www.youtube.com/watch?v=IRAd2UNQbZY",
+     "ライブエフェクト",
+     "カード付属"
+    ],
+    [
+     "ストリートファイター6 ダーツライブカード 「ケン」 ライブエフェクト",
+     "https://www.youtube.com/watch?v=ou1nrOMQCoU",
+     "ライブエフェクト",
+     "カード付属"
+    ],
+    [
+     "ストリートファイター6 ダーツライブカード 「ブランカ」 ライブエフェクト",
+     "https://www.youtube.com/watch?v=onkckiwhvWY",
+     "ライブエフェクト",
+     "カード付属"
     ],
     [
      "SF6 GOUKI/AKUMA LE-DARTSLIVE3 SOUND LIVE EFFECT 01",
@@ -1600,8 +1600,8 @@
    ],
    "yt": [
     [
-     "「アイドルマスター シャイニーカラーズ ダーツライブカード 283プロ アルストロメリア」ダーツライブテーマ",
-     "https://www.youtube.com/watch?v=Sp-3lCbomUI",
+     "「アイドルマスター シャイニーカラーズ ダーツライブカード 283プロ イルミネーションスターズ」ダーツライブテーマ",
+     "https://www.youtube.com/watch?v=JSbmn_dxzXo",
      "テーマ",
      "カード同梱"
     ],
@@ -1630,8 +1630,8 @@
      "カード同梱"
     ],
     [
-     "「アイドルマスター シャイニーカラーズ ダーツライブカード 283プロ イルミネーションスターズ」ダーツライブテーマ",
-     "https://www.youtube.com/watch?v=JSbmn_dxzXo",
+     "「アイドルマスター シャイニーカラーズ ダーツライブカード 283プロ アンティーカ」ダーツライブテーマ",
+     "https://www.youtube.com/watch?v=PrvXp595AFU",
      "テーマ",
      "カード同梱"
     ],
@@ -1642,8 +1642,8 @@
      "カード同梱"
     ],
     [
-     "「アイドルマスター シャイニーカラーズ ダーツライブカード 283プロ アンティーカ」ダーツライブテーマ",
-     "https://www.youtube.com/watch?v=PrvXp595AFU",
+     "「アイドルマスター シャイニーカラーズ ダーツライブカード 283プロ 放課後クライマックスガールズ」ダーツライブテーマ",
+     "https://www.youtube.com/watch?v=8O3_uR5mByo",
      "テーマ",
      "カード同梱"
     ],
@@ -1654,8 +1654,8 @@
      "カード同梱"
     ],
     [
-     "「アイドルマスター シャイニーカラーズ ダーツライブカード 283プロ 放課後クライマックスガールズ」ダーツライブテーマ",
-     "https://www.youtube.com/watch?v=8O3_uR5mByo",
+     "「アイドルマスター シャイニーカラーズ ダーツライブカード 283プロ アルストロメリア」ダーツライブテーマ",
+     "https://www.youtube.com/watch?v=Sp-3lCbomUI",
      "テーマ",
      "カード同梱"
     ],
@@ -1909,12 +1909,6 @@
      "900Coin"
     ],
     [
-     "サウンド付ムービーテーマ カイジ",
-     "https://www.youtube.com/watch?v=KVnFFkQeiX4",
-     "デジコン",
-     "1,200Coin"
-    ],
-    [
      "ムービーテーマ 大槻班長",
      "https://www.youtube.com/watch?v=TzPtznohspM",
      "デジコン",
@@ -1937,6 +1931,12 @@
      "https://www.youtube.com/watch?v=rwBSQES55W8",
      "デジコン",
      "900Coin"
+    ],
+    [
+     "サウンド付ムービーテーマ カイジ",
+     "https://www.youtube.com/watch?v=KVnFFkQeiX4",
+     "デジコン",
+     "1,200Coin"
     ],
     [
      "ファンダーツ ざわ・・ざわ・・",
@@ -2015,8 +2015,8 @@
      "ファンダーツ"
     ],
     [
-     "ライブエフェクト P5X キービジュアル（01ゲーム）",
-     "https://www.youtube.com/watch?v=vo8-_kqudk8",
+     "ライブエフェクト P5X キャンペーン（クリケット）",
+     "https://www.youtube.com/watch?v=6fOf2S1M5KM",
      "デジコン",
      "900Coin"
     ],
@@ -2057,14 +2057,14 @@
      "1,000Coin"
     ],
     [
-     "ライブエフェクト P5X キービジュアル（クリケット）",
-     "https://www.youtube.com/watch?v=aDNliv81xqU",
+     "ライブエフェクト P5X キービジュアル（01ゲーム）",
+     "https://www.youtube.com/watch?v=vo8-_kqudk8",
      "デジコン",
      "900Coin"
     ],
     [
-     "ライブエフェクト P5X キャンペーン（クリケット）",
-     "https://www.youtube.com/watch?v=6fOf2S1M5KM",
+     "ライブエフェクト P5X キービジュアル（クリケット）",
+     "https://www.youtube.com/watch?v=aDNliv81xqU",
      "デジコン",
      "900Coin"
     ],
@@ -2387,14 +2387,14 @@
    ],
    "yt": [
     [
-     "LUPIN THE IIIRD LE LIII-DARTSLIVE3 LIVE EFFECT CR",
-     "https://www.youtube.com/watch?v=EK1YYG_LNcQ",
+     "LUPIN THE IIIRD LE LIII-DARTSLIVE3 LIVE EFFECT 01",
+     "https://www.youtube.com/watch?v=x22yvN3NUt4",
      "ライブエフェクト",
      "900Coin"
     ],
     [
-     "LUPIN THE IIIRD LE IG-DARTSLIVE3 LIVE EFFECT CR",
-     "https://www.youtube.com/watch?v=ueRFXujTQAk",
+     "LUPIN THE IIIRD LE LIII-DARTSLIVE3 LIVE EFFECT CR",
+     "https://www.youtube.com/watch?v=EK1YYG_LNcQ",
      "ライブエフェクト",
      "900Coin"
     ],
@@ -2423,9 +2423,10 @@
      "1,000Coin"
     ],
     [
-     "第2弾 カウントアップ5回でもらえるライブエフェクト（DL3）",
-     "https://www.youtube.com/watch?v=3iIbbqVXDXY",
-     "プレイ特典"
+     "LUPIN THE IIIRD LE IG-DARTSLIVE3 LIVE EFFECT 01",
+     "https://www.youtube.com/watch?v=JqQQkBkInP8",
+     "ライブエフェクト",
+     "900Coin"
     ],
     [
      "LUPIN THE IIIRD AM [HAT TRICK]-DARTSLIVE AWARD MOVIE",
@@ -2464,14 +2465,19 @@
      "1,000Coin"
     ],
     [
-     "LUPIN THE IIIRD LE JD-DARTSLIVE3 LIVE EFFECT 01",
-     "https://www.youtube.com/watch?v=6rY2WDIMA5E",
+     "LUPIN THE IIIRD LE IG-DARTSLIVE3 LIVE EFFECT CR",
+     "https://www.youtube.com/watch?v=ueRFXujTQAk",
      "ライブエフェクト",
      "900Coin"
     ],
     [
-     "LUPIN THE IIIRD LE IG-DARTSLIVE3 LIVE EFFECT 01",
-     "https://www.youtube.com/watch?v=JqQQkBkInP8",
+     "第2弾 カウントアップ5回でもらえるライブエフェクト（DL3）",
+     "https://www.youtube.com/watch?v=3iIbbqVXDXY",
+     "プレイ特典"
+    ],
+    [
+     "LUPIN THE IIIRD LE JD-DARTSLIVE3 LIVE EFFECT 01",
+     "https://www.youtube.com/watch?v=6rY2WDIMA5E",
      "ライブエフェクト",
      "900Coin"
     ],
@@ -2484,12 +2490,6 @@
     [
      "LUPIN THE IIIRD LE ZK-DARTSLIVE3 LIVE EFFECT 01",
      "https://www.youtube.com/watch?v=wSuT1N4Myyc",
-     "ライブエフェクト",
-     "900Coin"
-    ],
-    [
-     "LUPIN THE IIIRD LE LIII-DARTSLIVE3 LIVE EFFECT 01",
-     "https://www.youtube.com/watch?v=x22yvN3NUt4",
      "ライブエフェクト",
      "900Coin"
     ],
@@ -2555,6 +2555,12 @@
      "1,000Coin"
     ],
     [
+     "ライブエフェクト ぷよクエ ルルー（01ゲーム）",
+     "https://www.youtube.com/watch?v=7VaPFZNigug",
+     "デジコン",
+     "900Coin"
+    ],
+    [
      "ライブエフェクト ぷよクエ ルルー（クリケット）",
      "https://www.youtube.com/watch?v=CX1-qNTC1rI",
      "デジコン",
@@ -2563,12 +2569,6 @@
     [
      "ライブエフェクト ぷよクエ ウィッチ（01ゲーム）",
      "https://www.youtube.com/watch?v=dySdEy5qDg4",
-     "デジコン",
-     "900Coin"
-    ],
-    [
-     "ライブエフェクト ぷよクエ ルルー（01ゲーム）",
-     "https://www.youtube.com/watch?v=7VaPFZNigug",
      "デジコン",
      "900Coin"
     ],
@@ -2781,14 +2781,14 @@
      "900Coin"
     ],
     [
-     "にじさんじ スペシャル-DARTSLIVE Movie THEME",
-     "https://www.youtube.com/watch?v=KshSqrX4Ig4",
-     "テーマ",
+     "ムービーテーマ にじさんじ 小清水透",
+     "https://www.youtube.com/watch?v=nMDBVJbZ5Rc",
+     "デジコン",
      "1,000Coin"
     ],
     [
-     "にじさんじ 小清水透-DARTSLIVE3 LIVE EFFECT 01",
-     "https://www.youtube.com/watch?v=P9uCccGoFYg",
+     "にじさんじ スペシャル-DARTSLIVE3 LIVE EFFECT CR",
+     "https://www.youtube.com/watch?v=_XDEr4tvH8M",
      "ライブエフェクト",
      "900Coin"
     ],
@@ -2805,6 +2805,24 @@
      "1,000Coin"
     ],
     [
+     "ムービーテーマ にじさんじ イブラヒム",
+     "https://www.youtube.com/watch?v=K1Hvhp9GBao",
+     "デジコン",
+     "1,000Coin"
+    ],
+    [
+     "にじさんじ 小清水透-DARTSLIVE3 LIVE EFFECT 01",
+     "https://www.youtube.com/watch?v=P9uCccGoFYg",
+     "ライブエフェクト",
+     "900Coin"
+    ],
+    [
+     "にじさんじ 小清水透-DARTSLIVE3 LIVE EFFECT CRICKET",
+     "https://www.youtube.com/watch?v=1NnMmnfqDpE",
+     "デジコン",
+     "900Coin"
+    ],
+    [
      "ムービーテーマ にじさんじ 星川サラ",
      "https://www.youtube.com/watch?v=SaQAVsYqwkE",
      "デジコン",
@@ -2817,28 +2835,16 @@
      "900Coin"
     ],
     [
+     "ムービーテーマ にじさんじ 渡会雲雀",
+     "https://www.youtube.com/watch?v=jvIpb4RsHWM",
+     "デジコン",
+     "1,000Coin"
+    ],
+    [
      "にじさんじ イブラヒム-DARTSLIVE3 LIVE EFFECT CRICKET",
      "https://www.youtube.com/watch?v=OretnMMKwi8",
      "デジコン",
      "900Coin"
-    ],
-    [
-     "ムービーテーマ にじさんじ イブラヒム",
-     "https://www.youtube.com/watch?v=K1Hvhp9GBao",
-     "デジコン",
-     "1,000Coin"
-    ],
-    [
-     "にじさんじ 小清水透-DARTSLIVE3 LIVE EFFECT CRICKET",
-     "https://www.youtube.com/watch?v=1NnMmnfqDpE",
-     "デジコン",
-     "900Coin"
-    ],
-    [
-     "ムービーテーマ にじさんじ 小清水透",
-     "https://www.youtube.com/watch?v=nMDBVJbZ5Rc",
-     "デジコン",
-     "1,000Coin"
     ],
     [
      "にじさんじ 星川サラ-DARTSLIVE3 LIVE EFFECT 01",
@@ -2859,21 +2865,15 @@
      "900Coin"
     ],
     [
-     "にじさんじ 渡会雲雀-DARTSLIVE3 LIVE EFFECT CRICKET",
-     "https://www.youtube.com/watch?v=b4vwCmLBicQ",
-     "デジコン",
-     "900Coin"
-    ],
-    [
-     "ムービーテーマ にじさんじ 渡会雲雀",
-     "https://www.youtube.com/watch?v=jvIpb4RsHWM",
-     "デジコン",
+     "にじさんじ スペシャル-DARTSLIVE Movie THEME",
+     "https://www.youtube.com/watch?v=KshSqrX4Ig4",
+     "テーマ",
      "1,000Coin"
     ],
     [
-     "にじさんじ スペシャル-DARTSLIVE3 LIVE EFFECT CR",
-     "https://www.youtube.com/watch?v=_XDEr4tvH8M",
-     "ライブエフェクト",
+     "にじさんじ 渡会雲雀-DARTSLIVE3 LIVE EFFECT CRICKET",
+     "https://www.youtube.com/watch?v=b4vwCmLBicQ",
+     "デジコン",
      "900Coin"
     ],
     [
@@ -3245,14 +3245,14 @@
      "無料"
     ],
     [
-     "ライブエフェクト 宝鐘マリン（01ゲーム）",
-     "https://www.youtube.com/watch?v=Nl6KfrFN3WI",
+     "ライブエフェクト 兎田ぺこら（クリケット）",
+     "https://www.youtube.com/watch?v=ykzRrtnSVJc",
      "プレイ特典",
      "無料"
     ],
     [
-     "ライブエフェクト ときのそら（01ゲーム）",
-     "https://www.youtube.com/watch?v=GL2ThcHlHK4",
+     "ライブエフェクト 宝鐘マリン（01ゲーム）",
+     "https://www.youtube.com/watch?v=Nl6KfrFN3WI",
      "プレイ特典",
      "無料"
     ],
@@ -3281,26 +3281,8 @@
      "3,000マイル"
     ],
     [
-     "ライブエフェクト ときのそら（クリケット）",
-     "https://www.youtube.com/watch?v=9lrIBlpaSok",
-     "プレイ特典",
-     "無料"
-    ],
-    [
-     "ダーツライブテーマ ときのそら（01ゲーム）",
-     "https://www.youtube.com/watch?v=IXGRTQPelE4",
-     "プレイ特典",
-     "無料"
-    ],
-    [
-     "ダーツライブテーマ ときのそら（クリケット）",
-     "https://www.youtube.com/watch?v=SjUaPNAUfNI",
-     "プレイ特典",
-     "無料"
-    ],
-    [
-     "ライブエフェクト 兎田ぺこら（クリケット）",
-     "https://www.youtube.com/watch?v=ykzRrtnSVJc",
+     "ライブエフェクト 宝鐘マリン（クリケット）",
+     "https://www.youtube.com/watch?v=K8UOetsiZQY",
      "プレイ特典",
      "無料"
     ],
@@ -3317,8 +3299,8 @@
      "無料"
     ],
     [
-     "ライブエフェクト 宝鐘マリン（クリケット）",
-     "https://www.youtube.com/watch?v=K8UOetsiZQY",
+     "ライブエフェクト ときのそら（01ゲーム）",
+     "https://www.youtube.com/watch?v=GL2ThcHlHK4",
      "プレイ特典",
      "無料"
     ],
@@ -3331,6 +3313,24 @@
     [
      "ダーツライブテーマ 宝鐘マリン（クリケット）",
      "https://www.youtube.com/watch?v=bM9MoPjR0o8",
+     "プレイ特典",
+     "無料"
+    ],
+    [
+     "ライブエフェクト ときのそら（クリケット）",
+     "https://www.youtube.com/watch?v=9lrIBlpaSok",
+     "プレイ特典",
+     "無料"
+    ],
+    [
+     "ダーツライブテーマ ときのそら（01ゲーム）",
+     "https://www.youtube.com/watch?v=IXGRTQPelE4",
+     "プレイ特典",
+     "無料"
+    ],
+    [
+     "ダーツライブテーマ ときのそら（クリケット）",
+     "https://www.youtube.com/watch?v=SjUaPNAUfNI",
      "プレイ特典",
      "無料"
     ]
@@ -3926,8 +3926,8 @@
      "グッズ特典"
     ],
     [
-     "「五等分の花嫁＊」ダーツセット 中野一花 ダーツライブテーマ",
-     "https://www.youtube.com/watch?v=eQ3wyNXm8eM",
+     "「五等分の花嫁＊」ダーツセット 中野五月 ダーツライブテーマ",
+     "https://www.youtube.com/watch?v=vRERKALl7H4",
      "グッズ特典"
     ],
     [
@@ -3936,8 +3936,8 @@
      "グッズ特典"
     ],
     [
-     "「五等分の花嫁＊」ダーツセット 中野二乃 ダーツライブテーマ",
-     "https://www.youtube.com/watch?v=1yrZCm-IRnw",
+     "「五等分の花嫁＊」ダーツセット 中野一花 ダーツライブテーマ",
+     "https://www.youtube.com/watch?v=eQ3wyNXm8eM",
      "グッズ特典"
     ],
     [
@@ -3946,8 +3946,8 @@
      "グッズ特典"
     ],
     [
-     "「五等分の花嫁＊」ダーツセット 中野三玖 ダーツライブテーマ",
-     "https://www.youtube.com/watch?v=6BdmOCk8DrQ",
+     "「五等分の花嫁＊」ダーツセット 中野二乃 ダーツライブテーマ",
+     "https://www.youtube.com/watch?v=1yrZCm-IRnw",
      "グッズ特典"
     ],
     [
@@ -3956,13 +3956,13 @@
      "グッズ特典"
     ],
     [
-     "「五等分の花嫁＊」ダーツセット 中野四葉 ダーツライブテーマ",
-     "https://www.youtube.com/watch?v=cZ9Cw9L-dv8",
+     "「五等分の花嫁＊」ダーツセット 中野三玖 ダーツライブテーマ",
+     "https://www.youtube.com/watch?v=6BdmOCk8DrQ",
      "グッズ特典"
     ],
     [
-     "「五等分の花嫁＊」ダーツセット 中野五月 ダーツライブテーマ",
-     "https://www.youtube.com/watch?v=vRERKALl7H4",
+     "「五等分の花嫁＊」ダーツセット 中野四葉 ダーツライブテーマ",
+     "https://www.youtube.com/watch?v=cZ9Cw9L-dv8",
      "グッズ特典"
     ]
    ]
@@ -5113,6 +5113,18 @@
      "1,000Coin"
     ],
     [
+     "ムービーテーマ ツインエンジェル テスラ＆ナイン",
+     "https://www.youtube.com/watch?v=sJv1rCQ3A0g",
+     "デジコン",
+     "1,000Coin"
+    ],
+    [
+     "ライブエフェクト ツインエンジェル 遥&葵&クルミ（01ゲーム）",
+     "https://www.youtube.com/watch?v=7YgXL8tWbww",
+     "デジコン",
+     "900Coin"
+    ],
+    [
      "ムービーテーマ アラジンクラシック",
      "https://www.youtube.com/watch?v=HBkGRTsEEyU",
      "デジコン",
@@ -5121,18 +5133,6 @@
     [
      "ライブエフェクト ツインエンジェル 遥&葵&クルミ（クリケット）",
      "https://www.youtube.com/watch?v=fSP4u7yqsyk",
-     "デジコン",
-     "900Coin"
-    ],
-    [
-     "ムービーテーマ ツインエンジェル テスラ＆ナイン",
-     "https://www.youtube.com/watch?v=sJv1rCQ3A0g",
-     "デジコン",
-     "1,000Coin"
-    ],
-    [
-     "ライブエフェクト ツインエンジェル テスラ＆ナイン（クリケット）",
-     "https://www.youtube.com/watch?v=eCzaFbQHhKo",
      "デジコン",
      "900Coin"
     ],
@@ -5155,21 +5155,21 @@
      "1,000Coin"
     ],
     [
-     "「獣王カウントアップ」プレイ条件クリアでもらえるライブエフェクト",
-     "https://www.youtube.com/watch?v=OkgNNaRrPmo",
-     "プレイ特典"
-    ],
-    [
-     "ライブエフェクト ツインエンジェル 遥&葵&クルミ（01ゲーム）",
-     "https://www.youtube.com/watch?v=7YgXL8tWbww",
-     "デジコン",
-     "900Coin"
-    ],
-    [
      "ライブエフェクト ツインエンジェル テスラ＆ナイン（01ゲーム）",
      "https://www.youtube.com/watch?v=RdRu7WQgwJ0",
      "デジコン",
      "900Coin"
+    ],
+    [
+     "ライブエフェクト ツインエンジェル テスラ＆ナイン（クリケット）",
+     "https://www.youtube.com/watch?v=eCzaFbQHhKo",
+     "デジコン",
+     "900Coin"
+    ],
+    [
+     "「獣王カウントアップ」プレイ条件クリアでもらえるライブエフェクト",
+     "https://www.youtube.com/watch?v=OkgNNaRrPmo",
+     "プレイ特典"
     ]
    ]
   },
@@ -6456,13 +6456,13 @@
      "グッズ特典"
     ],
     [
-     "Sanrio characters ダーツセット クロミ ライブエフェクト（クリケット）",
-     "https://www.youtube.com/watch?v=Le1Ki510FLE",
+     "Sanrio characters ダーツセット クロミ ライブエフェクト（01ゲーム）",
+     "https://www.youtube.com/watch?v=Rf5SrFoVCQs",
      "グッズ特典"
     ],
     [
-     "Sanrio characters ダーツセット クロミ ライブエフェクト（01ゲーム）",
-     "https://www.youtube.com/watch?v=Rf5SrFoVCQs",
+     "Sanrio characters ダーツセット クロミ ライブエフェクト（クリケット）",
+     "https://www.youtube.com/watch?v=Le1Ki510FLE",
      "グッズ特典"
     ],
     [
@@ -10033,6 +10033,12 @@
      "1,000Coin"
     ],
     [
+     "ムービーテーマ 峰不二子という女",
+     "https://www.youtube.com/watch?v=Xlr3T_PL3UA",
+     "デジコン",
+     "1,000Coin"
+    ],
+    [
      "ムービーテーマ ルパン三世 PART1",
      "https://www.youtube.com/watch?v=8MXuCRBPWRc",
      "デジコン",
@@ -10065,12 +10071,6 @@
     [
      "ムービーテーマ ルパン三世 PART6",
      "https://www.youtube.com/watch?v=uKmJ0VFhCvo",
-     "デジコン",
-     "1,000Coin"
-    ],
-    [
-     "ムービーテーマ 峰不二子という女",
-     "https://www.youtube.com/watch?v=Xlr3T_PL3UA",
      "デジコン",
      "1,000Coin"
     ],
@@ -16079,98 +16079,14 @@
      "600Coin"
     ],
     [
-     "DLCAR_Okinawa2-DARTSLIVE3 LIVE EFFECT 01",
-     "https://www.youtube.com/watch?v=0eP2UQ7axpo",
-     "デジコン",
-     "600Coin"
-    ],
-    [
-     "DLCAR_Ehime-DARTSLIVE3 LIVE EFFECT 01",
-     "https://www.youtube.com/watch?v=I7OKrsHYF58",
-     "デジコン",
-     "600Coin"
-    ],
-    [
-     "DLCAR_Tokushima-DARTSLIVE3 LIVE EFFECT 01",
-     "https://www.youtube.com/watch?v=8HaOKA4XLrA",
-     "デジコン",
-     "600Coin"
-    ],
-    [
-     "DLCAR_Himeji-DARTSLIVE3 LIVE EFFECT 01",
-     "https://www.youtube.com/watch?v=JOd3XCn-Fuw",
-     "デジコン",
-     "600Coin"
-    ],
-    [
-     "DLCAR_Osaka-DARTSLIVE3 LIVE EFFECT 01",
-     "https://www.youtube.com/watch?v=cWD2gfOHssA",
-     "デジコン",
-     "600Coin"
-    ],
-    [
-     "DLCAR_Shirakawago-DARTSLIVE3 LIVE EFFECT 01",
-     "https://www.youtube.com/watch?v=mSLM5S3oF7k",
-     "デジコン",
-     "600Coin"
-    ],
-    [
-     "DLCAR_Sabae-DARTSLIVE3 LIVE EFFECT 01",
-     "https://www.youtube.com/watch?v=0S3rYiiMK3Q",
-     "デジコン",
-     "600Coin"
-    ],
-    [
-     "DLCAR_Fukui-DARTSLIVE3 LIVE EFFECT 01",
-     "https://www.youtube.com/watch?v=9oHJn9fZctY",
-     "デジコン",
-     "600Coin"
-    ],
-    [
-     "DLCAR_Ishikawa-DARTSLIVE3 LIVE EFFECT 01",
-     "https://www.youtube.com/watch?v=4TGcfEUc_JY",
-     "デジコン",
-     "600Coin"
-    ],
-    [
-     "DLCAR_Toyama-DARTSLIVE3 LIVE EFFECT 01",
-     "https://www.youtube.com/watch?v=bq7a5PEosRo",
-     "デジコン",
-     "600Coin"
-    ],
-    [
-     "DLCAR_Niigata-DARTSLIVE3 LIVE EFFECT 01",
-     "https://www.youtube.com/watch?v=Tpg4NWRGAGk",
-     "デジコン",
-     "600Coin"
-    ],
-    [
-     "DLCAR_Asakusa-DARTSLIVE3 LIVE EFFECT 01",
-     "https://www.youtube.com/watch?v=kC1LlGDC_KM",
-     "デジコン",
-     "600Coin"
-    ],
-    [
-     "DLCAR_Yamagata-DARTSLIVE3 LIVE EFFECT 01",
-     "https://www.youtube.com/watch?v=4brcDPv6DTQ",
-     "デジコン",
-     "600Coin"
-    ],
-    [
-     "DLCAR_Furano-DARTSLIVE3 LIVE EFFECT 01",
-     "https://www.youtube.com/watch?v=Ogw-yvZeH-k",
-     "デジコン",
-     "600Coin"
-    ],
-    [
-     "DLCAR_Obihiro-DARTSLIVE3 LIVE EFFECT 01",
-     "https://www.youtube.com/watch?v=UNWIg_0X9hM",
-     "デジコン",
-     "600Coin"
-    ],
-    [
      "DLCAR_Okinawa1-DARTSLIVE3 LIVE EFFECT CR",
      "https://www.youtube.com/watch?v=sbnX1NdSIB8",
+     "デジコン",
+     "600Coin"
+    ],
+    [
+     "DLCAR_Okinawa2-DARTSLIVE3 LIVE EFFECT 01",
+     "https://www.youtube.com/watch?v=0eP2UQ7axpo",
      "デジコン",
      "600Coin"
     ],
@@ -16181,8 +16097,20 @@
      "600Coin"
     ],
     [
+     "DLCAR_Ehime-DARTSLIVE3 LIVE EFFECT 01",
+     "https://www.youtube.com/watch?v=I7OKrsHYF58",
+     "デジコン",
+     "600Coin"
+    ],
+    [
      "DLCAR_Ehime-DARTSLIVE3 LIVE EFFECT CR",
      "https://www.youtube.com/watch?v=4Mtk_qH8Y1s",
+     "デジコン",
+     "600Coin"
+    ],
+    [
+     "DLCAR_Tokushima-DARTSLIVE3 LIVE EFFECT 01",
+     "https://www.youtube.com/watch?v=8HaOKA4XLrA",
      "デジコン",
      "600Coin"
     ],
@@ -16193,8 +16121,20 @@
      "600Coin"
     ],
     [
+     "DLCAR_Himeji-DARTSLIVE3 LIVE EFFECT 01",
+     "https://www.youtube.com/watch?v=JOd3XCn-Fuw",
+     "デジコン",
+     "600Coin"
+    ],
+    [
      "DLCAR_Himeji-DARTSLIVE3 LIVE EFFECT CR",
      "https://www.youtube.com/watch?v=9guY1KKw15Y",
+     "デジコン",
+     "600Coin"
+    ],
+    [
+     "DLCAR_Osaka-DARTSLIVE3 LIVE EFFECT 01",
+     "https://www.youtube.com/watch?v=cWD2gfOHssA",
      "デジコン",
      "600Coin"
     ],
@@ -16205,8 +16145,20 @@
      "600Coin"
     ],
     [
+     "DLCAR_Shirakawago-DARTSLIVE3 LIVE EFFECT 01",
+     "https://www.youtube.com/watch?v=mSLM5S3oF7k",
+     "デジコン",
+     "600Coin"
+    ],
+    [
      "DLCAR_Shirakawago-DARTSLIVE3 LIVE EFFECT CR",
      "https://www.youtube.com/watch?v=pwslwtCftek",
+     "デジコン",
+     "600Coin"
+    ],
+    [
+     "DLCAR_Sabae-DARTSLIVE3 LIVE EFFECT 01",
+     "https://www.youtube.com/watch?v=0S3rYiiMK3Q",
      "デジコン",
      "600Coin"
     ],
@@ -16217,8 +16169,20 @@
      "600Coin"
     ],
     [
+     "DLCAR_Fukui-DARTSLIVE3 LIVE EFFECT 01",
+     "https://www.youtube.com/watch?v=9oHJn9fZctY",
+     "デジコン",
+     "600Coin"
+    ],
+    [
      "DLCAR_Fukui-DARTSLIVE3 LIVE EFFECT CR",
      "https://www.youtube.com/watch?v=oS3KyFnoQkc",
+     "デジコン",
+     "600Coin"
+    ],
+    [
+     "DLCAR_Ishikawa-DARTSLIVE3 LIVE EFFECT 01",
+     "https://www.youtube.com/watch?v=4TGcfEUc_JY",
      "デジコン",
      "600Coin"
     ],
@@ -16229,8 +16193,20 @@
      "600Coin"
     ],
     [
+     "DLCAR_Toyama-DARTSLIVE3 LIVE EFFECT 01",
+     "https://www.youtube.com/watch?v=bq7a5PEosRo",
+     "デジコン",
+     "600Coin"
+    ],
+    [
      "DLCAR_Toyama-DARTSLIVE3 LIVE EFFECT CR",
      "https://www.youtube.com/watch?v=d132pSEn7cE",
+     "デジコン",
+     "600Coin"
+    ],
+    [
+     "DLCAR_Niigata-DARTSLIVE3 LIVE EFFECT 01",
+     "https://www.youtube.com/watch?v=Tpg4NWRGAGk",
      "デジコン",
      "600Coin"
     ],
@@ -16241,8 +16217,20 @@
      "600Coin"
     ],
     [
+     "DLCAR_Asakusa-DARTSLIVE3 LIVE EFFECT 01",
+     "https://www.youtube.com/watch?v=kC1LlGDC_KM",
+     "デジコン",
+     "600Coin"
+    ],
+    [
      "DLCAR_Asakusa-DARTSLIVE3 LIVE EFFECT CR",
      "https://www.youtube.com/watch?v=j7T8lbC8Sow",
+     "デジコン",
+     "600Coin"
+    ],
+    [
+     "DLCAR_Yamagata-DARTSLIVE3 LIVE EFFECT 01",
+     "https://www.youtube.com/watch?v=4brcDPv6DTQ",
      "デジコン",
      "600Coin"
     ],
@@ -16253,8 +16241,20 @@
      "600Coin"
     ],
     [
+     "DLCAR_Furano-DARTSLIVE3 LIVE EFFECT 01",
+     "https://www.youtube.com/watch?v=Ogw-yvZeH-k",
+     "デジコン",
+     "600Coin"
+    ],
+    [
      "DLCAR_Furano-DARTSLIVE3 LIVE EFFECT CR",
      "https://www.youtube.com/watch?v=gnhnZq-oN2I",
+     "デジコン",
+     "600Coin"
+    ],
+    [
+     "DLCAR_Obihiro-DARTSLIVE3 LIVE EFFECT 01",
+     "https://www.youtube.com/watch?v=UNWIg_0X9hM",
      "デジコン",
      "600Coin"
     ],
