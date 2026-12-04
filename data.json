@@ -3187,11 +3187,6 @@
      "紹介動画"
     ],
     [
-     "コラボ記念 ホロライブメンバーがダーツライブに挑戦 船長もBULLなる #ホロダーツ",
-     "https://www.youtube.com/watch?v=SGb-ggIpTlg",
-     "紹介動画"
-    ],
-    [
      "アワード 兎田ぺこら［ONE BULL］",
      "https://www.youtube.com/watch?v=P41rYCY0Ang",
      "デジコン",
@@ -3472,7 +3467,8 @@
     "ゲーム",
     "ペルソナ"
    ],
-   "img": "https://dl.cdn.dartslive.com/com/wp-content/uploads/2025/09/02100032/p5x_kv.jpg"
+   "img": "https://dl.cdn.dartslive.com/com/wp-content/uploads/2025/09/02100032/p5x_kv.jpg",
+   "yt": []
   },
   {
    "id": "discup",
@@ -4155,11 +4151,6 @@
     "食べ物・飲み物"
    ],
    "yt": [
-    [
-     "ファンダーツ（じゃがりこ サラダ）",
-     "https://www.youtube.com/watch?v=WsdZ8IVntTg",
-     "ファンダーツ"
-    ],
     [
      "じゃがりこダーツセット サラダ ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=BWbMp0GtORk",
@@ -4925,7 +4916,8 @@
     "ゲーム",
     "ペルソナ"
    ],
-   "img": "https://p5x.jp/assets/images/ogp/ogp03.jpg"
+   "img": "https://p5x.jp/assets/images/ogp/ogp03.jpg",
+   "yt": []
   },
   {
    "id": "sanrio2",
@@ -5706,7 +5698,8 @@
     "ゲーム",
     "龍が如く"
    ],
-   "img": "https://www.famitsu.com/images/000/190/528/z_5e18037195866.jpg"
+   "img": "https://www.famitsu.com/images/000/190/528/z_5e18037195866.jpg",
+   "yt": []
   },
   {
    "id": "lupinfirst",
@@ -5798,7 +5791,8 @@
     "映画",
     "マーベル"
    ],
-   "img": "https://dartsmeeee.com/wp-content/uploads/2019/04/190422_12.jpg"
+   "img": "https://dartsmeeee.com/wp-content/uploads/2019/04/190422_12.jpg",
+   "yt": []
   },
   {
    "id": "aot2",
@@ -6364,7 +6358,8 @@
     "映画",
     "キャラクター"
    ],
-   "img": "https://gigaplus.makeshop.jp/dartshive/special/2024_minions/images/minions_zodiac_1200re.jpg"
+   "img": "https://gigaplus.makeshop.jp/dartshive/special/2024_minions/images/minions_zodiac_1200re.jpg",
+   "yt": []
   },
   {
    "id": "sanrio24",
@@ -6850,7 +6845,8 @@
     "ゲーム",
     "初音ミク"
    ],
-   "img": "https://makeshop-multi-images.akamaized.net/dartshive/shopimages/64/95/1_000000019564.jpg"
+   "img": "https://makeshop-multi-images.akamaized.net/dartshive/shopimages/64/95/1_000000019564.jpg",
+   "yt": []
   },
   {
    "id": "fatehf",
@@ -6985,7 +6981,8 @@
     "ゲーム",
     "初音ミク"
    ],
-   "img": "https://prtimes.jp/i/5397/2103/resize/d5397-2103-812053-0.jpg"
+   "img": "https://prtimes.jp/i/5397/2103/resize/d5397-2103-812053-0.jpg",
+   "yt": []
   },
   {
    "id": "godzilla",
@@ -7109,7 +7106,8 @@
      "https://info.kaikatsu.jp/lp/godzilla/assets/img/effect-dl2-01.jpg",
      "第2弾 ダーツライブ2 テーマ"
     ]
-   ]
+   ],
+   "yt": []
   },
   {
    "id": "reparty26",
@@ -7250,7 +7248,8 @@
     "お店",
     "ゲーム",
     "モンスト"
-   ]
+   ],
+   "yt": []
   },
   {
    "id": "wannyan26",
@@ -7562,7 +7561,8 @@
     "ゲーム",
     "モンスト"
    ],
-   "img": "https://vs.phoenixdarts.com/img/event/cpn_mnst/sns_thumb.jpg"
+   "img": "https://vs.phoenixdarts.com/img/event/cpn_mnst/sns_thumb.jpg",
+   "yt": []
   },
   {
    "id": "baki",
@@ -7744,7 +7744,8 @@
     "お店",
     "ダーツ"
    ],
-   "img": "https://vs.phoenixdarts.com/img/cpn/mission201705/main_image_trinidad.png"
+   "img": "https://vs.phoenixdarts.com/img/cpn/mission201705/main_image_trinidad.png",
+   "yt": []
   },
   {
    "id": "legend",
@@ -7914,7 +7915,8 @@
    "tg": [
     "ゲーム",
     "龍が如く"
-   ]
+   ],
+   "yt": []
   },
   {
    "id": "kaikatsu8",
@@ -7944,7 +7946,8 @@
     "食べ物・飲み物"
    ],
    "mq": "コカ・コーラ",
-   "img": "https://www.dartslive.com/jp/news/img/article/170822_09.jpg"
+   "img": "https://www.dartslive.com/jp/news/img/article/170822_09.jpg",
+   "yt": []
   },
   {
    "id": "kaikatsu7",
@@ -7980,7 +7983,8 @@
     "スポーツ・人物"
    ],
    "mq": "プレモル",
-   "img": "https://www.kaikatsu.jp/info/images/2018/11/pliaydate_tsuji.png"
+   "img": "https://www.kaikatsu.jp/info/images/2018/11/pliaydate_tsuji.png",
+   "yt": []
   },
   {
    "id": "kaikatsu6",
@@ -8010,7 +8014,8 @@
     "ゲーム",
     "ソニック"
    ],
-   "img": "https://www.dartslive.com/jp/news/img/article/160824_04.png"
+   "img": "https://www.dartslive.com/jp/news/img/article/160824_04.png",
+   "yt": []
   },
   {
    "id": "kaikatsu5",
@@ -8040,7 +8045,8 @@
     "ゲーム",
     "ストリートファイター"
    ],
-   "img": "https://www.kaikatsu.jp/info/images/2018/11/STFV_Darts_2.jpg"
+   "img": "https://www.kaikatsu.jp/info/images/2018/11/STFV_Darts_2.jpg",
+   "yt": []
   },
   {
    "id": "jiqoo3",
@@ -8692,7 +8698,8 @@
     "ゲーム",
     "ガールズ&パンツァー"
    ],
-   "img": "https://prtimes.jp/i/31507/5/resize/d31507-5-408613-2.jpg"
+   "img": "https://prtimes.jp/i/31507/5/resize/d31507-5-408613-2.jpg",
+   "yt": []
   },
   {
    "id": "disneybrass",
@@ -9810,7 +9817,8 @@
     "龍が如く"
    ],
    "mq": "北斗が如く",
-   "img": "https://www.kaikatsu.jp/info/images/2018/11/180305_Dartslive_Camp_Main.gif"
+   "img": "https://www.kaikatsu.jp/info/images/2018/11/180305_Dartslive_Camp_Main.gif",
+   "yt": []
   },
   {
    "id": "doublebull",
@@ -11094,7 +11102,8 @@
     "ダーツ"
    ],
    "kw": "PERFECT TRiNiDAD L-style",
-   "img": "https://vs.phoenixdarts.com/img/event/cpn_pb/sns_thumb.jpg?v=202507"
+   "img": "https://vs.phoenixdarts.com/img/event/cpn_pb/sns_thumb.jpg?v=202507",
+   "yt": []
   },
   {
    "id": "appledrop25",
@@ -11122,7 +11131,8 @@
    "tg": [
     "ダーツ"
    ],
-   "mq": "フェニックスダーツ"
+   "mq": "フェニックスダーツ",
+   "yt": []
   },
   {
    "id": "kaikatsu10",
@@ -11152,7 +11162,8 @@
     "食べ物・飲み物"
    ],
    "mq": "ZIMA",
-   "img": "https://www.kaikatsu.jp/info/images/2018/11/201808_DartsCAMP_ZIMA_Main.png"
+   "img": "https://www.kaikatsu.jp/info/images/2018/11/201808_DartsCAMP_ZIMA_Main.png",
+   "yt": []
   },
   {
    "id": "alvark",
@@ -11319,7 +11330,8 @@
      "https://www.famitsu.com/news/201211/19024622.html"
     ]
    ],
-   "goods": []
+   "goods": [],
+   "yt": []
   },
   {
    "id": "sw2013071",
@@ -11346,7 +11358,8 @@
     ]
    ],
    "goods": [],
-   "img": "https://www.4gamer.net/games/202/G020261/screenshot_2.jpg"
+   "img": "https://www.4gamer.net/games/202/G020261/screenshot_2.jpg",
+   "yt": []
   },
   {
    "id": "sw2013081",
@@ -11372,7 +11385,8 @@
     ]
    ],
    "goods": [],
-   "img": "https://kaikatsufrontier.co.jp/banner/aoki-hd_stories.png"
+   "img": "https://kaikatsufrontier.co.jp/banner/aoki-hd_stories.png",
+   "yt": []
   },
   {
    "id": "sw2013101",
@@ -11399,7 +11413,8 @@
    ],
    "state": "end",
    "goods": [],
-   "img": "https://www.atpress.ne.jp/releases/39241/1_1.jpg"
+   "img": "https://www.atpress.ne.jp/releases/39241/1_1.jpg",
+   "yt": []
   },
   {
    "id": "sw2014011",
@@ -11429,7 +11444,8 @@
    "goods": [
     "【抽選】コラボグッズのプレゼント（人数記載なし）"
    ],
-   "img": "https://www.atpress.ne.jp/releases/41802/img_41802_1.jpg"
+   "img": "https://www.atpress.ne.jp/releases/41802/img_41802_1.jpg",
+   "yt": []
   },
   {
    "id": "sw2014012",
@@ -11457,7 +11473,8 @@
    ],
    "goods": [
     "【抽選】10名にDMCバレル（Hawk/Maverick/Saber選択）"
-   ]
+   ],
+   "yt": []
   },
   {
    "id": "sw2014081",
@@ -11522,7 +11539,8 @@
    ],
    "goods": [
     "【抽選】10名にウルトラストリートファイターIV(PS3/Xbox360)"
-   ]
+   ],
+   "yt": []
   },
   {
    "id": "sw2015021",
@@ -11586,7 +11604,8 @@
    ],
    "goods": [
     "【抽選】5名にモンスターハンター4G(3DS)"
-   ]
+   ],
+   "yt": []
   },
   {
    "id": "sw2015081",
@@ -11614,7 +11633,8 @@
    ],
    "goods": [
     "【ランキング】順位賞（抽選なし）"
-   ]
+   ],
+   "yt": []
   },
   {
    "id": "sw2016071",
@@ -11644,7 +11664,8 @@
    "goods": [
     "【抽選】全ミッション達成者から100名に限定フェニックスカード"
    ],
-   "img": "https://kaikatsufrontier.co.jp/banner/aoki-hd_stories.png"
+   "img": "https://kaikatsufrontier.co.jp/banner/aoki-hd_stories.png",
+   "yt": []
   },
   {
    "id": "sw2017101",
@@ -11774,7 +11795,8 @@
     ]
    ],
    "goods": [],
-   "img": "https://event.dartslive.jp/images/tit_event.jpg"
+   "img": "https://event.dartslive.jp/images/tit_event.jpg",
+   "yt": []
   },
   {
    "id": "sw2017051",
@@ -11803,7 +11825,8 @@
    "goods": [
     "【抽選】くじ（5枚交換特典あり）"
    ],
-   "img": "https://event.dartslive.jp/images/tit_event.jpg"
+   "img": "https://event.dartslive.jp/images/tit_event.jpg",
+   "yt": []
   },
   {
    "id": "sw2017052",
@@ -11829,7 +11852,8 @@
     ]
    ],
    "goods": [],
-   "img": "https://event.dartslive.jp/images/tit_event.jpg"
+   "img": "https://event.dartslive.jp/images/tit_event.jpg",
+   "yt": []
   },
   {
    "id": "sw2017091",
@@ -11858,7 +11882,8 @@
    "goods": [
     "【抽選】くじ"
    ],
-   "img": "https://event.dartslive.jp/images/tit_event.jpg"
+   "img": "https://event.dartslive.jp/images/tit_event.jpg",
+   "yt": []
   },
   {
    "id": "sw2017102",
@@ -11887,7 +11912,8 @@
    "goods": [
     "【抽選】スクラッチ"
    ],
-   "img": "https://event.dartslive.jp/img/article/IMG_2895.jpg"
+   "img": "https://event.dartslive.jp/img/article/IMG_2895.jpg",
+   "yt": []
   },
   {
    "id": "sw2017103",
@@ -11916,7 +11942,8 @@
    "state": "end",
    "goods": [
     "【抽選】くじ"
-   ]
+   ],
+   "yt": []
   },
   {
    "id": "sw2017121",
@@ -11946,7 +11973,8 @@
    "goods": [
     "【抽選】くじ"
    ],
-   "img": "https://event.dartslive.jp/images/tit_event.jpg"
+   "img": "https://event.dartslive.jp/images/tit_event.jpg",
+   "yt": []
   },
   {
    "id": "sw2018071",
@@ -11976,7 +12004,8 @@
    "goods": [
     "【抽選】スクラッチ"
    ],
-   "img": "https://event.dartslive.jp/images/tit_event.jpg"
+   "img": "https://event.dartslive.jp/images/tit_event.jpg",
+   "yt": []
   },
   {
    "id": "sw2018091",
@@ -12006,7 +12035,8 @@
    "goods": [
     "【抽選】くじ＋ミッション"
    ],
-   "img": "https://event.dartslive.jp/images/tit_event.jpg"
+   "img": "https://event.dartslive.jp/images/tit_event.jpg",
+   "yt": []
   },
   {
    "id": "sw2018111",
@@ -12035,7 +12065,8 @@
     ]
    ],
    "goods": [],
-   "img": "https://event.dartslive.jp/images/tit_event.jpg"
+   "img": "https://event.dartslive.jp/images/tit_event.jpg",
+   "yt": []
   },
   {
    "id": "sw2019041",
@@ -12063,7 +12094,8 @@
    "goods": [
     "【抽選】各店10名"
    ],
-   "img": "https://event.dartslive.jp/images/tit_event.jpg"
+   "img": "https://event.dartslive.jp/images/tit_event.jpg",
+   "yt": []
   },
   {
    "id": "sw2019061",
@@ -12090,7 +12122,8 @@
     ]
    ],
    "goods": [],
-   "img": "https://event.dartslive.jp/images/tit_event.jpg"
+   "img": "https://event.dartslive.jp/images/tit_event.jpg",
+   "yt": []
   },
   {
    "id": "sw2019091",
@@ -12119,7 +12152,8 @@
    "goods": [
     "【条件達成】2回以上来店またはブル10回以上でRED BULL BOX CART RACE限定ダーツライブカード（抽選かどうかは記載なし）"
    ],
-   "img": "https://event.dartslive.jp/images/tit_event.jpg"
+   "img": "https://event.dartslive.jp/images/tit_event.jpg",
+   "yt": []
   },
   {
    "id": "sw2020031",
@@ -12148,7 +12182,8 @@
    "goods": [
     "【抽選】新規会員抽選"
    ],
-   "img": "https://event.dartslive.jp/images/tit_event.jpg"
+   "img": "https://event.dartslive.jp/images/tit_event.jpg",
+   "yt": []
   },
   {
    "id": "sw2020081",
@@ -12285,7 +12320,8 @@
    "goods": [
     "【抽選】計24名: ダーツライブ×ソニック描きおろしTシャツ1名／ソニック スペシャルぬいぐるみ3名／セガ公式付せん3名／ダーツライブ特製たわし17名"
    ],
-   "img": "https://prtimes.jp/i/43246/36/resize/d43246-36-a363d95d4e67d1be2c2f-6.jpg"
+   "img": "https://prtimes.jp/i/43246/36/resize/d43246-36-a363d95d4e67d1be2c2f-6.jpg",
+   "yt": []
   },
   {
    "id": "sw2022041",
@@ -12347,7 +12383,8 @@
    "goods": [
     "DARTSLIVE Home SET『MASTERMIND WORLD』SPECIAL Ver.（ボード・スタンド・LED・スローマット・ブラスダーツ×4・ステッカー）。ダーツハイブ公式オンラインのみ予約→発売2023-10-17"
    ],
-   "img": "https://www.dartslive.co.jp/wp-content/uploads/2023/10/0728a-scaled-1.jpg"
+   "img": "https://www.dartslive.co.jp/wp-content/uploads/2023/10/0728a-scaled-1.jpg",
+   "yt": []
   },
   {
    "id": "sw2023091",
@@ -12412,7 +12449,8 @@
    "goods": [
     "【抽選】マグカップ20名／限定ダーツライブカード20名"
    ],
-   "img": "https://dl.cdn.dartslive.com/com/wp-content/uploads/2023/10/30173106/231027_1_1.jpg"
+   "img": "https://dl.cdn.dartslive.com/com/wp-content/uploads/2023/10/30173106/231027_1_1.jpg",
+   "yt": []
   },
   {
    "id": "sw2023112",
@@ -12438,7 +12476,8 @@
     ]
    ],
    "goods": [],
-   "img": "https://www.dartslive.co.jp/wp-content/uploads/2023/11/file-1-1.jpg"
+   "img": "https://www.dartslive.co.jp/wp-content/uploads/2023/11/file-1-1.jpg",
+   "yt": []
   },
   {
    "id": "sw2024091",
@@ -13469,7 +13508,8 @@
      "https://makeshop-multi-images.akamaized.net/dartshive/shopimages/79/66/1_000000046679.jpg"
     ]
    ],
-   "img": "https://gigaplus.makeshop.jp/dartshive/special/2024_dl_playergoods_resale/img/main_pc.png"
+   "img": "https://gigaplus.makeshop.jp/dartshive/special/2024_dl_playergoods_resale/img/main_pc.png",
+   "yt": []
   },
   {
    "id": "pg5",
@@ -13833,7 +13873,8 @@
      "https://makeshop-multi-images.akamaized.net/dartshive/shopimages/01/14/1_000000041401.jpg"
     ]
    ],
-   "img": "https://gigaplus.makeshop.jp/dartshive/special/2023_playergoods4/images/mv_pc.png"
+   "img": "https://gigaplus.makeshop.jp/dartshive/special/2023_playergoods4/images/mv_pc.png",
+   "yt": []
   },
   {
    "id": "pg3",
@@ -14048,7 +14089,8 @@
      "https://makeshop-multi-images.akamaized.net/dartshive/shopimages/97/60/1_000000036097.jpg"
     ]
    ],
-   "img": "https://gigaplus.makeshop.jp/dartshive/special/2022_dartsliveplayers/images/ogp.jpg"
+   "img": "https://gigaplus.makeshop.jp/dartshive/special/2022_dartsliveplayers/images/ogp.jpg",
+   "yt": []
   },
   {
    "id": "hivepg26",
@@ -14822,7 +14864,8 @@
      "https://www.dartshive.jp/shopdetail/000000057423/",
      "https://makeshop-multi-images.akamaized.net/dartshive/shopimages/23/74/1_000000057423.jpg"
     ]
-   ]
+   ],
+   "yt": []
   },
   {
    "id": "sd2024",
@@ -14949,7 +14992,8 @@
      "https://makeshop-multi-images.akamaized.net/dartshive/shopimages/95/32/1_000000043295.jpg"
     ]
    ],
-   "img": "https://gigaplus.makeshop.jp/dartshive/special/sd2024_goods/img/ogp.jpg"
+   "img": "https://gigaplus.makeshop.jp/dartshive/special/sd2024_goods/img/ogp.jpg",
+   "yt": []
   },
   {
    "id": "sd2025",
@@ -14984,7 +15028,8 @@
      "https://makeshop-multi-images.akamaized.net/dartshive/shopimages/64/39/1_000000053964.jpg"
     ]
    ],
-   "img": "https://gigaplus.makeshop.jp/dartshive/special/2025_superdarts/img/superdarts2025_1024.jpg"
+   "img": "https://gigaplus.makeshop.jp/dartshive/special/2025_superdarts/img/superdarts2025_1024.jpg",
+   "yt": []
   },
   {
    "id": "dl20",
@@ -15175,7 +15220,8 @@
      "https://makeshop-multi-images.akamaized.net/dartshive/shopimages/37/82/1_000000018237.jpg"
     ]
    ],
-   "img": "https://makeshop-multi-images.akamaized.net/dartshive/itemimages/000000018237_R5x50Do.jpg"
+   "img": "https://makeshop-multi-images.akamaized.net/dartshive/itemimages/000000018237_R5x50Do.jpg",
+   "yt": []
   },
   {
    "id": "ultra",
@@ -15270,7 +15316,8 @@
      "https://www.dartshive.jp/shopdetail/000000057416/",
      "https://makeshop-multi-images.akamaized.net/dartshive/shopimages/16/74/1_000000057416.jpg"
     ]
-   ]
+   ],
+   "yt": []
   },
   {
    "id": "newlife26",
@@ -15294,7 +15341,8 @@
      "ダーツライブ公式X（告知・応募の投稿）",
      "https://x.com/DARTSLIVE/status/2028379787446915221"
     ]
-   ]
+   ],
+   "yt": []
   },
   {
    "id": "sdartsgacha25",
@@ -15320,7 +15368,8 @@
      "https://x.com/DARTSLIVE/status/1948669554529632600"
     ]
    ],
-   "kw": "エスダーツ ガチャ"
+   "kw": "エスダーツ ガチャ",
+   "yt": []
   },
   {
    "id": "phil24",
@@ -15346,7 +15395,8 @@
      "https://x.com/DARTSLIVE/status/1783043205295956048"
     ]
    ],
-   "kw": "フィルテイラー SUPER DARTS"
+   "kw": "フィルテイラー SUPER DARTS",
+   "yt": []
   },
   {
    "id": "sbhv24",
@@ -15378,7 +15428,8 @@
      "https://makeshop-multi-images.akamaized.net/dartshive/shopimages/26/54/1_000000045426.jpg"
     ]
    ],
-   "img": "https://makeshop-multi-images.akamaized.net/dartshive/shopimages/26/54/1_000000045426.jpg"
+   "img": "https://makeshop-multi-images.akamaized.net/dartshive/shopimages/26/54/1_000000045426.jpg",
+   "yt": []
   },
   {
    "id": "newyear24",
@@ -15439,7 +15490,8 @@
      "フェニックスダーツ公式X（告知の投稿）",
      "https://x.com/PhoenixdartsJP/status/1938522946311708859"
     ]
-   ]
+   ],
+   "yt": []
   },
   {
    "id": "dlday26",
@@ -15466,7 +15518,8 @@
    "tg": [
     "ダーツ"
    ],
-   "mq": "ダーツライブホームプロ"
+   "mq": "ダーツライブホームプロ",
+   "yt": []
   },
   {
    "id": "homepro26",
@@ -15533,7 +15586,8 @@
     "ダーツ",
     "キャラクター"
    ],
-   "mq": "DARTSLIVE サウンドミニチュアコレクション"
+   "mq": "DARTSLIVE サウンドミニチュアコレクション",
+   "yt": []
   },
   {
    "id": "x100k",
@@ -15559,7 +15613,8 @@
    ],
    "tg": [
     "ダーツ"
-   ]
+   ],
+   "yt": []
   },
   {
    "id": "otoshi26",
@@ -15585,7 +15640,8 @@
    ],
    "tg": [
     "ダーツ"
-   ]
+   ],
+   "yt": []
   },
   {
    "id": "cardchal26",
@@ -15611,7 +15667,8 @@
    ],
    "tg": [
     "ダーツ"
-   ]
+   ],
+   "yt": []
   },
   {
    "id": "tenpo26",
@@ -15644,7 +15701,8 @@
     "お店"
    ],
    "sApprox": true,
-   "img": "https://dl.cdn.dartslive.com/com/wp-content/uploads/2026/06/26103046/260629_01.jpg"
+   "img": "https://dl.cdn.dartslive.com/com/wp-content/uploads/2026/06/26103046/260629_01.jpg",
+   "yt": []
   },
   {
    "id": "valentine26",
@@ -15767,7 +15825,8 @@
    "tg": [
     "ダーツ",
     "スポーツ・人物"
-   ]
+   ],
+   "yt": []
   },
   {
    "id": "summer25",
@@ -15834,7 +15893,8 @@
    "tg": [
     "ダーツ",
     "スポーツ・人物"
-   ]
+   ],
+   "yt": []
   },
   {
    "id": "gift25",
@@ -15861,7 +15921,8 @@
    "tg": [
     "ダーツ",
     "スポーツ・人物"
-   ]
+   ],
+   "yt": []
   },
   {
    "id": "dac25",
@@ -16033,7 +16094,8 @@
    ],
    "tg": [
     "ダーツ"
-   ]
+   ],
+   "yt": []
   },
   {
    "id": "zekkei24",
@@ -16285,7 +16347,8 @@
    ],
    "tg": [
     "ダーツ"
-   ]
+   ],
+   "yt": []
   },
   {
    "id": "x70k",
@@ -16312,7 +16375,8 @@
    "tg": [
     "ダーツ"
    ],
-   "mq": "ダーツライブホーム"
+   "mq": "ダーツライブホーム",
+   "yt": []
   },
   {
    "id": "taylor24",
@@ -16421,7 +16485,8 @@
    "tg": [
     "ダーツ"
    ],
-   "img": "https://dl.cdn.dartslive.com/com/wp-content/uploads/2025/10/28172218/251031_01.jpg"
+   "img": "https://dl.cdn.dartslive.com/com/wp-content/uploads/2025/10/28172218/251031_01.jpg",
+   "yt": []
   },
   {
    "id": "dlgoods22",
@@ -16489,7 +16554,8 @@
    ],
    "mq": [
     "ダーツライブ グッズ"
-   ]
+   ],
+   "yt": []
   },
   {
    "id": "jimbeam26",
@@ -16546,7 +16612,8 @@
      "e": "2026-12-22T12:00"
     }
    ],
-   "img": "https://vs.phoenixdarts.com/img/event/suntory-jimbeam/sns_thumb.jpg"
+   "img": "https://vs.phoenixdarts.com/img/event/suntory-jimbeam/sns_thumb.jpg",
+   "yt": []
   },
   {
    "id": "bagus26rioka",
@@ -16580,7 +16647,8 @@
     "お店",
     "イラスト・クリエイター"
    ],
-   "img": "https://www.bagus-99.com/assets/images/common/sns_card.png"
+   "img": "https://www.bagus-99.com/assets/images/common/sns_card.png",
+   "yt": []
   },
   {
    "id": "bagus26pck",
@@ -16614,7 +16682,8 @@
     "お店",
     "イラスト・クリエイター"
    ],
-   "img": "https://www.bagus-99.com/data/news/1006/news_main_images01_L.jpg?20261203112906"
+   "img": "https://www.bagus-99.com/data/news/1006/news_main_images01_L.jpg?20261203112906",
+   "yt": []
   },
   {
    "id": "bagus22pck",
@@ -16651,7 +16720,8 @@
     "お店",
     "イラスト・クリエイター"
    ],
-   "img": "https://prcdn.freetls.fastly.net/release_image/7303/1312/7303-1312-9be4171c4d747a7f087c975607298d9b-1920x1080.jpg?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
+   "img": "https://prcdn.freetls.fastly.net/release_image/7303/1312/7303-1312-9be4171c4d747a7f087c975607298d9b-1920x1080.jpg?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260",
+   "yt": []
   },
   {
    "id": "bagus24gyakuten",
@@ -16677,7 +16747,8 @@
     "お店",
     "ゲーム",
     "逆転裁判"
-   ]
+   ],
+   "yt": []
   },
   {
    "id": "zundavoice",
@@ -16834,7 +16905,8 @@
     "スポーツ・人物"
    ],
    "kw": "推しプレイヤー 総選挙 フェニックスダーツ推し活",
-   "img": "https://vs.phoenixdarts.com/img/event/cpn_oshiplayer/sns_thumb.jpg"
+   "img": "https://vs.phoenixdarts.com/img/event/cpn_oshiplayer/sns_thumb.jpg",
+   "yt": []
   },
   {
    "id": "nanoblock",
