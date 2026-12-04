@@ -11319,8 +11319,7 @@
      "https://www.famitsu.com/news/201211/19024622.html"
     ]
    ],
-   "goods": [],
-   "img": "https://www.famitsu.com/images/000/024/622/l_.jpg"
+   "goods": []
   },
   {
    "id": "sw2013071",
@@ -11458,8 +11457,7 @@
    ],
    "goods": [
     "【抽選】10名にDMCバレル（Hawk/Maverick/Saber選択）"
-   ],
-   "img": "http://dev-stg-www.kaikatsu.jp.s3-website-ap-northeast-1.amazonaws.com/info/images/2018/11/DartsCP_2013_12_Main.JPG"
+   ]
   },
   {
    "id": "sw2014081",
@@ -11524,8 +11522,7 @@
    ],
    "goods": [
     "【抽選】10名にウルトラストリートファイターIV(PS3/Xbox360)"
-   ],
-   "img": "http://dev-stg-www.kaikatsu.jp.s3-website-ap-northeast-1.amazonaws.com/info/images/2018/11/DartsCP_2014_09_Main.png"
+   ]
   },
   {
    "id": "sw2015021",
@@ -11589,8 +11586,7 @@
    ],
    "goods": [
     "【抽選】5名にモンスターハンター4G(3DS)"
-   ],
-   "img": "http://dev-stg-www.kaikatsu.jp.s3-website-ap-northeast-1.amazonaws.com/info/images/2018/11/MH4GDarts.png"
+   ]
   },
   {
    "id": "sw2015081",
@@ -11618,8 +11614,7 @@
    ],
    "goods": [
     "【ランキング】順位賞（抽選なし）"
-   ],
-   "img": "http://dev-stg-www.kaikatsu.jp.s3-website-ap-northeast-1.amazonaws.com/info/images/2018/11/da-tucampaign4.png"
+   ]
   },
   {
    "id": "sw2016071",
@@ -11921,8 +11916,7 @@
    "state": "end",
    "goods": [
     "【抽選】くじ"
-   ],
-   "img": "https://event.dartslive.jp/img/article/%E3%83%8F%E3%82%A4%E3%83%8D%E3%82%B1%E3%83%B3.jpg"
+   ]
   },
   {
    "id": "sw2017121",
