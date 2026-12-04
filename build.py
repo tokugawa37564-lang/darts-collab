@@ -394,13 +394,14 @@ def card(x, aff, prefix):
     if isinstance(_kw, list):
         _kw = _kw[0] if _kw else ""
     ads = ad_links(_kw, aff) if x.get("goods") and st != "soon" else ""
-    th = x.get("img") if x.get("img") and not is_hive_img(x["img"]) else ""
-    if not th:
-        for en in x.get("yt") or []:
-            m = _YTID.search(en[1] or "")
-            if m:
-                th = f"https://i.ytimg.com/vi/{m.group(1)}/mqdefault.jpg"
-                break
+    th = ""
+    for en in x.get("yt") or []:
+        m = _YTID.search(en[1] or "")
+        if m:
+            th = f"https://i.ytimg.com/vi/{m.group(1)}/mqdefault.jpg"
+            break
+    if not th and x.get("img") and not is_hive_img(x["img"]):
+        th = x["img"]
     if not th:
         for en in x.get("shops") or []:
             if len(en) > 2 and en[2] and not is_hive_img(en[2]):
@@ -1110,6 +1111,14 @@ def main():
     def rep_img(t):
         xs = sorted((x for x in items if t in x.get("tg", [])), key=lambda x: P(x["s"]) or NOW, reverse=True)
         for x in xs:
+            for en in x.get("yt") or []:
+                m = _YTID.search(en[1] or "")
+                if m:
+                    return f"https://i.ytimg.com/vi/{m.group(1)}/mqdefault.jpg"
+        for x in xs:
+            if x.get("img") and not is_hive_img(x["img"]):
+                return x["img"]
+        for x in xs:
             for en in x.get("shops") or []:
                 if len(en) > 2 and en[2] and not is_hive_img(en[2]) and t in (en[0] or ""):
                     return en[2]
@@ -1117,15 +1126,8 @@ def main():
             for en in x.get("shops") or []:
                 if len(en) > 2 and en[2] and not is_hive_img(en[2]):
                     return en[2]
-        for x in xs:
-            if x.get("img") and not is_hive_img(x["img"]):
-                return x["img"]
-        for x in xs:
-            for en in x.get("yt") or []:
-                m = _YTID.search(en[1] or "")
-                if m:
-                    return f"https://i.ytimg.com/vi/{m.group(1)}/mqdefault.jpg"
         return ""
+
     def lis(ts):
         def one(t):
             im = rep_img(t)
