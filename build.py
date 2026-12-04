@@ -385,15 +385,16 @@ def card(x, aff, prefix):
         def shp(en):
             n, u = en[0], en[1]
             im = en[2] if len(en) > 2 else ""
-            if im:
-                return f'<a class="shop" href="{e(u)}" target="_blank" rel="noopener"><img src="{e(im)}" alt="" loading="lazy">{e(n)} ↗</a>'
+            bh = banner_href(u) if im else ""
+            if im and bh:
+                return f'<a class="shop" href="{bh}" target="_blank" rel="nofollow sponsored noopener"><span class="pr">PR</span><img src="{e(im)}" alt="" loading="lazy">{e(n)} ↗</a>' + banner_pixel()
             return f'<a class="shop noi" href="{e(u)}" target="_blank" rel="noopener">{e(n)} ↗</a>'
         shops = '<div class="shops" style="margin-top:8px">' + "".join(shp(en) for en in x["shops"]) + "</div>" + links_div(bucket["s"])
     _kw = kw_of(x)
     if isinstance(_kw, list):
         _kw = _kw[0] if _kw else ""
     ads = ad_links(_kw, aff) if x.get("goods") and st != "soon" else ""
-    th = x.get("img") or ""
+    th = x.get("img") if x.get("img") and not is_hive_img(x["img"]) else ""
     if not th:
         for en in x.get("yt") or []:
             m = _YTID.search(en[1] or "")
@@ -402,10 +403,10 @@ def card(x, aff, prefix):
                 break
     if not th:
         for en in x.get("shops") or []:
-            if len(en) > 2 and en[2]:
+            if len(en) > 2 and en[2] and not is_hive_img(en[2]):
                 th = en[2]
                 break
-    cimg = f'<a class="cimg" href="{e(x["l"][0][1])}" target="_blank" rel="noopener"><img src="{e(x["img"])}" alt="" loading="lazy"></a>' if x.get("img") and not x.get("yt") and x.get("l") else (f'<span class="cimg"><img src="{e(x["img"])}" alt="" loading="lazy"></span>' if x.get("img") and not x.get("yt") else "")
+    cimg = f'<a class="cimg" href="{e(x["l"][0][1])}" target="_blank" rel="noopener"><img src="{e(x["img"])}" alt="" loading="lazy"></a>' if x.get("img") and not is_hive_img(x["img"]) and not x.get("yt") and x.get("l") else (f'<span class="cimg"><img src="{e(x["img"])}" alt="" loading="lazy"></span>' if x.get("img") and not is_hive_img(x["img"]) and not x.get("yt") else "")
     ads_div = f'<div class="links">{ads}</div>' if ads else ""
     _yt = x.get("yt") or []
     v_d = [en for en in _yt if yt_grp(en) != "商品・特典"]
@@ -490,6 +491,37 @@ def a8dh(html):
     return re.sub(r'<a href="()(https?://(?:www\.)?dartshive\.jp[^"]*)"(\s+target="[^"]*")?\s+rel="[^"]*">', rep, html)
 
 
+def is_hive_img(u):
+    return bool(u) and ("makeshop" in u or "akamaized" in u)
+
+_BMAT = None
+def banner_mat():
+    global _BMAT
+    if _BMAT is None:
+        try:
+            _BMAT = json.load(open(os.path.join(ROOT, "data.json"), encoding="utf-8")).get("aff", {}).get("dartshive_a8mat_banner", "")
+        except Exception:
+            _BMAT = ""
+    return _BMAT
+
+def banner_href(u):
+    m = banner_mat()
+    if not m or not u or "dartshive.jp" not in u:
+        return ""
+    return f"https://px.a8.net/svt/ejp?a8mat={m}&a8ejpredirect={urllib.parse.quote(u, safe='')}"
+
+def banner_pixel():
+    m = banner_mat()
+    return f'<img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat={m}" alt="">' if m else ""
+
+def a8_banner(u, img, alt="", cls=None):
+    bh = banner_href(u)
+    if not bh or not img:
+        return ""
+    c = f' class="{cls}"' if cls else ""
+    return (f'<a href="{bh}" target="_blank" rel="nofollow sponsored noopener"><img{c} src="{e(img)}" alt="{e(alt)}" loading="lazy"></a>'
+            + banner_pixel())
+
 def page(title, desc, path, body, upd, up, img=None):
     img = img or SITE + "ogp.png"
     body = a8dh(body)
@@ -536,14 +568,14 @@ def barrel_page(upd, urls):
         kind = "w" if x.get("w") else "b"
         price = f'{x["p"]:,}円' if x.get("p") else "—"
         pl = f'<span>選手モデル：<b>{e(x["player"])}</b></span>' if x.get("player") else ""
-        im = ""  # 広告主要請により商品画像は表示しない
+        im = a8_banner(x["u"], x["img"], x["n"], "bimg") if x.get("img") else ""
         lis.append(f'''<li class="bl" data-g="{x.get("g") or ""}" data-p="{x.get("p") or ""}" data-k="{kind}">
 <div class="bb">{e(x["b"])}</div><h3>{e(x["n"])}</h3>{im}
 <div class="sp"><span>重さ <b>{num(x.get("g"), "g")}</b></span><span><b>{e(mat)}</b></span><span>長さ <b>{num(x.get("len"), "mm")}</b></span><span>最大径 <b>{num(x.get("dia"), "mm")}</b></span><span>価格 <b>{price}</b></span>{pl}</div>
 <div class="links"><a href="{e(x["u"])}" target="_blank" rel="noopener">ダーツハイブで見る ↗</a></div></li>''')
     flt = lambda key, opts: f'<div class="flt" data-f="{key}">' + "".join(f'<button type="button" data-v="{v}" aria-pressed="{"true" if v == "all" else "false"}">{t}</button>' for v, t in opts) + "</div>"
     body = f'''<header><a href="../">← ダーツコラボ情報まとめ</a>
-<h1>ランダムバレル</h1><p class="lead">次のバレル、運にまかせてみませんか。ボタンを押すと、ソフトダーツ用（2BA）のバレルを{len(bs)}本の中から1本ランダムで選びます。重さ・値段・素材でしぼりこみもできます。</p></header><main>
+<h1>ランダムバレル</h1><p class="lead">次のバレル、運にまかせてみませんか。ボタンを押すと、ソフトダーツ用（2BA）のバレルを{len(bs)}本の中から1本ランダムで選びます。重さ・値段・素材でしぼりこみもできます。</p><p class="lead">🎯 写真を見て値段・メーカー・重さを当てる<a href="quiz/" style="color:#2fbf71">「バレルゲッサー」</a>もあります。</p></header><main>
 <section class="gacha" aria-label="ランダムで選ぶ">
 {flt("p", [("all", "値段すべて"), ("lo", "〜5,000円"), ("mid", "5,000〜15,000円"), ("hi", "15,000円〜")])}
 {flt("g", [("all", "重さすべて"), ("light", "〜17g"), ("std", "17〜19g"), ("heavy", "19g〜")])}
@@ -607,10 +639,8 @@ function p2v(p){return Math.max(0,Math.min(1000,(Math.log(p)-LO)/(HI-LO)*1000))}
 function v2g(v){return Math.round((GL+(GH-GL)*v/1000)*10)/10}
 function g2v(g){return Math.max(0,Math.min(1000,(g-GL)/(GH-GL)*1000))}
 function spFx(x){var TTL=x.n.indexOf("RAPIER")>=0?"RAPIER":(x.n.indexOf("RISING")>=0?"RISING SUN":"村松治樹");var o=document.createElement("div");o.className="mfx";o.innerHTML='<div class="msky"></div><div class="mrays"></div><div class="msun"></div><div class="mtxt"><div class="mrs">'+TTL+'</div><div class="mjp">\uD83C\uDF05 村松治樹 使用バレル出現！</div></div>';el.appendChild(o);var ph=document.getElementById("ph");if(ph)ph.classList.add("mglow");setTimeout(function(){o.classList.add("off");if(ph)ph.classList.remove("mglow");setTimeout(function(){o.remove()},600)},2600)}
-function photo(x){var box=document.getElementById("ph");box.innerHTML='<span class="a8ad '+AID+'"></span>';if(x.pl&&String(x.pl).indexOf("村松")===0)spFx(x);
- try{if(window.a8adscript){a8adscript("body").showAd({"req":{"mat":PM,"alt":"商品リンク","id":AID},"goods":{"ejp":x.u,"imu":x.i}});}}catch(e){}
- setTimeout(function(){if(!box.querySelector("img")){box.innerHTML='<a href="'+esc(a8(x.u,PM))+'" target="_blank" rel="nofollow sponsored noopener"><img src="'+esc(x.i)+'" alt="バレルの写真"></a>'}
-  var im=box.querySelector("img");if(im){im.onerror=function(){box.innerHTML='<p style="color:#666">写真を読み込めませんでした</p>'}}},1500)}
+function photo(x){var box=document.getElementById("ph");box.innerHTML='<a href="'+esc(a8(x.u,PM))+'" target="_blank" rel="nofollow sponsored noopener"><img src="'+esc(x.i)+'" alt="バレルの写真"></a><img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat='+PM+'" alt="">';if(x.pl&&String(x.pl).indexOf("村松")===0)spFx(x);
+ var im=box.querySelector("img");if(im){im.onerror=function(){box.innerHTML='<p style="color:#666">写真を読み込めませんでした</p>'}}}
 function chip(t,v){return v==null||v===""?"":'<span>'+t+' <b>'+esc(v)+'</b></span>'}
 function q(){var Q=qs[k],x=Q.x,t=Q.t;
  var h='<div class="qh"><span>第'+(k+1)+'問 / '+R+'　<span class="qt">'+TN[t]+'を当てろ</span></span><small>合計 '+sum.toLocaleString()+' 点</small></div><div class="ph" id="ph"></div>'+
@@ -711,17 +741,6 @@ def quiz_page(upd, urls):
         aff = json.load(open(os.path.join(ROOT, "data.json"), encoding="utf-8")).get("aff", {})
     except Exception:
         aff = {}
-    # 広告主（A8経由）の要請で商品画像を削除したため、写真を使うゲッサーは一時休止
-    body = ('<header><a href="../">← ランダムバレル</a>\n<h1>バレルゲッサー</h1></header><main>\n'
-            '<p class="lead">バレルゲッサーは一時休止しています。</p>'
-            '<p>広告主からの要請により、バレルの商品画像をサイトから削除しました。写真を見て答えるゲームのため、画像なしでは成立しないことから休止しています。再開の方法を検討中です。</p>'
-            '<p><a href="../">ランダムバレル（スペック一覧）に戻る</a></p>\n</main>')
-    os.makedirs(os.path.join(ROOT, "barrel", "quiz"), exist_ok=True)
-    html = page("バレルゲッサー（一時休止中）", "バレルゲッサーは一時休止しています。", "barrel/quiz/", body, upd, "../../")
-    with open(os.path.join(ROOT, "barrel", "quiz", "index.html"), "w", encoding="utf-8") as fo:
-        fo.write(html)
-    urls.append((SITE + "barrel/quiz/", upd))
-    return
     data = [{"n": x["n"], "b": x["b"], "g": x.get("g"), "w": x.get("w"), "m": x.get("mat"), "l": x.get("len"), "d": x.get("dia"), "p": x["p"], "u": x["u"], "i": x["img"], "pl": x.get("player")} for x in bs]
     js_data = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
     text_mat = aff.get("dartshive_a8mat", "")
@@ -905,7 +924,7 @@ def setting_page(upd, urls):
         for c in col:
             colors.add(c)
         if tg.get("shape") or col:
-            cand.append([x["n"], x["b"], x["g"], x["len"], x["dia"], x["p"], a8(x["u"]), "", tg.get("shape"), col])
+            cand.append([x["n"], x["b"], x["g"], x["len"], x["dia"], x["p"], a8(x["u"]), x.get("img") or "", tg.get("shape"), col, banner_href(x["u"])])
     def shaft_label(s):
         return f'{s["brand"]} {s["series"]} {s.get("size") or ""}'.strip()
     shafts = [[shaft_label(s), s["length_mm"], s["weight_g"]] for s in parts.get("shafts", []) if s.get("length_mm") and s.get("weight_g")]
@@ -914,7 +933,7 @@ def setting_page(upd, urls):
     rings = [[f'{r["brand"]} {r["name"]}', r["weight_g"]] for r in parts.get("rings", []) if r.get("weight_g")]
     js = ("var B=" + json.dumps(cand, ensure_ascii=False) + ",S=" + json.dumps(shafts, ensure_ascii=False)
           + ",F=" + json.dumps(flights, ensure_ascii=False) + ",T=" + json.dumps(tips, ensure_ascii=False)
-          + ",R=" + json.dumps(rings, ensure_ascii=False) + ";" + SETTING_JS)
+          + ",R=" + json.dumps(rings, ensure_ascii=False) + ";var BM=" + json.dumps(banner_mat()) + ";" + SETTING_JS)
     copts = "".join(f'<option value="{e(c)}">{e(c)}</option>' for c in sorted(colors))
     body = ('<header><a href="../">← ダーツコラボ情報まとめ</a>\n<h1>ランダムセッティング</h1>'
             '<p class="lead">重さ・色・形の条件を選ぶと、条件に合うバレルと、シャフト・フライト・ティップ・シャンパンリングの組み合わせをランダムで出します。'
@@ -950,7 +969,7 @@ $('sgo').addEventListener('click',function(){var p=pool(),res=$('sres');
  var b=pick(p),s=pick(S),f=pick(F),t=pick(T),r=pick(R);
  var tl=(b[3]||0)+s[1]+t[1],tw=b[2]+s[2]+f[1]+t[2]+r[1];
  res.innerHTML='<div class="bl"><div class="bb">'+b[1]+'</div><h3>'+b[0]+'</h3>'
- +''
+ +(b[7]&&b[10]?'<a href="'+b[10]+'" target="_blank" rel="nofollow sponsored noopener"><img class="bimg" src="'+b[7]+'" alt=""></a><img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat='+BM+'" alt="">':'')
  +'<p class="sp"><span>バレル単体 <b>'+num(b[2],1)+'g</b></span><span>全長 <b>'+num(b[3],1)+'mm</b></span><span>最大径 <b>'+num(b[4],1)+'mm</b></span>'
  +(b[8]?'<span>形 <b>'+b[8]+'</b></span>':'')+(b[9].length?'<span>色 <b>'+b[9].join('・')+'</b></span>':'')
  +'<span>価格 <b>'+(b[5]?'¥'+b[5].toLocaleString():'—')+'</b></span></p>'
@@ -1092,14 +1111,14 @@ def main():
         xs = sorted((x for x in items if t in x.get("tg", [])), key=lambda x: P(x["s"]) or NOW, reverse=True)
         for x in xs:
             for en in x.get("shops") or []:
-                if len(en) > 2 and en[2] and t in (en[0] or ""):
+                if len(en) > 2 and en[2] and not is_hive_img(en[2]) and t in (en[0] or ""):
                     return en[2]
         for x in xs:
             for en in x.get("shops") or []:
-                if len(en) > 2 and en[2]:
+                if len(en) > 2 and en[2] and not is_hive_img(en[2]):
                     return en[2]
         for x in xs:
-            if x.get("img"):
+            if x.get("img") and not is_hive_img(x["img"]):
                 return x["img"]
         for x in xs:
             for en in x.get("yt") or []:

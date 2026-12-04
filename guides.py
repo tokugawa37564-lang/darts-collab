@@ -171,6 +171,7 @@ GUIDES = [
 <li><strong>2BA</strong>：バレル単体19.2g／全長47.0mm／最大径6.3mm</li>
 <li><strong>STEEL</strong>：バレル単体19.7g／全長48.0mm／最大径6.3mm（2018年4月14日発売）</li>
 </ul>
+<p><a href="https://px.a8.net/svt/ejp?a8mat=4BGWQ7+EPVT6A+2BM0+BWGDT&a8ejpredirect=https%3A%2F%2Fwww.dartshive.jp%2Fshopdetail%2F000000002577%2F" target="_blank" rel="nofollow sponsored noopener"><img src="https://makeshop-multi-images.akamaized.net/dartshive/shopimages/77/25/1_000000002577.jpg" alt="TRiNiDAD Kシリーズ JAMES 2BA" style="max-width:320px;width:100%"></a><img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4BGWQ7+EPVT6A+2BM0+BWGDT" alt=""></p>
 <p>ダーツハイブでは現在どちらも品切れです。<a href="https://www.dartshive.jp/shopdetail/000000002577/" rel="noopener">Kシリーズ JAMES 2BA（ダーツハイブ）</a>／<a href="https://www.dartshive.jp/shopdetail/000000001138/" rel="noopener">Kシリーズ JAMES STEEL（ダーツハイブ）</a></p>
 
 <h2>James Type2（2019年12月21日発売）</h2>
@@ -179,6 +180,7 @@ GUIDES = [
 <li><strong>2BA</strong>：バレル単体20.0g／全長47.0mm／最大径6.3mm</li>
 <li><strong>STEEL</strong>：バレル単体20.5g／全長48.0mm／最大径6.3mm</li>
 </ul>
+<p><a href="https://px.a8.net/svt/ejp?a8mat=4BGWQ7+EPVT6A+2BM0+BWGDT&a8ejpredirect=https%3A%2F%2Fwww.dartshive.jp%2Fshopdetail%2F000000021672%2F" target="_blank" rel="nofollow sponsored noopener"><img src="https://makeshop-multi-images.akamaized.net/dartshive/itemimages/000000021672_svNDfBo.jpg" alt="TRiNiDAD PRO James Type2 2BA" style="max-width:320px;width:100%"></a><img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4BGWQ7+EPVT6A+2BM0+BWGDT" alt=""></p>
 <p>ダーツハイブでは現在どちらも品切れです。<a href="https://www.dartshive.jp/shopdetail/000000021672/" rel="noopener">James Type2 2BA（ダーツハイブ）</a>／<a href="https://www.dartshive.jp/shopdetail/000000021673/" rel="noopener">James Type2 STEEL（ダーツハイブ）</a></p>
 
 <h2>James Type3（2024年2月23日発売）</h2>
@@ -187,6 +189,7 @@ GUIDES = [
 <li><strong>2BA</strong>：タングステン95%／バレル単体20.0g／全長48.0mm／最大径6.3mm／重心センター</li>
 <li><strong>STEEL</strong>：タングステン90%／単体重量20.5g（ポイント含む）／全長48.0mm／最大径6.3mm／重心セミフロント</li>
 </ul>
+<p><a href="https://px.a8.net/svt/ejp?a8mat=4BGWQ7+EPVT6A+2BM0+BWGDT&a8ejpredirect=https%3A%2F%2Fwww.dartshive.jp%2Fshopdetail%2F000000042468%2F" target="_blank" rel="nofollow sponsored noopener"><img src="https://makeshop-multi-images.akamaized.net/dartshive/itemimages/000000042468_mMCXREK.jpg" alt="TRiNiDAD PRO James Type3 2BA" style="max-width:320px;width:100%"></a><img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4BGWQ7+EPVT6A+2BM0+BWGDT" alt=""></p>
 <p>2026年12月時点、ダーツハイブでは2BAが品切れ、<strong>STEELは在庫あり</strong>です。<a href="https://www.dartshive.jp/shopdetail/000000042468/" rel="noopener">James Type3 2BA（ダーツハイブ）</a>／<a href="https://www.dartshive.jp/shopdetail/000000042467/" rel="noopener">James Type3 STEEL（ダーツハイブ）</a></p>
 
 <h2>3世代の共通点と選び方</h2>
@@ -222,9 +225,9 @@ def listing(tags):
             dig = dig[:60] + ("…" if len(dig) > 60 else "")
             im = ""
             for en in i.get("shops") or []:
-                if len(en) > 2 and en[2]:
+                if len(en) > 2 and en[2] and "makeshop" not in en[2] and "akamaized" not in en[2]:
                     im = en[2]; break
-            if not im and i.get("img"):
+            if not im and i.get("img") and "makeshop" not in i["img"] and "akamaized" not in i["img"]:
                 im = i["img"]
             if not im:
                 for en in i.get("yt") or []:
@@ -261,7 +264,7 @@ def main():
             its = sorted((i for i in d["items"] if set(i.get("tg", [])) & set(tags)), key=lambda i: i.get("s") or "", reverse=True)
             for i in its:
                 for en in i.get("shops") or []:
-                    if len(en) > 2 and en[2]:
+                    if len(en) > 2 and en[2] and "makeshop" not in en[2] and "akamaized" not in en[2]:
                         return en[2]
             for i in its:
                 for en in i.get("yt") or []:
@@ -269,8 +272,10 @@ def main():
                     if mm:
                         return f"https://i.ytimg.com/vi/{mm.group(1)}/mqdefault.jpg"
             return ""
-        m = re.search(r'<img[^>]+src="([^"]+)"', body_html)
-        return m.group(1) if m else ""
+        for mm in re.finditer(r'<img[^>]+src="([^"]+)"', body_html):
+            if "makeshop" not in mm.group(1) and "akamaized" not in mm.group(1):
+                return mm.group(1)
+        return ""
     def gcard(slug, t, ds, body_html):
         im = gimg(slug, body_html)
         pic = f'<img src="{e(im)}" alt="" loading="lazy">' if im else '<span class="noimg">🎯</span>'
