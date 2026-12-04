@@ -471,7 +471,7 @@ GA = """<script async src="https://pagead2.googlesyndication.com/pagead/js/adsby
 
 FOOT = """<footer><p>当サイトは個人が運営する非公式のまとめで、各社の公式サイトではありません。期間や内容は変わることがあるので、参加・購入の前に各リンク先の公式ページで確認してください。作品名・商標は各権利者のものです。</p>
 <p>当サイトはアフィリエイトプログラムに参加しており、リンク経由の購入で運営者が紹介料を受け取ることがあります。Amazonのアソシエイトとして、当サイトは適格販売により収入を得ています。</p>
-<p><a href="{up}privacy.html">運営者情報・プライバシーポリシー</a>　<a href="{up}">トップページ</a>　<a href="{up}tag/">作品・ジャンル一覧</a>　<a href="{up}guide/">読み物</a>　<a href="{up}barrel/">ランダムバレル</a>　<a href="{up}barrel/quiz/">バレルゲッサー</a>　<a href="{up}arrange/">アレンジゲーム</a></p>
+<p><a href="{up}privacy.html">運営者情報・プライバシーポリシー</a>　<a href="{up}">トップページ</a>　<a href="{up}tag/">作品・ジャンル一覧</a>　<a href="{up}video/">動画一覧</a>　<a href="{up}guide/">読み物</a>　<a href="{up}barrel/">ランダムバレル</a>　<a href="{up}barrel/quiz/">バレルゲッサー</a>　<a href="{up}arrange/">アレンジゲーム</a></p>
 <p>最終更新：{upd}</p></footer>"""
 
 
@@ -858,6 +858,61 @@ def arrange_page(upd, urls):
         fo.write(html)
     urls.append((SITE + "arrange/", upd))
 
+VIDEO_TYPES = [("アワード", "award", "アワードムービー一覧", "コラボのアワードムービー（ONE BULL・LOW TON・HAT TRICKなど）を全コラボ分まとめて見られるページです。"),
+               ("ライブエフェクト", "liveeffect", "ライブエフェクト一覧", "コラボのライブエフェクト動画を全コラボ分まとめて見られるページです。"),
+               ("テーマ", "theme", "テーマ一覧", "コラボのダーツライブテーマ／ムービーテーマ動画を全コラボ分まとめて見られるページです。"),
+               ("ファンダーツ", "fundarts", "ファンダーツ一覧", "コラボのファンダーツ動画を全コラボ分まとめて見られるページです。")]
+
+
+def video_pages(items, upd, urls):
+    os.makedirs(os.path.join(ROOT, "video"), exist_ok=True)
+    def one(en):
+        t, u, k = (list(en) + ["", "", ""])[:3]
+        prc = en[3] if len(en) > 3 else ""
+        m = _YTID.search(u or "")
+        if not m:
+            return ""
+        vid = m.group(1)
+        cap = (f"<b>{e(k)}</b>" if k else "") + (f"<b class=\"prc\">{e(prc)}</b>" if prc else "") + e(t)
+        return (f'<figure class="ytc"><a class="ytp" href="{e(u)}" target="_blank" rel="noopener" data-yt="{vid}" aria-label="再生：{e(t)}">'
+                f'<img src="https://i.ytimg.com/vi/{vid}/mqdefault.jpg" alt="" loading="lazy"><span class="ytb">▶</span></a>'
+                f"<figcaption>{cap}</figcaption></figure>")
+    hub = []
+    for gname, sl, title, desc in VIDEO_TYPES:
+        secs = []
+        total = 0
+        first_thumb = ""
+        for x in items:
+            vs = [en for en in (x.get("yt") or []) if yt_grp(en) == gname]
+            if not vs:
+                continue
+            total += len(vs)
+            if not first_thumb:
+                m = _YTID.search(vs[0][1] or "")
+                if m:
+                    first_thumb = f"https://i.ytimg.com/vi/{m.group(1)}/mqdefault.jpg"
+            tg = (x.get("tg") or [None])[0]
+            link = f'../../tag/{slug(tg)}/' if tg else "../../"
+            secs.append(f'<h2><a href="{link}">{e(x["t"])}</a>（{len(vs)}本）</h2><div class="ytg">' + "".join(one(en) for en in vs) + "</div>")
+        body = f'''<header><a href="../../">← ダーツコラボ情報まとめ</a>　<a href="../">動画一覧</a>
+<h1>{e(title)}</h1><p class="lead">{e(desc)}全{total}本です。サムネイルをタップするとその場で再生できます。</p></header><main>
+{"".join(secs)}
+</main>'''
+        p = f"video/{sl}/"
+        os.makedirs(os.path.join(ROOT, p), exist_ok=True)
+        with open(os.path.join(ROOT, p, "index.html"), "w", encoding="utf-8") as f:
+            f.write(page(title, desc, p, body, upd, "../../"))
+        urls.append((SITE + p, upd))
+        pic = f'<img src="{e(first_thumb)}" alt="" loading="lazy">' if first_thumb else '<span class="noimg">🎯</span>'
+        hub.append(f'<a class="tcard" href="{sl}/">{pic}<span class="tn2">{e(title)}<small>{total}本</small></span></a>')
+    body = f'''<header><a href="../">← ダーツコラボ情報まとめ</a><h1>動画一覧</h1>
+<p class="lead">コラボの動画を種類ごとにまとめたページの一覧です。アワードムービーだけ、ライブエフェクトだけ、という見方ができます。</p></header><main>
+<div class="tgrid">{"".join(hub)}</div></main>'''
+    with open(os.path.join(ROOT, "video", "index.html"), "w", encoding="utf-8") as f:
+        f.write(page("動画一覧", "ダーツコラボの動画を種類ごとにまとめたページの一覧です。", "video/", body, upd, "../"))
+    urls.append((SITE + "video/", upd))
+
+
 def main():
     d = json.load(open(os.path.join(ROOT, "data.json"), encoding="utf-8"))
     items, aff, upd = d["items"], d.get("aff", {}), d.get("updated", "")
@@ -933,6 +988,7 @@ def main():
             for g in sorted(os.listdir(os.path.join(ROOT, "guide"))):
                 if os.path.exists(os.path.join(ROOT, "guide", g, "index.html")):
                     urls.append((SITE + f"guide/{g}/", upd))
+    video_pages(items, upd, urls)
     barrel_page(upd, urls)
     quiz_page(upd, urls)
     arrange_page(upd, urls)
