@@ -396,7 +396,7 @@ function render(){
   const r=D.filter(x=>(F==="all"||(F==="on"?(x.st==="on"||x.st==="check"):x.st===F))
     &&(K==="all"||(x[K]&&x[K].length))&&(M==="all"||mkOf(x).includes(M))&&(G==="all"||(x.tg||[]).includes(G))
     &&(!q||norm([x.t,...(x.digital||[]),...(x.goods||[]),...(x.other||[]),...(x.pr||[]),x.kw||"",...(x.tg||[]),...x.m.map(m=>(mk[m]||"")+m)].join(" ")).includes(q)))
-   .sort((a,b)=>order[a.st]-order[b.st]||(a.st==="end"?P(b.s)-P(a.s):P(a.s)-P(b.s)));
+   .sort((a,b)=>order[a.st]-order[b.st]||(a.st==="end"?P(b.s)-P(a.s):P(b.s)-P(a.s)));
   const a=r.filter(x=>x.st!=="end"),b=r.filter(x=>x.st==="end");
   const none=`<div class="empty">条件に合うコラボはありません。絞り込みを変えてみてください。</div>`;
   list.innerHTML=a.length?a.map(card).join(""):none;

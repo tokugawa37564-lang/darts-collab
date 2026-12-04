@@ -964,7 +964,7 @@ def video_pages(items, upd, urls):
     os.makedirs(os.path.join(ROOT, "video"), exist_ok=True)
     for x in items:
         x["_st"] = state(x)
-    cur = sorted([x for x in items if x["_st"] != "end"], key=lambda x: P(x["s"]) or NOW)
+    cur = sorted([x for x in items if x["_st"] != "end"], key=lambda x: (P(x["s"]) is not None, P(x["s"]) or NOW), reverse=True)
     past = sorted([x for x in items if x["_st"] == "end"], key=lambda x: P(x["s"]) or NOW, reverse=True)
     items = cur + past
     def one(en):
@@ -1054,7 +1054,7 @@ def main():
         xs = [x for x in items if t in x.get("tg", [])]
         for x in xs:
             x["_st"] = state(x)
-        cur = sorted([x for x in xs if x["_st"] != "end"], key=lambda x: P(x["s"]) or NOW)
+        cur = sorted([x for x in xs if x["_st"] != "end"], key=lambda x: (P(x["s"]) is not None, P(x["s"]) or NOW), reverse=True)
         past = sorted([x for x in xs if x["_st"] == "end"], key=lambda x: P(x["s"]) or NOW, reverse=True)
         years = sorted({P(x["s"]).year for x in xs if P(x["s"])})
         makers = sorted({MK.get(m, m) for x in xs for m in x["m"]})
