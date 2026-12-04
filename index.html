@@ -178,6 +178,12 @@ h2 .ct{font-size:15px;color:var(--sub);font-weight:700;margin-left:8px}
 @media(max-width:520px){.gr{grid-template-columns:minmax(0,1fr);gap:2px;padding:4px 0}.gx .gl{display:none}}
 @media(max-width:420px){.stats{gap:6px}.stat{padding:10px}}
 @media(max-width:600px){.tbl{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;color:var(--sub);font-size:12px}.stack td:empty{display:none}.tbl td.nw{white-space:normal}}
+.frow{display:flex;align-items:flex-start;gap:8px;margin-top:6px}.frow:first-child{margin-top:0}.flab{flex:none;font-size:12px;font-weight:800;color:var(--sub);border:1px solid var(--line);border-radius:6px;padding:2px 8px;margin-top:7px;min-width:5.2em;text-align:center}
+.fbar{position:fixed;left:0;right:0;bottom:0;z-index:80;display:none;gap:8px;justify-content:center;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--line);box-shadow:0 -4px 18px rgba(0,0,0,.22)}
+.fbar.show{display:flex}
+.fbar button{font:inherit;font-weight:800;font-size:16px;padding:13px 26px;border-radius:999px;border:1px solid var(--line);background:var(--chip);color:var(--ink);cursor:pointer}
+.fbar button.primary{background:var(--red);border-color:var(--red);color:#fff}
+body.resmode #sch,body.resmode header.band,body.resmode .jump,body.resmode .bar,body.resmode #tgSec,body.resmode #cat,body.resmode #shopSec,body.resmode #tlSec,body.resmode footer{display:none}
 </style>
 <!-- Google tag (gtag.js) -->
 <script>try{var q=location.search;if(/[?&]notrack=1/.test(q))localStorage.setItem('notrack','1');if(/[?&]notrack=0/.test(q))localStorage.removeItem('notrack');if(localStorage.getItem('notrack')==='1')window['ga-disable-G-WKXVBQMM8J']=true}catch(e){}</script>
@@ -242,23 +248,23 @@ h2 .ct{font-size:15px;color:var(--sub);font-weight:700;margin-left:8px}
 <nav class="jump" aria-label="ページ内リンク"><a href="#sch">スケジュール</a><a href="#now">開催中・予告</a><a href="#past">終了したコラボ</a><a href="#cat">デジコン・ファンダーツ・ダーツセット・カード一覧</a><a href="#shopSec">ダーツ用品</a><a href="#tlSec">年表</a><a href="tag/">作品・ジャンル別</a><a href="guide/">読み物</a><a href="barrel/">ランダムバレル</a></nav>
 <div class="bar">
   <div class="wrap">
-    <div class="chips" id="fs" role="group" aria-label="状態">
+    <div class="frow"><span class="flab">状態</span><div class="chips" id="fs" role="group" aria-label="状態">
       <button data-v="all" aria-pressed="true">すべて</button>
       <button data-v="on" aria-pressed="false">開催中</button>
       <button data-v="soon" aria-pressed="false">予告</button>
       <button data-v="end" aria-pressed="false">終了</button>
-    </div>
-    <div class="chips" id="ks" role="group" aria-label="種類">
+    </div></div>
+    <div class="frow"><span class="flab">種類</span><div class="chips" id="ks" role="group" aria-label="種類">
       <button data-v="all" aria-pressed="true">全種類</button>
       <button data-v="digital" aria-pressed="false">デジタルコンテンツ</button>
       <button data-v="goods" aria-pressed="false">ダーツグッズ</button>
-    </div>
-    <div class="chips" id="ms" role="group" aria-label="メーカー">
+    </div></div>
+    <div class="frow"><span class="flab">メーカー</span><div class="chips" id="ms" role="group" aria-label="メーカー">
       <button data-v="all" aria-pressed="true">全メーカー</button>
       <button data-v="DARTSLIVE" aria-pressed="false">ダーツライブ</button>
       <button data-v="PHOENIX" aria-pressed="false">フェニックス</button>
-    </div>
-    <div class="chips" id="gs" role="group" aria-label="ジャンル">
+    </div></div>
+    <div class="frow"><span class="flab">ジャンル</span><div class="chips" id="gs" role="group" aria-label="ジャンル">
       <button data-v="all" aria-pressed="true">全ジャンル</button>
       <button data-v="アニメ" aria-pressed="false">アニメ</button>
       <button data-v="ゲーム" aria-pressed="false">ゲーム</button>
@@ -272,7 +278,7 @@ h2 .ct{font-size:15px;color:var(--sub);font-weight:700;margin-left:8px}
       <button data-v="スポーツ・人物" aria-pressed="false">スポーツ・人物</button>
       <button data-v="イラスト・クリエイター" aria-pressed="false">イラスト・クリエイター</button>
       <button data-v="ダーツ" aria-pressed="false">ダーツ</button>
-    </div>
+    </div></div>
   </div>
 </div>
 
@@ -324,6 +330,8 @@ h2 .ct{font-size:15px;color:var(--sub);font-weight:700;margin-left:8px}
   <p class="note" id="upd"></p>
 </div></footer>
 
+<div class="fbar" id="fltBar"><button type="button" class="primary" id="fltDone">完了</button></div>
+<div class="fbar" id="resBar"><button type="button" id="resBack">← 条件に戻る</button></div>
 <script>
 {
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -340,6 +348,7 @@ document.addEventListener("click",e=>{const b=e.target.closest(".ytp");if(!b||b.
 const P=s=>new Date(s.length<=10?s+"T00:00:00+09:00":s+":00+09:00");
 const now=new Date();
 const fmt=s=>{const d=P(s);return `${d.getFullYear()}/${d.getMonth()+1}/${d.getDate()}（${"日月火水木金土"[d.getDay()]}）`};
+const fmts=s=>{const d=P(s);return `${d.getMonth()+1}/${d.getDate()}（${"日月火水木金土"[d.getDay()]}）`};
 const days=d=>Math.ceil((d-now)/864e5);
 const mk={DARTSLIVE:"ダーツライブ",PHOENIX:"フェニックス","ダーツハイブ":"グッズ"};
 const label={on:"開催中",soon:"予告",end:"終了",check:"期間要確認"};
@@ -424,11 +433,17 @@ for(const g in groups)document.getElementById(g).addEventListener("click",e=>{co
 document.getElementById("gs").addEventListener("click",()=>tgMark(null));
 document.getElementById("tgGrid").addEventListener("click",e=>{const c=e.target.closest(".tcard");if(!c)return;const v=c.dataset.tg;
   if(G===v){G="all";tgMark(null);press("gs","all")}else{G=v;tgMark(v);gsClear()}
-  render();goTo(document.getElementById("now"))});
+  render()});
 document.addEventListener("click",e=>{const t=e.target.closest(".tg");if(!t)return;e.preventDefault();e.stopPropagation();const v=t.dataset.tg;
   if([...document.querySelectorAll("#gs button")].some(b=>b.dataset.v===v)){G=v;press("gs",v);tgMark(null)}else{G=v;gsClear();tgMark(v)}
-  render();goTo(document.getElementById("tgSec"))},true);
+  render()},true);
 try{const s=JSON.parse(localStorage.getItem("dc-f2")||"null");if(s){const ok=(g,v)=>[...document.querySelectorAll(`#${g} button`)].some(b=>b.dataset.v===v)?v:"all";F=ok("fs",s.F);K=ok("ks",s.K);M=ok("ms",s.M);G=ok("gs",s.G);press("fs",F);press("ks",K);press("ms",M);press("gs",G)}}catch(e){}
+const fltBar=document.getElementById("fltBar"),fltDone=document.getElementById("fltDone"),resBar=document.getElementById("resBar");
+function updDone(){if(document.body.classList.contains("resmode"))return;const n=document.querySelectorAll("#list .card,#listEnd .card").length;fltDone.textContent=`完了（${n}件を見る）`;fltBar.classList.add("show")}
+["fs","ks","ms","gs","tgGrid"].forEach(id=>{const el=document.getElementById(id);if(el)el.addEventListener("click",()=>setTimeout(updDone,0))});
+document.addEventListener("click",e=>{if(e.target.closest(".tg"))setTimeout(updDone,0)},true);
+fltDone.addEventListener("click",()=>{document.body.classList.add("resmode");fltBar.classList.remove("show");resBar.classList.add("show");window.scrollTo(0,0)});
+document.getElementById("resBack").addEventListener("click",()=>{document.body.classList.remove("resmode");resBar.classList.remove("show");document.querySelector(".bar").scrollIntoView()});
 
 
 let A8OK=true,A8T=false;
@@ -465,7 +480,7 @@ function start(data){
   const ending=D.filter(x=>x.st==="on"&&x.e).sort((a,b)=>P(a.e)-P(b.e))[0];
   const msg=[];
   if(up)msg.push(`次のスタート：<strong>${esc(up.t)}</strong> ${fmt(up.s)}（あと${days(P(up.s))}日）`);
-  if(ending)msg.push(`もうすぐ終了：${esc(ending.t)} ${fmt(ending.e)}まで`);
+  if(ending)msg.push(`もうすぐ終了：${esc(ending.t)} ${fmts(ending.e)}まで`);
   document.getElementById("next").innerHTML=msg.join("<br>")||"今は予告中のコラボはありません。";
   try{schedule(data)}catch(e){document.getElementById("sch").hidden=true}
   try{todo(data)}catch(e){console.error(e)}
