@@ -166,7 +166,6 @@ GUIDES = [
 <p>TRiNiDAD（トリニダード）の<strong>James（ジェームス）</strong>は、オーストラリアのプロダーツプレイヤー、<strong>ジェームス・ベイリー選手</strong>のシグネチャーバレルです。初代のKシリーズから、PROシリーズのType2、Type3と世代を重ねてきました。どの世代も<strong>最大径6.3mm・全長47〜48mmのセミロングストレート</strong>という骨格は共通で、「重くて長い王道ストレート」がシリーズの個性です。当サイト管理人が全世代愛用しているバレルでもあります。</p>
 
 <h2>初代：Kシリーズ JAMES（2018年）</h2>
-<p><img src="https://makeshop-multi-images.akamaized.net/dartshive/shopimages/77/25/1_000000002577.jpg" alt="TRiNiDAD Kシリーズ JAMES 2BA" style="max-width:320px;width:100%"></p>
 <p>シリーズの原点です。タングステン90%で、価格は8,963円（税込）でした。幅広のリングカットが全面に入った、クセのない正統派ストレートで、グリップ位置を選ばないのが特徴です。</p>
 <ul>
 <li><strong>2BA</strong>：バレル単体19.2g／全長47.0mm／最大径6.3mm</li>
@@ -175,7 +174,6 @@ GUIDES = [
 <p>ダーツハイブでは現在どちらも品切れです。<a href="https://www.dartshive.jp/shopdetail/000000002577/" rel="noopener">Kシリーズ JAMES 2BA（ダーツハイブ）</a>／<a href="https://www.dartshive.jp/shopdetail/000000001138/" rel="noopener">Kシリーズ JAMES STEEL（ダーツハイブ）</a></p>
 
 <h2>James Type2（2019年12月21日発売）</h2>
-<p><img src="https://makeshop-multi-images.akamaized.net/dartshive/itemimages/000000021672_svNDfBo.jpg" alt="TRiNiDAD PRO James Type2 2BA" style="max-width:320px;width:100%"></p>
 <p>PROシリーズになってタングステン95%に上がり、価格は11,000円（税込）。初代から重量がアップし、カット構成が見直されました。<strong>後方はしっかりかかるリングカット、前方は手離れを良くするために薄めの刻み＋ザラザラ感のあるカット</strong>で、前に持っても安定して飛ばせるバランス設計になっています。</p>
 <ul>
 <li><strong>2BA</strong>：バレル単体20.0g／全長47.0mm／最大径6.3mm</li>
@@ -184,7 +182,6 @@ GUIDES = [
 <p>ダーツハイブでは現在どちらも品切れです。<a href="https://www.dartshive.jp/shopdetail/000000021672/" rel="noopener">James Type2 2BA（ダーツハイブ）</a>／<a href="https://www.dartshive.jp/shopdetail/000000021673/" rel="noopener">James Type2 STEEL（ダーツハイブ）</a></p>
 
 <h2>James Type3（2024年2月23日発売）</h2>
-<p><img src="https://makeshop-multi-images.akamaized.net/dartshive/itemimages/000000042468_mMCXREK.jpg" alt="TRiNiDAD PRO James Type3 2BA" style="max-width:320px;width:100%"></p>
 <p>現行モデルです。価格は11,999円（税込）。スペックの数字はType2とほぼ同じまま、メインカットがリングカットから<strong>ステップカット</strong>に変わり、細やかなカット構成で「吸い付くようなグリップ感」になりました。フロントグリップのジェームス選手に合わせた設計ですが、リアのシャークカットをメイングリップにしても使えます。</p>
 <ul>
 <li><strong>2BA</strong>：タングステン95%／バレル単体20.0g／全長48.0mm／最大径6.3mm／重心センター</li>

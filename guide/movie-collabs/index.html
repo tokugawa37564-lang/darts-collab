@@ -14,18 +14,20 @@ header{background:#111312;color:#eef1ee;padding:28px max(5vw,16px)}header a{colo
 h1{font-size:clamp(26px,6vw,40px);line-height:1.3;margin:10px 0}.lead{color:#c8cfca;max-width:46em}
 main{max-width:860px;margin:0 auto;padding:20px max(5vw,16px) 40px}h2{font-size:22px;margin:32px 0 12px}
 .card{border:1px solid var(--line);border-radius:16px;padding:18px;margin:14px 0;background:var(--card)}
+details.card summary{cursor:pointer;list-style:none;display:block}details.card summary::-webkit-details-marker{display:none}
+.card .sm1{display:flex;gap:10px;align-items:flex-start}.card .sthumb{width:92px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:#1b1b1b}.card .sm1t{display:block;min-width:0}.card .tog2{display:inline-block;margin-top:5px;font-size:12px;color:var(--sub);border:1px solid var(--line);border-radius:999px;padding:1px 10px}.card .tog2::after{content:" ▾"}details.card[open] .tog2{display:none}.card .in{padding-top:6px}
 .top{display:flex;gap:6px;flex-wrap:wrap}.tag{font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px}
 .st-on{background:var(--red);color:#fff}.st-soon{background:var(--green);color:#fff}.st-end,.st-check{background:var(--chip);color:var(--sub)}.mk{border:1px solid var(--line);color:var(--sub)}
-h3{font-size:19px;margin:8px 0 4px;line-height:1.4}.when{color:var(--sub);font-size:14px}
+h3{font-size:16.5px;margin:2px 0 1px;line-height:1.4}.when{color:var(--sub);font-size:14px}
 .tgs{display:flex;flex-wrap:wrap;gap:4px 10px}.tg{color:var(--green);font-size:13px;text-decoration:none}
 .kind{border-top:1px solid var(--line);margin-top:12px;padding-top:10px}.kind h4{margin:0;font-size:14px}.kind ul{margin:6px 0 0;padding-left:1.3em}
 .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.links a{font-size:14px;border:1px solid var(--line);border-radius:10px;padding:8px 12px;text-decoration:none}
 .ad{border-color:#f0c2c6!important}.pr{font-size:10px;border:1px solid var(--line);border-radius:4px;padding:0 4px;margin-right:6px;color:var(--sub)}
-.ytg{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin-top:6px}
+.ytgh{font-size:13px;font-weight:700;color:var(--sub);margin:10px 0 0}.ytg{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin-top:6px}.rfig{margin:8px 0 0}.rfig img{width:100%;border-radius:10px;display:block}.rfig figcaption{font-size:12px;color:var(--sub);margin-top:2px}
 .ytc{margin:0}.ytp{display:block;position:relative;border-radius:8px;overflow:hidden;aspect-ratio:16/9;background:#1b1b1b}
 .ytp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .ytb{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:52px;height:36px;border-radius:10px;background:#e00;color:#fff;font-size:16px;line-height:36px;text-align:center;box-shadow:0 2px 8px rgba(0,0,0,.4)}
-.ytc figcaption{font-size:12.5px;line-height:1.45;margin-top:4px}.ytc figcaption b{font-size:11px;border:1px solid var(--line);border-radius:4px;padding:0 4px;margin-right:4px;color:var(--sub)}
+.ytc figcaption{font-size:12.5px;line-height:1.45;margin-top:4px}.ytc figcaption b{font-size:11px;border:1px solid var(--line);border-radius:4px;padding:0 4px;margin-right:4px;color:var(--sub)}.ytc figcaption b.prc{background:#f2b31b;color:#111;border-color:#f2b31b;font-weight:700}
 .ytm{margin-top:6px}.ytm>summary{cursor:pointer;font-size:13px;color:var(--sub);display:inline-block;border:1px solid var(--line);border-radius:999px;padding:3px 12px}
 .shops{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
 .shop{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:10px;padding:6px 10px 6px 6px;text-decoration:none;font-size:14px}
@@ -48,21 +50,21 @@ footer{border-top:1px solid var(--line);padding:24px max(5vw,16px);font-size:13p
 <p>当サイトで確認できたものを、<strong>新しい順に21件</strong>のせています。くわしい内容（デジタルコンテンツ・グッズ・期間）は、タイトルを押すとトップページの該当コラボに移動して見られます。</p>
 <h2>2026年</h2><ul>
 <li class="lrow"><img src="https://i.ytimg.com/vi/0FIb2j9E6sE/mqdefault.jpg" alt="" loading="lazy"><div><a href="../../#c-targetmarvel"><b>MARVEL × TARGET コラボレーションコレクション（スパイダーマン・アイアンマン・ハルクほか）</b></a>（ダーツハイブ・2026/11/21〜）</div></li>
-<li class="lrow"><img src="https://makeshop-multi-images.akamaized.net/dartshive/shopimages/42/91/1_000000059142.jpg" alt="" loading="lazy"><div><a href="../../#c-baymax"><b>Disney Collection『ベイマックス』ダーツライブカード</b></a>（ダーツハイブ・2026/11/18〜）<br><span style="font-size:14px;color:var(--sub)">カードごとに異なるライブエフェクトとダーツライブテーマ</span></div></li>
+<li class="lrow"><img src="https://i.ytimg.com/vi/XNkXxd9fMQk/mqdefault.jpg" alt="" loading="lazy"><div><a href="../../#c-baymax"><b>Disney Collection『ベイマックス』ダーツライブカード</b></a>（ダーツハイブ・2026/11/18〜）<br><span style="font-size:14px;color:var(--sub)">カードごとに異なるライブエフェクトとダーツライブテーマ</span></div></li>
 <li class="lrow"><img src="https://prcdn.freetls.fastly.net/release_image/75275/159/75275-159-8893f7ec2d3bea10a8d11480df6c9a2c-1467x829.jpg?format=jpeg&amp;amp;auto=webp&amp;amp;fit=bounds&amp;amp;width=2400&amp;amp;height=1260" alt="" loading="lazy"><div><a href="../../#c-godzilla"><b>快活CLUB×映画『ゴジラ-0.0』ダーツコラボキャンペーン</b></a>（DARTSLIVE・2026/11/04〜）<br><span style="font-size:14px;color:var(--sub)">ダーツライブ設置の快活CLUB（240店舗）で『ゴジラ-0.0』501を配信。2名以上で累計5回プレイすると限定のダーツ…</span></div></li>
-<li class="lrow"><img src="https://i.ytimg.com/vi/SKmTBnOHaec/mqdefault.jpg" alt="" loading="lazy"><div><a href="../../#c-waral"><b>映画『藁にもすがる獣たち』コラボ</b></a>（PHOENIX・2026/09/03〜）<br><span style="font-size:14px;color:var(--sub)">全国のBULLの合計が1億回で、参加者全員にSCREEN・BULL EFFECT・BULL SOUND</span></div></li>
-<li class="lrow"><img src="https://i.ytimg.com/vi/XB2ba0M5KK4/mqdefault.jpg" alt="" loading="lazy"><div><a href="../../#c-rider2"><b>『仮面ライダー』第二弾コラボ</b></a>（DARTSLIVE・2026/09/01〜）<br><span style="font-size:14px;color:var(--sub)">仮面ライダーのデジタルコンテンツ第二弾（ライブエフェクトなど）をCoinストアで販売</span></div></li>
-<li class="lrow"><img src="https://makeshop-multi-images.akamaized.net/dartshive/shopimages/76/80/1_000000058076.jpg" alt="" loading="lazy"><div><a href="../../#c-toystory"><b>Pixar Collection『トイ・ストーリー』ダーツグッズ</b></a>（ダーツハイブ・2026/08/04〜）<br><span style="font-size:14px;color:var(--sub)">カード・セットにライブエフェクトとダーツライブテーマ</span></div></li>
-<li class="lrow"><img src="https://i.ytimg.com/vi/b5zl0e90aQ8/mqdefault.jpg" alt="" loading="lazy"><div><a href="../../#c-keroro"><b>『新劇場版☆ケロロ軍曹』コラボ</b></a>（PHOENIX・2026/06/05〜）<br><span style="font-size:14px;color:var(--sub)">ミッション達成でケロロ小隊のSCREEN、MARK EFFECT、BULL SET、TRIPLE SET</span></div></li>
-<li class="lrow"><img src="https://i.ytimg.com/vi/aKOqA7BJ-LU/mqdefault.jpg" alt="" loading="lazy"><div><a href="../../#c-rider1"><b>『仮面ライダー』コラボ</b></a>（DARTSLIVE・2026/05/25〜）<br><span style="font-size:14px;color:var(--sub)">『仮面ライダークウガ』『仮面ライダーアギト』のアワードムービー全8種</span></div></li>
+<li class="lrow"><img src="https://i.ytimg.com/vi/SKmTBnOHaec/mqdefault.jpg" alt="" loading="lazy"><div><a href="../../#c-waral"><b>映画『藁にもすがる獣たち』コラボ</b></a>（PHOENIX・2026/09/03〜）<br><span style="font-size:14px;color:var(--sub)">全国のBULLの合計が1億回で、参加者全員にSCREEN・BULL EFFECT・BULL SOUNDがもらえる</span></div></li>
+<li class="lrow"><img src="https://i.ytimg.com/vi/sFR18us1Aks/mqdefault.jpg" alt="" loading="lazy"><div><a href="../../#c-rider2"><b>『仮面ライダー』第二弾コラボ</b></a>（DARTSLIVE・2026/09/01〜）<br><span style="font-size:14px;color:var(--sub)">仮面ライダーのデジタルコンテンツ第二弾（ライブエフェクトなど）をCoinストアで販売</span></div></li>
+<li class="lrow"><img src="https://i.ytimg.com/vi/ms1M2A6OYKc/mqdefault.jpg" alt="" loading="lazy"><div><a href="../../#c-toystory"><b>Pixar Collection『トイ・ストーリー』ダーツグッズ</b></a>（ダーツハイブ・2026/08/04〜）<br><span style="font-size:14px;color:var(--sub)">カード・セットにライブエフェクトとダーツライブテーマ</span></div></li>
+<li class="lrow"><img src="https://i.ytimg.com/vi/gPQvp3X45fE/mqdefault.jpg" alt="" loading="lazy"><div><a href="../../#c-keroro"><b>『新劇場版☆ケロロ軍曹』コラボ</b></a>（PHOENIX・2026/06/05〜）<br><span style="font-size:14px;color:var(--sub)">ミッション達成でケロロ小隊のSCREEN、MARK EFFECT、BULL SET、TRIPLE SET</span></div></li>
+<li class="lrow"><img src="https://i.ytimg.com/vi/d4cPyGwTIZk/mqdefault.jpg" alt="" loading="lazy"><div><a href="../../#c-rider1"><b>『仮面ライダー』コラボ</b></a>（DARTSLIVE・2026/05/25〜）<br><span style="font-size:14px;color:var(--sub)">『仮面ライダークウガ』『仮面ライダーアギト』のアワードムービー全8種</span></div></li>
 </ul>
 <h2>2025年</h2><ul>
-<li class="lrow"><img src="https://makeshop-multi-images.akamaized.net/dartshive/shopimages/52/29/1_000000052952.jpg" alt="" loading="lazy"><div><a href="../../#c-zoo"><b>Disney Zootopia ダーツセット</b></a>（ダーツハイブ・2025/11/27〜）</div></li>
-<li class="lrow"><img src="https://i.ytimg.com/vi/niR3PmWHAD8/mqdefault.jpg" alt="" loading="lazy"><div><a href="../../#c-jurassic"><b>映画『ジュラシック・ワールド／復活の大地』コラボ</b></a>（DARTSLIVE・2025/10/09〜）<br><span style="font-size:14px;color:var(--sub)">「陸・海・空」の恐竜のライブエフェクト全2種、ムービーテーマ全2種</span></div></li>
+<li class="lrow"><img src="https://i.ytimg.com/vi/Hpr7cRBuHp8/mqdefault.jpg" alt="" loading="lazy"><div><a href="../../#c-zoo"><b>Disney Zootopia ダーツセット</b></a>（ダーツハイブ・2025/11/27〜）<br><span style="font-size:14px;color:var(--sub)">ダーツセット付属のダーツライブカードにライブエフェクト（ゼロワン/クリケット）とダーツライブテーマを収録</span></div></li>
+<li class="lrow"><img src="https://i.ytimg.com/vi/niR3PmWHAD8/mqdefault.jpg" alt="" loading="lazy"><div><a href="../../#c-jurassic"><b>映画『ジュラシック・ワールド／復活の大地』コラボ</b></a>（DARTSLIVE・2025/10/09〜）<br><span style="font-size:14px;color:var(--sub)">「陸・海・空」の恐竜のライブエフェクト全2種、ムービーテーマ全2種、アワードムービー全8種を販売</span></div></li>
 </ul>
 <h2>2024年</h2><ul>
 <li class="lrow"><img src="https://i.ytimg.com/vi/mhReVlq6Rd0/mqdefault.jpg" alt="" loading="lazy"><div><a href="../../#c-sonicshadow"><b>『ソニック × シャドウ ジェネレーションズ』『ソニック × シャドウ TOKYO MISSION』コラボ</b></a>（DARTSLIVE・2024/12/12〜）<br><span style="font-size:14px;color:var(--sub)">ゲーム版・映画版それぞれのアワードムービー（各3種）、ライブエフェクト、ムービーテーマ、ピクチャーテーマを販売</span></div></li>
-<li class="lrow"><img src="https://makeshop-multi-images.akamaized.net/dartshive/shopimages/83/57/1_000000045783.jpg" alt="" loading="lazy"><div><a href="../../#c-minion"><b>ミニオン（怪盗グルー）コラボグッズ</b></a>（ダーツハイブ・2024/08/16〜）</div></li>
+<li class="lrow"><div><a href="../../#c-minion"><b>ミニオン（怪盗グルー）コラボグッズ</b></a>（ダーツハイブ・2024/08/16〜）</div></li>
 </ul>
 <h2>2021年</h2><ul>
 <li class="lrow"><img src="https://i.ytimg.com/vi/UkKpr12jKEE/mqdefault.jpg" alt="" loading="lazy"><div><a href="../../#c-mhmovie"><b>『映画 モンスターハンター』コラボキャンペーン</b></a>（DARTSLIVE・2021/03/22〜）<br><span style="font-size:14px;color:var(--sub)">第1弾（3/22〜4/26）：ダーツライブ有料会員は特設ページから限定ダーツライブテーマを取得</span></div></li>
@@ -76,7 +78,7 @@ footer{border-top:1px solid var(--line);padding:24px max(5vw,16px);font-size:13p
 <li class="lrow"><img src="https://i.ytimg.com/vi/F6Su1P65xVE/mqdefault.jpg" alt="" loading="lazy"><div><a href="../../#c-fatehf"><b>DARTSLIVE×劇場版「Fate/stay night [Heaven&#x27;s Feel]」キャンペーン</b></a>（DARTSLIVE・2019/01/10〜）<br><span style="font-size:14px;color:var(--sub)">SEASON 1（1/10〜1/30）：ダーツライブ3の「CENTER COUNT-UP」で累計30,000点を出すと限…</span></div></li>
 </ul>
 <h2>2018年</h2><ul>
-<li class="lrow"><img src="https://makeshop-multi-images.akamaized.net/dartshive/shopimages/81/13/1_000000001381.jpg" alt="" loading="lazy"><div><a href="../../#c-ultra"><b>ウルトラダーツ（ウルトラセブン・ゼットン）</b></a>（ダーツハイブ・2018/02/14〜）</div></li>
+<li class="lrow"><img src="https://i.ytimg.com/vi/TXPfqpBzPVM/mqdefault.jpg" alt="" loading="lazy"><div><a href="../../#c-ultra"><b>ウルトラダーツ（ウルトラセブン・ゼットン）</b></a>（ダーツハイブ・2018/02/14〜）</div></li>
 </ul>
 <h2>2015年</h2><ul>
 <li class="lrow"><img src="https://i.ytimg.com/vi/qIJyRPS2uEs/mqdefault.jpg" alt="" loading="lazy"><div><a href="../../#c-aot2"><b>劇場版『進撃の巨人』後編〜自由の翼〜 コラボ</b></a>（DARTSLIVE・2015/06/25〜）<br><span style="font-size:14px;color:var(--sub)">期間限定ゲーム「巨人討伐作戦-撃-」（7/1〜7/31）。討伐数に応じて限定テーマやアワードムービー</span></div></li>
@@ -89,6 +91,7 @@ footer{border-top:1px solid var(--line);padding:24px max(5vw,16px);font-size:13p
 <p class="back"><a href="../">読み物一覧へ</a>　<a href="../../tag/">作品・ジャンル別まとめへ</a></p></main><script>(function(){var i=new Image();i.onerror=function(){document.querySelectorAll('a[href*="a8ejpredirect="]').forEach(function(a){var m=a.href.match(/a8ejpredirect=([^&]+)/);if(m){a.href=a.dataset.direct||decodeURIComponent(m[1]);var p=a.querySelector(".pr");if(p)p.remove()}})};i.src="https://www12.a8.net/0.gif?a8mat=4BGWQ7+EPVT6A+2BM0+BW8O2"})();</script>
 <footer><p>当サイトは個人が運営する非公式のまとめで、各社の公式サイトではありません。期間や内容は変わることがあるので、参加・購入の前に各リンク先の公式ページで確認してください。作品名・商標は各権利者のものです。</p>
 <p>当サイトはアフィリエイトプログラムに参加しており、リンク経由の購入で運営者が紹介料を受け取ることがあります。Amazonのアソシエイトとして、当サイトは適格販売により収入を得ています。</p>
-<p><a href="../../privacy.html">運営者情報・プライバシーポリシー</a>　<a href="../../">トップページ</a>　<a href="../../tag/">作品・ジャンル一覧</a>　<a href="../../guide/">読み物</a>　<a href="../../barrel/">ランダムバレル</a>　<a href="../../barrel/quiz/">バレルゲッサー</a>　<a href="../../arrange/">アレンジゲーム</a></p>
+<p><a href="../../privacy.html">運営者情報・プライバシーポリシー</a>　<a href="../../">トップページ</a>　<a href="../../tag/">作品・ジャンル一覧</a>　<a href="../../video/">動画一覧</a>　<a href="../../guide/">読み物</a>　<a href="../../setting/">ランダムセッティング</a>　<a href="../../barrel/">ランダムバレル</a>　<a href="../../barrel/quiz/">バレルゲッサー</a>　<a href="../../arrange/">アレンジゲーム</a></p>
 <p>最終更新：2026-12-03</p></footer>
+<script>(function(){function sw(b,ap){if(!b.isConnected)return;var f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+b.dataset.yt+(ap?"?autoplay=1&rel=0&playsinline=1":"?rel=0&playsinline=1");f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.title=b.getAttribute("aria-label")||"YouTube";f.className="ytf";b.replaceWith(f)}var io="IntersectionObserver" in window?new IntersectionObserver(function(es){es.forEach(function(en){if(!en.isIntersecting)return;io.unobserve(en.target);var b=en.target,im=b.querySelector("img");if(!im)return;if(im.complete&&im.naturalWidth)sw(b,false);else im.addEventListener("load",function(){sw(b,false)},{once:true})})},{rootMargin:"200px"}):null;document.querySelectorAll(".ytp[data-yt]").forEach(function(b){if(io)io.observe(b)});document.addEventListener("click",function(ev){var b=ev.target.closest(".ytp[data-yt]");if(!b)return;ev.preventDefault();ev.stopPropagation();sw(b,true)},true)})();</script>
 </body></html>
