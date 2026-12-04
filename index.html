@@ -496,8 +496,8 @@ function todo(data){
   const soonLim=new Date(+now+7*864e5);
   const list=D.filter(x=>x.st==="on"||x.st==="check"||(x.st==="soon"&&P(x.s)<=soonLim));
   const row=x=>{const L=[],dg=x.digital||[],gd=x.goods||[];
-    if(x.todo&&x.todo.length){x.todo.forEach(o=>{if(o.e&&P(o.e)<now)return;const defl=o.k==="gd"?(x.shops||[]).map(shopSm).join(" "):(o.k==="lt"||o.k==="fd")?lotLink(x,o.t):"";const h=o.u?(/\.(jpe?g|png|webp)(\?|#|$)/i.test(o.u)?`<img class="timg" src="${esc(o.u)}" alt="" loading="lazy">`:lnk(o.u,o.ul||(isX(o.u)?"𝕏 応募の投稿":"公式ページ"))):defl;
-      const os=o.s&&P(o.s)>now?{s:o.s,S:P(o.s)}:null;L.push([o.k,"",o.t,h,o.e?P(o.e):null,os,o.e,o.pt!=null?o.pt:((o.s||o.e)?"":null),o.r,o.w,o.imgs||null])})}
+    if(x.todo&&x.todo.length){x.todo.forEach(o=>{if(o.e&&P(o.e)<now)return;let gdt=null;if(o.k==="gd"&&!o.e){gdt=new Date(+(o.s?P(o.s):P(x.s))+SALE_DAYS*864e5);if(gdt<now)return}const defl=o.k==="gd"?(x.shops||[]).map(shopSm).join(" "):(o.k==="lt"||o.k==="fd")?lotLink(x,o.t):"";const h=o.u?(/\.(jpe?g|png|webp)(\?|#|$)/i.test(o.u)?`<img class="timg" src="${esc(o.u)}" alt="" loading="lazy">`:lnk(o.u,o.ul||(isX(o.u)?"𝕏 応募の投稿":"公式ページ"))):defl;
+      const os=o.s&&P(o.s)>now?{s:o.s,S:P(o.s)}:null;L.push([o.k,"",o.t,h,o.e?P(o.e):gdt,os,o.e||(gdt?new Date(+gdt+9*36e5).toISOString().slice(0,16):o.e),o.pt!=null?o.pt:((o.s||o.e)?"":null),o.r,o.w,o.imgs||null])})}
     else{
     dg.filter(t=>/もらえ|プレゼント|獲得|特典|プレイ|累計|ポイント|シリアル|無料/.test(t)&&!/販売|再販|各\d|ファンダーツ|付属|カードに|カードごと|0Coin|会員/.test(t)).slice(0,2).forEach(t=>L.push(["pl","🎮遊ぶ",t]));
     (FD[x.id]||[]).forEach(f=>L.push(["fd","🎯ファンダーツ",`${f.how}${f.until?`（${f.until}）`:""}`,f.u?lnk(f.u,"公式ページ"):(f.x?lnk(f.x,"𝕏 該当の投稿"):lotLink(x))]));
@@ -506,7 +506,7 @@ function todo(data){
     if(x.sub&&P(x.sub.e)>now&&x.sub.e!==x.e)L.push(["dl","⏰締め切り",`${x.sub.t}：${md(x.sub.e)}まで`,"",P(x.sub.e)]);
     {const pc=(x.pr||[]).filter(t=>/Coin|デジコン|デジタルコンテンツ/.test(t)&&!/^0Coin|無料/.test(t));const ds=dg.filter(t=>/販売|再販/.test(t));if(pc.length||ds.length)L.push(["dc","💿買う",pc.length?pc.slice(0,2).join("／"):ds[0].replace(/^【[^】]*】/,"")])}
     const sales=gd.filter(t=>/^【(予約販売|受注販売|販売|会場販売|会場先行販売|店舗販売)】|発売|販売中/.test(t));
-    if(sales.length||(x.shops||[]).length){const sh=(x.shops||[]).map(shopSm).join(" ");L.push(["gd","🛒買う",(sales[0]||"グッズ販売中").replace(/^【[^】]*】/,""),sh])}
+    if(sales.length||(x.shops||[]).length){const sh=(x.shops||[]).map(shopSm).join(" ");const gE=new Date(+P(x.s)+SALE_DAYS*864e5);if(gE>now)L.push(["gd","🛒買う",(sales[0]||"グッズ販売中").replace(/^【[^】]*】/,""),sh,gE,null,new Date(+gE+9*36e5).toISOString().slice(0,16)])}
     }
     const ph=(x.ph||[]).map(p=>({...p,S:P(p.s),E:P(p.e)})),cur=ph.find(p=>p.S<=now&&now<p.E),nxt=ph.filter(p=>p.S>now).sort((a,b)=>a.S-b.S)[0];
     if(nxt)L.push(["nx","🔜次の弾",`${nxt.t}：${md(nxt.s)}〜${md(nxt.e)}${nxt.d?"　"+nxt.d:""}`,"",null,nxt]);
