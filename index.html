@@ -369,8 +369,8 @@ const card=x=>{
   if(x.sub&&P(x.sub.e)>now)alert=`<div class="alert"><b>${esc(x.sub.t)}</b>：${fmt(x.sub.e)}まで（あと${days(P(x.sub.e))}日）</div>`;
   const showD=K!=="goods",showG=K!=="digital";
   const shopQ=x.goods&&x.goods.length&&x.st!=="soon"?kwOf(x):null;
-  const hero=((x.yt||[]).length&&ytId(x.yt[0][1])?"https://i.ytimg.com/vi/"+ytId(x.yt[0][1])+"/hqdefault.jpg":"")||(x.img&&!HV.test(x.img)?x.img:"")||((x.shops||[]).find(s=>s[2]&&!HV.test(s[2]))||[])[2]||"";
-  const th1=((x.yt||[]).length&&ytId(x.yt[0][1])?"https://i.ytimg.com/vi/"+ytId(x.yt[0][1])+"/mqdefault.jpg":"")||(x.img&&!HV.test(x.img)?x.img:"")||((x.shops||[]).find(s=>s[2]&&!HV.test(s[2]))||[])[2]||"";
+  const hero=(x.img&&!HV.test(x.img)?x.img:"")||((x.yt||[]).length&&ytId(x.yt[0][1])?"https://i.ytimg.com/vi/"+ytId(x.yt[0][1])+"/hqdefault.jpg":"")||((x.shops||[]).find(s=>s[2]&&!HV.test(s[2]))||[])[2]||"";
+  const th1=(x.img&&!HV.test(x.img)?x.img:"")||((x.yt||[]).length&&ytId(x.yt[0][1])?"https://i.ytimg.com/vi/"+ytId(x.yt[0][1])+"/mqdefault.jpg":"")||((x.shops||[]).find(s=>s[2]&&!HV.test(s[2]))||[])[2]||"";
   const head=`<span class="sm1">${th1?`<img class="sthumb" src="${esc(th1)}" alt="" loading="lazy">`:""}<span class="sm1t"><span class="top"><span class="tag st-${x.st}">${lab(x)}</span>${x.m.map(m=>`<span class="tag mk">${esc(mk[m]||m)}</span>`).join("")}</span><h3>${esc(x.t)}</h3><span class="when">${when} ${left}</span>${(x.tg||[]).length?`<span class="tgs">${x.tg.map(t=>`<button type="button" class="tg" data-tg="${esc(t)}">#${esc(t)}</button>`).join("")}</span>`:""}<span class="tog2">詳しく</span></span></span>`;
   const inl=new Set((JSON.stringify([x.digital||[],x.goods||[],x.other||[],x.pr||[]]).match(/https?:\/\/[^"\s\\)]+/g)||[]));
   const seenL=new Set();
@@ -440,10 +440,10 @@ function gsClear(){for(const b of document.querySelectorAll("#gs button"))b.setA
 function goTo(el){if(!el)return;el.scrollIntoView({block:"start"});const br=document.querySelector(".bar");if(br&&getComputedStyle(br).position==="sticky")scrollBy(0,-(br.offsetHeight+12))}
 function repImgT(t,items){
   const xs=items.filter(x=>(x.tg||[]).includes(t)).sort((a,b)=>(b.s?+P(b.s):0)-(a.s?+P(a.s):0));
-  for(const x of xs)for(const en of x.yt||[]){const m=String(en[1]||"").match(/[?&]v=([\w-]{11})|youtu\.be\/([\w-]{11})|embed\/([\w-]{11})/);if(m)return "https://i.ytimg.com/vi/"+(m[1]||m[2]||m[3])+"/mqdefault.jpg"}
-  for(const x of xs)if(x.img&&!HV.test(x.img))return x.img;
   for(const x of xs)for(const en of x.shops||[])if(en.length>2&&en[2]&&!HV.test(en[2])&&(en[0]||"").includes(t))return en[2];
   for(const x of xs)for(const en of x.shops||[])if(en.length>2&&en[2]&&!HV.test(en[2]))return en[2];
+  for(const x of xs)if(x.img&&!HV.test(x.img))return x.img;
+  for(const x of xs)for(const en of x.yt||[]){const m=String(en[1]||"").match(/[?&]v=([\w-]{11})|youtu\.be\/([\w-]{11})|embed\/([\w-]{11})/);if(m)return "https://i.ytimg.com/vi/"+(m[1]||m[2]||m[3])+"/mqdefault.jpg"}
   return ""}
 function buildTg(items){
   const cnt=new Map();items.forEach(x=>(x.tg||[]).forEach(t=>cnt.set(t,(cnt.get(t)||0)+1)));
@@ -516,7 +516,7 @@ function todo(data){
     return L.map(([k,l,t,h,dt,np,es,pt,r,w,im])=>({k,l,t,h,x,w,im,r:k==="nx"&&np?`${np.t||""}スタート`:r,p:k==="nx"?"":pt!=null?pt:(cur?cur.t:""),dl:np?`<b class="g">${md(np.s)}から</b>（あと${days(np.S)}日）`:dt?`<b>〜${md(es||x.sub.e)}</b>（あと${days(dt)}日）`:dl,o:np?+np.S:(x.st==="soon"?1e15:0)+ +(dt||e)}))};
   const YK={pl:["プレイ特典"],fd:["ファンダーツ"],dc:["デジコン"],gd:["グッズ特典","商品"]};
   const CATS=[["pl","🎮 プレイして貰う"],["fd","🎯 ファンダーツ"],["lt","🎁 応募・抽選"],["dl","⏰ 締め切り"],["dc","💿 デジコンを買う"],["gd","🛒 グッズを買う"],["nx","🔜 これから始まる弾"]];
-  const th=(x,k)=>{const ov=x.th&&x.th[k];if(ov)return ov;const PK={pl:["ライブエフェクト","テーマ","プレイ特典","ファンダーツ"],fd:["ファンダーツ"],dc:["デジコン"],gd:["商品","グッズ特典"],lt:["グッズ特典","プレイ特典","ファンダーツ"]}[k]||[];const vs=x.yt||[];const hit=PK.map(kd=>vs.find(v=>v[2]===kd)).find(Boolean)||(k==="pl"?vs.find(v=>/ライブエフェクト|テーマ/.test(v[0])):null);if(hit&&ytId(hit[1]))return "https://i.ytimg.com/vi/"+ytId(hit[1])+"/mqdefault.jpg";return (vs.length&&ytId(vs[0][1])?"https://i.ytimg.com/vi/"+ytId(vs[0][1])+"/mqdefault.jpg":"")||(x.img&&!HV.test(x.img)?x.img:"")||((x.shops||[]).find(s=>s[2]&&!HV.test(s[2]))||[])[2]||""};
+  const th=(x,k)=>{const ov=x.th&&x.th[k];if(ov)return ov;const PK={pl:["ライブエフェクト","テーマ","プレイ特典","ファンダーツ"],fd:["ファンダーツ"],dc:["デジコン"],gd:["商品","グッズ特典"],lt:["グッズ特典","プレイ特典","ファンダーツ"]}[k]||[];const vs=x.yt||[];const hit=PK.map(kd=>vs.find(v=>v[2]===kd)).find(Boolean)||(k==="pl"?vs.find(v=>/ライブエフェクト|テーマ/.test(v[0])):null);if(hit&&ytId(hit[1]))return "https://i.ytimg.com/vi/"+ytId(hit[1])+"/mqdefault.jpg";return (x.img&&!HV.test(x.img)?x.img:"")||(vs.length&&ytId(vs[0][1])?"https://i.ytimg.com/vi/"+ytId(vs[0][1])+"/mqdefault.jpg":"")||((x.shops||[]).find(s=>s[2]&&!HV.test(s[2]))||[])[2]||""};
   const cut=t=>t.length>70?t.slice(0,68)+"…":t;
   const fmtT=t=>{const i=t.indexOf("→");const post=/投稿|ポスト|ツイート/.test(t);const hl=s=>{let h=esc(s);if(post)h=h.replace(/#([^\s#「」、。・/]+)/g,(m,g)=>`<a href="https://twitter.com/intent/tweet?text=${encodeURIComponent("#"+g)}" target="_blank" rel="noopener">#${g}</a>`);return h};if(i<0)return `<b class="rw">${hl(t)}</b>`;return `<b class="rw">${hl(t.slice(i+1).trim())}</b><span class="cd">${hl(t.slice(0,i).trim())}</span>`};
   const out=m=>{const all=list.filter(x=>genreOf(x)===m).flatMap(row);
