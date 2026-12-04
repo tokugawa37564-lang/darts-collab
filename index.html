@@ -531,7 +531,7 @@ function todo(data){
     const e=cur?cur.E:end(x);
     if(cur)x._ph=cur.t;
     const dl=cur?`<b>〜${md(cur.e)}</b>（あと${days(cur.E)}日）`:x.st==="soon"?`<b class="g">${md(x.s)}から</b>（あと${days(P(x.s))}日）`:x.e?`<b>〜${md(x.e)}</b>（あと${days(e)}日）`:`<b>発売中</b>`;
-    return L.map(([k,l,t,h,dt,np,es,pt,r,w,im])=>({k,l,t,h,x,w,im,r:k==="nx"&&np?`${np.t||""}スタート`:r,p:k==="nx"?"":pt!=null?pt:(cur?cur.t:""),dl:np?`<b class="g">${md(np.s)}から</b>（あと${days(np.S)}日）`:dt?`<b>〜${md(es||x.sub.e)}</b>（あと${days(dt)}日）`:dl,o:np?+np.S:(x.st==="soon"?1e15:0)+ +(dt||e)}))};
+    return L.map(([k,l,t,h,dt,np,es,pt,r,w,im])=>({k,l,t,h,x,w,im,r:k==="nx"&&np?`${np.t||""}スタート`:r,p:k==="nx"?"":pt!=null?pt:(cur?cur.t:""),dl:k==="gd"?`<b>発売中</b>`:np?`<b class="g">${md(np.s)}から</b>（あと${days(np.S)}日）`:dt?`<b>〜${md(es||x.sub.e)}</b>（あと${days(dt)}日）`:dl,o:np?+np.S:(x.st==="soon"?1e15:0)+ +(dt||e)}))};
   const YK={pl:["プレイ特典"],fd:["ファンダーツ"],dc:["デジコン"],gd:["グッズ特典","商品"]};
   const CATS=[["pl","🎮 プレイして貰う"],["fd","🎯 ファンダーツ"],["lt","🎁 応募・抽選"],["dl","⏰ 締め切り"],["dc","💿 デジコンを買う"],["gd","🛒 グッズを買う"],["nx","🔜 これから始まる弾"]];
   const th=(x,k)=>{const ov=x.th&&x.th[k];if(ov)return ov;const PK={pl:["ライブエフェクト","テーマ","プレイ特典","ファンダーツ"],fd:["ファンダーツ"],dc:["デジコン"],gd:["商品","グッズ特典"],lt:["グッズ特典","プレイ特典","ファンダーツ"]}[k]||[];const vs=x.yt||[];const hit=PK.map(kd=>vs.find(v=>v[2]===kd)).find(Boolean)||(k==="pl"?vs.find(v=>/ライブエフェクト|テーマ/.test(v[0])):null);if(hit&&ytId(hit[1]))return "https://i.ytimg.com/vi/"+ytId(hit[1])+"/mqdefault.jpg";return (x.img&&!HV.test(x.img)?x.img:"")||(vs.length&&ytId(vs[0][1])?"https://i.ytimg.com/vi/"+ytId(vs[0][1])+"/mqdefault.jpg":"")||((x.shops||[]).find(s=>s[2]&&!HV.test(s[2]))||[])[2]||""};
