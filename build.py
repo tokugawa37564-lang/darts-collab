@@ -11,7 +11,7 @@ SITE = "https://darts-collab.com/"
 JST = timezone(timedelta(hours=9))
 NOW = datetime.now(JST)
 SALE_DAYS = 30
-MIN_ITEMS = 2  # 作品タグはこの件数以上でページを作る
+MIN_ITEMS = 1  # タグは1件から全部ページを作る（城丘の指示で全件表示）
 
 GENRES = ["アニメ", "ゲーム", "キャラクター", "映画", "VTuber", "特撮", "お店", "パチスロ",
           "食べ物・飲み物", "スポーツ・人物", "イラスト・クリエイター", "ダーツ"]

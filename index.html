@@ -447,7 +447,7 @@ function repImgT(t,items){
   return ""}
 function buildTg(items){
   const cnt=new Map();items.forEach(x=>(x.tg||[]).forEach(t=>cnt.set(t,(cnt.get(t)||0)+1)));
-  const tags=[...cnt.keys()].filter(t=>!GENRES12.includes(t)&&cnt.get(t)>=2).sort((a,b)=>cnt.get(b)-cnt.get(a));
+  const tags=[...cnt.keys()].sort((a,b)=>cnt.get(b)-cnt.get(a));
   document.getElementById("tgGrid").innerHTML=tags.map(t=>{const im=repImgT(t,items);const pic=im?`<img src="${esc(im)}" alt="" loading="lazy">`:`<span class="noimg">🎯</span>`;return `<button type="button" class="tcard" data-tg="${esc(t)}" aria-pressed="false">${pic}<span class="tn2">${esc(t)}<small>${cnt.get(t)}件</small></span></button>`}).join("");
   try{const s=JSON.parse(localStorage.getItem("dc-f2")||"null");if(s&&s.G&&tags.includes(s.G)){G=s.G;tgMark(s.G);gsClear()}}catch(e){}}
 function start(data){
