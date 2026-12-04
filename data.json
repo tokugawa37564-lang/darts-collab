@@ -17090,10 +17090,18 @@
   {
    "n": "じゃんけんカード（カイジ）",
    "c": "kaiji",
-   "how": "コラボゲーム「カイジカウントアップ」をプレイした人から抽選",
+   "how": "コラボゲーム「カイジカウントアップ」をプレイした人から抽選（コピー可能）",
    "num": "3,333名",
    "when": "2026-01-29",
-   "x": "https://x.com/DARTSLIVE/status/2026902796898074842"
+   "x": "https://x.com/DARTSLIVE/status/2026902796898074842",
+   "until": "2026年2月24日（火）6:30まで",
+   "yt": [
+    [
+     "ファンダーツ じゃんけんカード",
+     "https://www.youtube.com/watch?v=DFKqrThmUgw",
+     "ファンダーツ"
+    ]
+   ]
   },
   {
    "n": "予告状（ペルソナ5: The Phantom X）",
@@ -17150,14 +17158,33 @@
    "num": "条件達成で全員",
    "when": "2026-07-15",
    "u": "https://www.dartslive.com/jp/news/137309/",
-   "x": "https://x.com/DARTSLIVEHOME/status/2077226577570697508"
+   "x": "https://x.com/DARTSLIVEHOME/status/2077226577570697508",
+   "yt": [
+    [
+     "ファンダーツ カレー",
+     "https://www.youtube.com/watch?v=NpBPXprWntg",
+     "ファンダーツ"
+    ],
+    [
+     "ファンダーツ オムライス",
+     "https://www.youtube.com/watch?v=4uSw2_2rPeE",
+     "ファンダーツ"
+    ]
+   ]
   },
   {
-   "n": "ご当地ファンダーツ特別版：地球・火星・土星",
+   "n": "ご当地ファンダーツ特別版：地球",
    "c": null,
-   "how": "ご当地ファンダーツの特別版。同日にエイプリルフール企画で「地球」のプレゼントキャンペーンも実施",
-   "num": "—",
-   "when": "2026-04-01"
+   "how": "カードID入力で受け取り（2026年4月1日〜5日）。火星・土星はエイプリルフールの企画で、配布はなし",
+   "num": "条件達成で全員",
+   "when": "2026-04-01",
+   "yt": [
+    [
+     "ファンダーツ 地球",
+     "https://www.youtube.com/watch?v=75ctiKY_Nv0",
+     "ファンダーツ"
+    ]
+   ]
   },
   {
    "n": "ご当地ファンダーツ第11弾：黒カツカレー・合掌造り・ツボ入り梅・カステラ",
@@ -17165,15 +17192,49 @@
    "how": "その地域で獲得できる地域限定ファンダーツ",
    "num": "—",
    "when": "2026-03-02",
-   "u": "https://www.dartslive.com/jp/news/133151/"
+   "u": "https://www.dartslive.com/jp/news/133151/",
+   "yt": [
+    [
+     "ファンダーツ 黒カツカレー",
+     "https://www.youtube.com/watch?v=ZrTkDOsx-6U",
+     "ファンダーツ"
+    ],
+    [
+     "ファンダーツ 合掌造り",
+     "https://www.youtube.com/watch?v=dwDq6iC5PqQ",
+     "ファンダーツ"
+    ],
+    [
+     "ファンダーツ ツボ入り梅",
+     "https://www.youtube.com/watch?v=Dkr8J736Y20",
+     "ファンダーツ"
+    ],
+    [
+     "ファンダーツ カステラ",
+     "https://www.youtube.com/watch?v=i3xdHVMojGg",
+     "ファンダーツ"
+    ]
+   ]
   },
   {
    "n": "UFO／ロケット（どちらか1つ）",
    "c": null,
-   "how": "ダーツライブホームでビッグブルをプレイ（2/16 11:00〜3/16 6:00）",
+   "how": "ダーツライブホームでビッグブルを3回以上プレイ（2/16 11:00〜3/16 6:00）",
    "num": "条件達成で全員",
    "when": "2026-02-16",
-   "u": "https://www.dartslive.com/jp/news/133119/"
+   "u": "https://www.dartslive.com/jp/news/133119/",
+   "yt": [
+    [
+     "ファンダーツ UFO",
+     "https://www.youtube.com/watch?v=wqk_b9hC1gQ",
+     "ファンダーツ"
+    ],
+    [
+     "ファンダーツ ロケット",
+     "https://www.youtube.com/watch?v=_tOCRHk3ZKE",
+     "ファンダーツ"
+    ]
+   ]
   },
   {
    "n": "2025流行語メッセージファンダーツ",
@@ -17181,7 +17242,19 @@
    "how": "ダーツライブ3「飲飲DX」をカードを差して2回以上プレイ（12/1 12:00〜12/15 6:30）",
    "num": "条件達成で全員（コピー可能）",
    "when": "2025-12-01",
-   "u": "https://www.dartslive.com/jp/news/130265/"
+   "u": "https://www.dartslive.com/jp/news/130265/",
+   "yt": [
+    [
+     "ファンダーツ エッホエッホ",
+     "https://www.youtube.com/watch?v=j_q4_1Faa34",
+     "ファンダーツ"
+    ],
+    [
+     "ファンダーツ 長袖をください",
+     "https://www.youtube.com/watch?v=loDgUNLClC4",
+     "ファンダーツ"
+    ]
+   ]
   },
   {
    "n": "ご当地ファンダーツ第10弾：だるま（金）・ぶどう・シジミ・とり天",
@@ -17189,7 +17262,29 @@
    "how": "群馬・山梨・島根・大分の地域限定。これで全43種",
    "num": "—",
    "when": "2025-12-01",
-   "u": "https://www.dartslive.com/jp/news/129849/"
+   "u": "https://www.dartslive.com/jp/news/129849/",
+   "yt": [
+    [
+     "ファンダーツ だるま（金）",
+     "https://www.youtube.com/watch?v=kO1KZRp_wY4",
+     "ファンダーツ"
+    ],
+    [
+     "ファンダーツ ぶどう",
+     "https://www.youtube.com/watch?v=xaXbnBrNu2E",
+     "ファンダーツ"
+    ],
+    [
+     "ファンダーツ シジミ",
+     "https://www.youtube.com/watch?v=nAQeWepeH2M",
+     "ファンダーツ"
+    ],
+    [
+     "ファンダーツ とり天",
+     "https://www.youtube.com/watch?v=ZcTfCLw22Yo",
+     "ファンダーツ"
+    ]
+   ]
   },
   {
    "n": "SUPER DARTS 2025 配信チケット特典ファンダーツ",
@@ -17206,7 +17301,29 @@
    "num": "会場でクリアした人",
    "when": "2025-09-20",
    "approx": true,
-   "x": "https://x.com/DARTSLIVE/status/1969272229591470264"
+   "x": "https://x.com/DARTSLIVE/status/1969272229591470264",
+   "yt": [
+    [
+     "ファンダーツ 手裏剣",
+     "https://www.youtube.com/watch?v=g_KXvLVafGY",
+     "ファンダーツ"
+    ],
+    [
+     "ファンダーツ メッセージ",
+     "https://www.youtube.com/watch?v=ePpHjZgpWZM",
+     "ファンダーツ"
+    ],
+    [
+     "ファンダーツ GENERATIONS BATTLE WINNER",
+     "https://www.youtube.com/watch?v=tkY-MnEzx2Y",
+     "ファンダーツ"
+    ],
+    [
+     "ファンダーツ BASEBALL",
+     "https://www.youtube.com/watch?v=wwFTwcNRXZM",
+     "ファンダーツ"
+    ]
+   ]
   },
   {
    "n": "ご当地ファンダーツ第9弾：わんこそば・わら納豆・寒ブリ・みかん",
@@ -17214,7 +17331,29 @@
    "how": "岩手・茨城・富山・愛媛の地域限定。これで全39種",
    "num": "—",
    "when": "2025-09-01",
-   "u": "https://www.dartslive.com/jp/news/127086/"
+   "u": "https://www.dartslive.com/jp/news/127086/",
+   "yt": [
+    [
+     "ファンダーツ わんこそば",
+     "https://www.youtube.com/watch?v=SKTIDwWYBFQ",
+     "ファンダーツ"
+    ],
+    [
+     "ファンダーツ わら納豆",
+     "https://www.youtube.com/watch?v=bpU9e7c7xkk",
+     "ファンダーツ"
+    ],
+    [
+     "ファンダーツ 寒ブリ",
+     "https://www.youtube.com/watch?v=_79duFMF78w",
+     "ファンダーツ"
+    ],
+    [
+     "ファンダーツ みかん",
+     "https://www.youtube.com/watch?v=e-gKyfR6aVQ",
+     "ファンダーツ"
+    ]
+   ]
   },
   {
    "n": "プラン継続特典（42・48カ月）：アイスクリーム／シルクハット／ストレートバレル白・黒フライト",
@@ -17222,7 +17361,29 @@
    "how": "プレミアム＋・スタンダードプランを42カ月・48カ月継続",
    "num": "条件達成で全員",
    "when": "2025-07-09",
-   "u": "https://www.dartslive.com/jp/news/125037/"
+   "u": "https://www.dartslive.com/jp/news/125037/",
+   "yt": [
+    [
+     "ファンダーツ アイスクリーム",
+     "https://www.youtube.com/watch?v=dBoLLzGFRrU",
+     "ファンダーツ"
+    ],
+    [
+     "ファンダーツ シルクハット",
+     "https://www.youtube.com/watch?v=iXUOh09h4_s",
+     "ファンダーツ"
+    ],
+    [
+     "ファンダーツ ストレートバレル（白フライト）",
+     "https://www.youtube.com/watch?v=9V_WAWA2iYg",
+     "ファンダーツ"
+    ],
+    [
+     "ファンダーツ ストレートバレル（黒フライト）",
+     "https://www.youtube.com/watch?v=mWYW1ApElEg",
+     "ファンダーツ"
+    ]
+   ]
   },
   {
    "n": "maimai（カタツムリ）",
@@ -17230,7 +17391,14 @@
    "how": "新作ライブエフェクト「ajisai」（1,200Coin）を6/1〜6/15に購入した人から抽選",
    "num": "500名（コピー可能）",
    "when": "2025-06-01",
-   "u": "https://www.dartslive.com/jp/news/124212/"
+   "u": "https://www.dartslive.com/jp/news/124212/",
+   "yt": [
+    [
+     "ファンダーツ maimai（カタツムリ）",
+     "https://www.youtube.com/watch?v=b8XaEV3Lo5I",
+     "ファンダーツ"
+    ]
+   ]
   },
   {
    "n": "ペンギン／ウグイス（どちらか1つ）",
@@ -17238,15 +17406,39 @@
    "how": "ダーツライブホームでビッグブルを3回以上プレイ（2/17 11:00〜3/17 6:00、プレミアム＋が必要）",
    "num": "条件達成で全員",
    "when": "2025-02-17",
-   "u": "https://www.dartslive.com/my/news/120238/"
+   "u": "https://www.dartslive.com/my/news/120238/",
+   "yt": [
+    [
+     "ファンダーツ ペンギン",
+     "https://www.youtube.com/watch?v=Dus5T1KSle8",
+     "ファンダーツ"
+    ],
+    [
+     "ファンダーツ ウグイス",
+     "https://www.youtube.com/watch?v=qZNvfkitIkk",
+     "ファンダーツ"
+    ]
+   ]
   },
   {
    "n": "どちらかもらえる ファンダーツ（2024年夏）",
    "c": null,
-   "how": "ダーツライブホームでビッグブルをプレイ",
+   "how": "ダーツライブホームでビッグブルを3回以上プレイ（メロンクリームソーダ／プリンのどちらか1つ）",
    "num": "条件達成で全員",
-   "when": "2024-07-10",
-   "x": "https://x.com/DARTSLIVE/status/1810948150389264496"
+   "when": "2024-07-01",
+   "x": "https://x.com/DARTSLIVE/status/1810948150389264496",
+   "yt": [
+    [
+     "ファンダーツ メロンクリームソーダ",
+     "https://www.youtube.com/watch?v=nERyXg_G_wI",
+     "ファンダーツ"
+    ],
+    [
+     "ファンダーツ プリン",
+     "https://www.youtube.com/watch?v=F4Ng3c31pPg",
+     "ファンダーツ"
+    ]
+   ]
   },
   {
    "n": "プラン継続特典：炎のファンダーツ",
@@ -17255,7 +17447,14 @@
    "num": "条件達成で全員",
    "when": "2022-10-06",
    "approx": true,
-   "x": "https://x.com/DARTSLIVE/status/1577935724954779650"
+   "x": "https://x.com/DARTSLIVE/status/1577935724954779650",
+   "yt": [
+    [
+     "ファンダーツ 炎",
+     "https://www.youtube.com/watch?v=9tk-e585SVM",
+     "ファンダーツ"
+    ]
+   ]
   },
   {
    "n": "DARTS MEETS GAL♡ ファンダーツ",
@@ -17263,7 +17462,14 @@
    "how": "ダーツライブ3『DARTS MEETS GAL♡カウントアップ』を7回プレイ",
    "num": "条件達成で全員",
    "when": "2025-04-24",
-   "u": "https://prtimes.jp/main/html/rd/p/000000142.000043246.html"
+   "u": "https://prtimes.jp/main/html/rd/p/000000142.000043246.html",
+   "yt": [
+    [
+     "ファンダーツ eggロゴ",
+     "https://www.youtube.com/watch?v=9AT0lDpBJgQ",
+     "ファンダーツ"
+    ]
+   ]
   },
   {
    "n": "ダーツの伝説 ファンダーツ",
@@ -17291,7 +17497,34 @@
    "until": "2024年11月12日（火）6:30まで",
    "give": "11月14日（木）12:00以降に付与（配布済み）",
    "u": "https://www.dartslive.com/jp/event/darts-111/index.html",
-   "x": "https://x.com/DARTSLIVE/status/1852260749353325013"
+   "x": "https://x.com/DARTSLIVE/status/1852260749353325013",
+   "yt": [
+    [
+     "ファンダーツ メッセージ112",
+     "https://www.youtube.com/watch?v=-qoHKq9o_A8",
+     "ファンダーツ"
+    ],
+    [
+     "ファンダーツ メッセージ113",
+     "https://www.youtube.com/watch?v=Uy53CnWw8Us",
+     "ファンダーツ"
+    ],
+    [
+     "ファンダーツ メッセージ114",
+     "https://www.youtube.com/watch?v=iB7g7kJr7yk",
+     "ファンダーツ"
+    ],
+    [
+     "ファンダーツ ゼリー",
+     "https://www.youtube.com/watch?v=0aXN-S2ZjnI",
+     "ファンダーツ"
+    ],
+    [
+     "ファンダーツ 三毛猫",
+     "https://www.youtube.com/watch?v=V1hdhKdWmso",
+     "ファンダーツ"
+    ]
+   ]
   },
   {
    "n": "日本ダーツ祭り2026 やおきんコラボ ファンダーツ「BASEBALL」",
@@ -17301,7 +17534,14 @@
    "when": "2026-09-20",
    "until": "2026年9月20日（日）10:00〜18:00（会場のみ。9月21日は開催中止）",
    "give": "会場でチケットを配布（配布済み）",
-   "u": "https://www.dartslive.com/matsuri/jp/attraction/dl3.html"
+   "u": "https://www.dartslive.com/matsuri/jp/attraction/dl3.html",
+   "yt": [
+    [
+     "ファンダーツ BASEBALL",
+     "https://www.youtube.com/watch?v=wwFTwcNRXZM",
+     "ファンダーツ"
+    ]
+   ]
   },
   {
    "n": "やおきんコラボ「うまい棒あつめ！」ファンダーツ（抽選）",
@@ -17332,7 +17572,24 @@
    "approx": false,
    "until": "",
    "give": "",
-   "x": "https://x.com/DARTSLIVE/status/1861243838263906730"
+   "x": "https://x.com/DARTSLIVE/status/1861243838263906730",
+   "yt": [
+    [
+     "ファンダーツ 米俵",
+     "https://www.youtube.com/watch?v=WN3WNXwhXPM",
+     "ファンダーツ"
+    ],
+    [
+     "ファンダーツ 鹿",
+     "https://www.youtube.com/watch?v=sKzazmvv5_c",
+     "ファンダーツ"
+    ],
+    [
+     "ファンダーツ トラフグ",
+     "https://www.youtube.com/watch?v=clMgiqOhrwY",
+     "ファンダーツ"
+    ]
+   ]
   },
   {
    "n": "サッカーボール（ライブラボ『BIG 701』）",
@@ -17342,25 +17599,66 @@
    "when": "2026-06-15",
    "x": "https://x.com/DARTSLIVE/status/2066415416822604148",
    "until": "2026年7月5日（日）まで",
-   "give": "7月8日ごろ付与予定（配布済み）"
+   "give": "7月8日ごろ付与予定（配布済み）",
+   "yt": [
+    [
+     "ファンダーツ サッカーボール",
+     "https://www.youtube.com/watch?v=WSvLDmn4MKw",
+     "ファンダーツ"
+    ]
+   ]
   },
   {
-   "n": "プラン継続特典（54・60カ月）のファンダーツ",
+   "n": "プラン継続特典（54・60カ月）：キューピッド／ホールケーキ／かんざし",
    "c": null,
    "how": "ダーツライブの有料プランを54カ月・60カ月継続",
    "num": "条件達成で全員",
    "when": "2026-07-22",
    "x": "https://x.com/DARTSLIVE/status/2079808679952724460",
-   "u": "https://www.dartslive.com/jp/news/137867/"
+   "u": "https://www.dartslive.com/jp/news/137867/",
+   "yt": [
+    [
+     "ファンダーツ キューピッド",
+     "https://www.youtube.com/watch?v=7yG1XK1sNdc",
+     "ファンダーツ"
+    ],
+    [
+     "ファンダーツ ホールケーキ",
+     "https://www.youtube.com/watch?v=FiAp-uqijKU",
+     "ファンダーツ"
+    ],
+    [
+     "ファンダーツ かんざし",
+     "https://www.youtube.com/watch?v=0K1bTA7VKwc",
+     "ファンダーツ"
+    ]
+   ]
   },
   {
-   "n": "プラン継続特典（36カ月）のファンダーツ",
+   "n": "プラン継続特典（36カ月）：レッドドラゴン／ストレートバレル／トルピード",
    "c": null,
    "how": "ダーツライブの有料プランを36カ月継続",
    "num": "条件達成で全員",
    "when": "2024-07-09",
    "x": "https://x.com/DARTSLIVE/status/1810611671414755758",
-   "u": "https://www.dartslive.com/jp/news/106847/"
+   "u": "https://www.dartslive.com/jp/news/106847/",
+   "yt": [
+    [
+     "ファンダーツ レッドドラゴン",
+     "https://www.youtube.com/watch?v=-bsDfMaQQME",
+     "ファンダーツ"
+    ],
+    [
+     "ファンダーツ ストレートバレル（白フライト）",
+     "https://www.youtube.com/watch?v=KnHZhLr_oE0",
+     "ファンダーツ"
+    ],
+    [
+     "ファンダーツ トルピード（黒フライト）",
+     "https://www.youtube.com/watch?v=21fMAt1mmgw",
+     "ファンダーツ"
+    ]
+   ]
   },
   {
    "n": "pixel darts（投票者全員特典）",
@@ -17369,7 +17667,14 @@
    "num": "投票者全員",
    "when": "2026-10-09",
    "x": "https://x.com/DARTSLIVE/status/2108392117160817005",
-   "u": "https://www.dartslive.com/jp/news/138984/"
+   "u": "https://www.dartslive.com/jp/news/138984/",
+   "yt": [
+    [
+     "ファンダーツ pixel darts",
+     "https://www.youtube.com/watch?v=zox1lUGDGhc",
+     "ファンダーツ"
+    ]
+   ]
   },
   {
    "n": "紙飛行機（エイプリルフール お詫びプレゼント）",
@@ -17377,7 +17682,14 @@
    "how": "エイプリルフール企画の動画に登場した紙飛行機モチーフのファンダーツを全員にプレゼント",
    "num": "全員",
    "when": "2025-04-01",
-   "x": "https://x.com/DARTSLIVE/status/1906994959506362446"
+   "x": "https://x.com/DARTSLIVE/status/1906994959506362446",
+   "yt": [
+    [
+     "ファンダーツ 紙飛行機",
+     "https://www.youtube.com/watch?v=Y2RNEwWRH6M",
+     "ファンダーツ"
+    ]
+   ]
   },
   {
    "n": "鶴（#鶴の日）",
@@ -17402,7 +17714,44 @@
    "how": "X限定。専用ページでカードIDを入力して受け取る（8/1）",
    "num": "全員",
    "when": "2024-08-01",
-   "x": "https://x.com/DARTSLIVE/status/1818815867335118889"
+   "x": "https://x.com/DARTSLIVE/status/1818815867335118889",
+   "yt": [
+    [
+     "ファンダーツ 麻雀牌",
+     "https://www.youtube.com/watch?v=djkG6VYrM7o",
+     "ファンダーツ"
+    ]
+   ]
+  },
+  {
+   "n": "ざわ・・ざわ・・（カイジ）",
+   "c": "kaiji",
+   "how": "コラボゲーム「カイジカウントアップ」をプレイした人から抽選（コピー可能。プレイ回数が多いほど当選確率UP）",
+   "num": "1,111名",
+   "when": "2026-02-24",
+   "until": "2026年3月16日（月）6:30まで",
+   "u": "https://www.dartslive.com/jp/campaign/kaiji/",
+   "yt": [
+    [
+     "ファンダーツ ざわ・・ざわ・・",
+     "https://www.youtube.com/watch?v=523Hgt7Vw4Y",
+     "ファンダーツ"
+    ]
+   ]
+  },
+  {
+   "n": "ショッカー組織軍章（仮面ライダー）",
+   "c": "rider2",
+   "how": "アワードムービー全8種をすべて購入",
+   "num": "条件達成で全員（コピー不可）",
+   "when": "2026-09-01",
+   "yt": [
+    [
+     "ファンダーツ ショッカー組織軍章",
+     "https://www.youtube.com/watch?v=4WeUND-bSBM",
+     "ファンダーツ"
+    ]
+   ]
   }
  ],
  "sets": [
