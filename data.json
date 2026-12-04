@@ -989,7 +989,7 @@
    "digital": [
     "『仮面ライダークウガ』『仮面ライダーアギト』のアワードムービー全8種",
     "攻撃音入りのサウンドライブエフェクト全2種（1号＆2号/V3、クウガ/アギト）",
-    "サウンド付きムービーテーマ全2種、ピクチャーテーマ全4種（クウガ、アギト、電王など）",
+    "サウンド付きムービーテーマ全2種、ピクチャーテーマ全4種（クウガ、アギト、電王など。静止画・動画なし）",
     "会員は0Coinピクチャーテーマを無料でもらえた",
     "アワードムービー全8種をコンプリートすると、限定ファンダーツ『立花レーシングクラブマーク』を全員にプレゼント"
    ],
@@ -2560,6 +2560,48 @@
      "1,000Coin"
     ],
     [
+     "アワード ぷよクエ アルル LOW TON",
+     "https://www.youtube.com/watch?v=lmJiVv3n4MY",
+     "デジコン",
+     "1,000Coin"
+    ],
+    [
+     "アワード ぷよクエ アルル HAT TRICK",
+     "https://www.youtube.com/watch?v=F2FL5t9LLmA",
+     "デジコン",
+     "1,000Coin"
+    ],
+    [
+     "アワード ぷよクエ アルル HIGH TON",
+     "https://www.youtube.com/watch?v=Cbyxf-DblCs",
+     "デジコン",
+     "1,000Coin"
+    ],
+    [
+     "アワード ぷよクエ アルル 3 IN A BED",
+     "https://www.youtube.com/watch?v=oPyxAm_CgzE",
+     "デジコン",
+     "1,000Coin"
+    ],
+    [
+     "アワード ぷよクエ アルル TON80",
+     "https://www.youtube.com/watch?v=cS0oVivqKsM",
+     "デジコン",
+     "1,000Coin"
+    ],
+    [
+     "アワード ぷよクエ アルル WHITE HORSE",
+     "https://www.youtube.com/watch?v=5KQ9g4-0m0Q",
+     "デジコン",
+     "1,000Coin"
+    ],
+    [
+     "アワード ぷよクエ アルル 3 IN THE BLACK",
+     "https://www.youtube.com/watch?v=5i8Xx1-HkZc",
+     "デジコン",
+     "1,000Coin"
+    ],
+    [
      "ライブエフェクト ぷよクエ ルルー（01ゲーム）",
      "https://www.youtube.com/watch?v=7VaPFZNigug",
      "デジコン",
@@ -2578,10 +2620,34 @@
      "900Coin"
     ],
     [
-     "ムービーテーマ ぷよぷよ!!クエスト ドラコケンタウロス（再販）",
-     "https://www.youtube.com/watch?v=P5BsO5nCD-8",
+     "ライブエフェクト ぷよクエ ウィッチ（クリケット）",
+     "https://www.youtube.com/watch?v=lWHulSF0NpQ",
      "デジコン",
-     "1,000Coin"
+     "900Coin"
+    ],
+    [
+     "ライブエフェクト ぷよクエ シェゾ（01ゲーム）",
+     "https://www.youtube.com/watch?v=l-hwJyrjsB8",
+     "デジコン",
+     "900Coin"
+    ],
+    [
+     "ライブエフェクト ぷよクエ シェゾ（クリケット）",
+     "https://www.youtube.com/watch?v=d-nvpsAB8YA",
+     "デジコン",
+     "900Coin"
+    ],
+    [
+     "ライブエフェクト ぷよクエ ドラコ（01ゲーム）",
+     "https://www.youtube.com/watch?v=wGvviS7oog8",
+     "デジコン",
+     "900Coin"
+    ],
+    [
+     "ライブエフェクト ぷよクエ ドラコ（クリケット）",
+     "https://www.youtube.com/watch?v=3z3UfVL7LB0",
+     "デジコン",
+     "900Coin"
     ],
     [
      "ムービーテーマ ぷよぷよ!!クエスト ルルー（再販）",
@@ -2590,14 +2656,20 @@
      "1,000Coin"
     ],
     [
-     "アワード ぷよクエ アルル HAT TRICK",
-     "https://www.youtube.com/watch?v=F2FL5t9LLmA",
+     "ムービーテーマ ぷよぷよ!!クエスト ウィッチ",
+     "https://www.youtube.com/watch?v=83rfvz3LQ30",
      "デジコン",
      "1,000Coin"
     ],
     [
-     "アワード ぷよクエ アルル TON80",
-     "https://www.youtube.com/watch?v=cS0oVivqKsM",
+     "ムービーテーマ ぷよぷよ!!クエスト シェゾ",
+     "https://www.youtube.com/watch?v=IBXSyipQE_4",
+     "デジコン",
+     "1,000Coin"
+    ],
+    [
+     "ムービーテーマ ぷよぷよ!!クエスト ドラコケンタウロス（再販）",
+     "https://www.youtube.com/watch?v=P5BsO5nCD-8",
      "デジコン",
      "1,000Coin"
     ]
@@ -3670,7 +3742,7 @@
    "s": "2026-04-01T11:00",
    "e": "2026-07-01T06:30",
    "digital": [
-    "ライブエフェクト全4種、ピクチャーテーマ全4種、アワードムービー全8種"
+    "ライブエフェクト全4種、ピクチャーテーマ全4種（静止画・動画なし）、アワードムービー全8種"
    ],
    "l": [
     [
@@ -3986,7 +4058,7 @@
    "e": "2025-12-01T06:30",
    "digital": [
     "ダーツライブカード（シナモロール・リトルツインスターズ・マイメロディ・ポムポムプリン）にライブエフェクトとダーツライブテーマを収録",
-    "ハローキティ、ポムポムプリン、シナモロールなど。ライブエフェクト全3種（9/9から）、ピクチャーテーマ全3種、アワードムービー全8種"
+    "ハローキティ、ポムポムプリン、シナモロールなど。ライブエフェクト全3種（9/9から）、ピクチャーテーマ全3種（静止画・動画なし）、アワードムービー全8種"
    ],
    "l": [
     [
@@ -4083,6 +4155,12 @@
      "900Coin"
     ],
     [
+     "ライブエフェクト Fancy Sweets マイメロディ（クリケット）",
+     "https://www.youtube.com/watch?v=RM-Xaxdstzw",
+     "デジコン",
+     "900Coin"
+    ],
+    [
      "アワード サンリオキャラクターズ アメリカンダイナー［3 IN THE BLACK］",
      "https://www.youtube.com/watch?v=AJXX-c4ePTw",
      "デジコン",
@@ -4091,6 +4169,12 @@
     [
      "Fancy Sweets ハローキティ LE-DARTSLIVE3 LIVE EFFECT 01",
      "https://www.youtube.com/watch?v=zWFcTl82i3o",
+     "デジコン",
+     "900Coin"
+    ],
+    [
+     "ライブエフェクト Fancy Sweets ハローキティ（クリケット）",
+     "https://www.youtube.com/watch?v=DQVnY5Ppbg0",
      "デジコン",
      "900Coin"
     ],
@@ -4308,7 +4392,7 @@
    "e": "2022-06-30T23:59",
    "digital": [
     "ダーツライブ3・2で『TIGER & BUNNY 2』カウントアップ。プレイでデジタルコンテンツ",
-    "ピクチャーテーマ全12種（4/25〜）、アワードムービー全9種（5/24〜）を販売",
+    "ピクチャーテーマ全12種（静止画・動画なし、4/25〜）、アワードムービー全9種（5/24〜）を販売",
     "0Coinピクチャーテーマ"
    ],
    "l": [
@@ -4428,9 +4512,9 @@
    "s": "2022-01-19T11:00",
    "e": "2022-02-28T23:59",
    "digital": [
-    "歴代ルパンのピクチャーテーマ全6種（各500Coin）、アワードムービー全3種",
+    "歴代ルパンのピクチャーテーマ全6種（各500Coin、静止画・動画なし）、アワードムービー全3種",
     "ロゴのピクチャーテーマが0Coinでもらえた",
-    "ピクチャーテーマ全6種コンプリートでスペシャルなライブエフェクト「6th LE」",
+    "ピクチャーテーマ全6種（静止画・動画なし）コンプリートでスペシャルなライブエフェクト「6th LE」",
     "ミッションで貯まるダーツライブマイル交換のライブエフェクト「6th MILE」"
    ],
    "l": [
@@ -4507,7 +4591,7 @@
    "s": "2021-11-02",
    "e": "2022-01-11T23:59",
    "digital": [
-    "第1弾（11/2〜12/20）：ダーツライブテーマ、アワードムービー、ピクチャーテーマ全14種など",
+    "第1弾（11/2〜12/20）：ダーツライブテーマ、アワードムービー全8種、ピクチャーテーマ全14種（静止画・動画なし）など",
     "第2弾（12/1〜1/11）：コラボゲーム『東京リベンジャーズ』カウントアップ"
    ],
    "goods": [
@@ -4941,7 +5025,7 @@
    "s": "2025-12-01T15:00",
    "e": "2026-03-01T06:30",
    "digital": [
-    "バッドばつ丸やリトルツインスターズなど。ライブエフェクト全3種、ピクチャーテーマ全4種、アワードムービー全8種"
+    "バッドばつ丸やリトルツインスターズなど。ライブエフェクト全3種、ピクチャーテーマ全4種（静止画・動画なし）、アワードムービー全8種"
    ],
    "pr": [
     "ライブエフェクト 各900Coin",
@@ -5354,7 +5438,7 @@
    "e": "2024-01-10T23:59",
    "digital": [
     "第1弾（11/13〜）：両タイトルのロゴテーマを無料配布",
-    "第2弾（12/4〜）：ライブエフェクト全3種、ダーツライブテーマ全15種などを販売"
+    "第2弾（12/4〜）：ライブエフェクト全3種、ダーツライブテーマ全15種（静止画・動画なし）などを販売"
    ],
    "pr": [
     "ライブエフェクト 各900Coin",
@@ -5387,6 +5471,12 @@
     [
      "アワード ペルソナ5 ザ・ロイヤル「ONE BULL（クロウ）」",
      "https://www.youtube.com/watch?v=wmMvZgK8Nn4",
+     "デジコン",
+     "900Coin"
+    ],
+    [
+     "アワード ペルソナ5 ザ・ロイヤル「LOW TON」",
+     "https://www.youtube.com/watch?v=hfNWu_6mZ9Y",
      "デジコン",
      "900Coin"
     ],
@@ -5431,6 +5521,36 @@
      "https://www.youtube.com/watch?v=mkVeO3fStEg",
      "デジコン",
      "600Coin"
+    ],
+    [
+     "ライブエフェクト ペルソナ5タクティカ KV（01ゲーム）",
+     "https://www.youtube.com/watch?v=H-iXW1ftxQc",
+     "デジコン",
+     "900Coin"
+    ],
+    [
+     "ライブエフェクト ペルソナ5 ザ・ロイヤル KV（01ゲーム）",
+     "https://www.youtube.com/watch?v=2jZjQoJm5bM",
+     "デジコン",
+     "900Coin"
+    ],
+    [
+     "ライブエフェクト ペルソナ5 ザ・ロイヤル KV（クリケット）",
+     "https://www.youtube.com/watch?v=LSX9V4IYHAo",
+     "デジコン",
+     "900Coin"
+    ],
+    [
+     "ライブエフェクト ペルソナ5 ザ・ロイヤル HERO（01ゲーム）",
+     "https://www.youtube.com/watch?v=fdByPvZL6_g",
+     "デジコン",
+     "900Coin"
+    ],
+    [
+     "ライブエフェクト ペルソナ5 ザ・ロイヤル HERO（クリケット）",
+     "https://www.youtube.com/watch?v=C_13uNX6FxI",
+     "デジコン",
+     "900Coin"
     ]
    ]
   },
@@ -5539,8 +5659,8 @@
    "s": "2023-04-13",
    "e": "2023-06-29T23:59",
    "digital": [
-    "新作ピクチャーテーマ全12種（4/27〜）",
-    "前回コラボのピクチャーテーマ全14種とムービーテーマを再販",
+    "新作ピクチャーテーマ全12種（静止画・動画なし、4/27〜）",
+    "前回コラボのピクチャーテーマ全14種（静止画・動画なし）とムービーテーマを再販",
     "新作コンプリート特典のライブエフェクト"
    ],
    "pr": [
@@ -6872,8 +6992,8 @@
    "s": "2019-01-10",
    "e": "2019-02-28T23:59",
    "digital": [
-    "SEASON 1（1/10〜1/30）：ダーツライブ3の「CENTER COUNT-UP」で累計30,000点を出すと限定ライブエフェクト。ダーツライブ2はゲーム背景が総入れ替え、累計点数でテーマ全6種",
-    "SEASON 2（1/31〜2/28）：ダーツライブ3に「Fate COUNT-UP」（背景イラスト480枚以上）。新規テーマ全6種（計12種）。条件達成でライブエフェクト（season2）も獲得",
+    "SEASON 1（1/10〜1/30）：ダーツライブ3の「CENTER COUNT-UP」で累計30,000点を出すと限定ライブエフェクト。ダーツライブ2はゲーム背景が総入れ替え、累計点数でテーマ全6種（静止画・動画なし）",
+    "SEASON 2（1/31〜2/28）：ダーツライブ3に「Fate COUNT-UP」（背景イラスト480枚以上）。新規テーマ全6種（計12種。静止画・動画なし）。条件達成でライブエフェクト（season2）も獲得",
     "快活CLUB・コート・ダジュール限定のオンライン対戦で、Pictureテーマ＆Appテーマ（1/31〜2/28）",
     "劇場版「Fate/stay night [Heaven's Feel]」本告知動画を無料公開"
    ],
@@ -15747,7 +15867,7 @@
    "s": "2026-02-01T18:00",
    "e": null,
    "digital": [
-    "【販売】ダーツライブプレイヤーのバレンタインがコンセプトのライブエフェクト 全35種（2/1 18:00から期間限定）"
+    "【販売】ダーツライブプレイヤーのバレンタインがコンセプトのライブエフェクト 全35種（各01/クリケットの2バージョン）（2/1 18:00から期間限定）"
    ],
    "goods": [],
    "other": [],
@@ -15830,6 +15950,360 @@
      "https://www.youtube.com/watch?v=VKrnvfW7VRk",
      "デジコン",
      "2,000Coin"
+    ],
+    [
+     "坂口優希恵 ライブエフェクト CRICKET（Valentine's Day）",
+     "https://www.youtube.com/watch?v=iEb6jd0vdVQ",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Ai Inagaki ライブエフェクト 01（Valentine's Day）",
+     "https://www.youtube.com/watch?v=wtB5Wfhhjik",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Ai Inagaki ライブエフェクト CRICKET（Valentine's Day）",
+     "https://www.youtube.com/watch?v=CyJ6KwZNpuU",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Akimune Matsuyoshi ライブエフェクト 01（Valentine's Day）",
+     "https://www.youtube.com/watch?v=7iRAJG6dNIg",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Akimune Matsuyoshi ライブエフェクト CRICKET（Valentine's Day）",
+     "https://www.youtube.com/watch?v=GTlezMma5GA",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Akito Yamagata ライブエフェクト 01（Valentine's Day）",
+     "https://www.youtube.com/watch?v=mHRH2BEqXVY",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Akito Yamagata ライブエフェクト CRICKET（Valentine's Day）",
+     "https://www.youtube.com/watch?v=Vku365vLCK4",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Cathy Leung ライブエフェクト 01（Valentine's Day）",
+     "https://www.youtube.com/watch?v=vxI9R6a-fDA",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Cathy Leung ライブエフェクト CRICKET（Valentine's Day）",
+     "https://www.youtube.com/watch?v=7ynn-F-6_ek",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Ching Ho Tung ライブエフェクト 01（Valentine's Day）",
+     "https://www.youtube.com/watch?v=42w-kho4FQA",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Ching Ho Tung ライブエフェクト CRICKET（Valentine's Day）",
+     "https://www.youtube.com/watch?v=hXu7A8bd-ZQ",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Daisuke Akamatsu ライブエフェクト 01（Valentine's Day）",
+     "https://www.youtube.com/watch?v=i8CHXmUGw9o",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Daisuke Akamatsu ライブエフェクト CRICKET（Valentine's Day）",
+     "https://www.youtube.com/watch?v=w8bJ37gloFs",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Hiroki Kaneko ライブエフェクト 01（Valentine's Day）",
+     "https://www.youtube.com/watch?v=6UCpHLJWq0s",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Hiroki Kaneko ライブエフェクト CRICKET（Valentine's Day）",
+     "https://www.youtube.com/watch?v=lX0V1Ok3DU4",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Junya Furuta ライブエフェクト 01（Valentine's Day）",
+     "https://www.youtube.com/watch?v=hgybqymG8dc",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Junya Furuta ライブエフェクト CRICKET（Valentine's Day）",
+     "https://www.youtube.com/watch?v=44HreM7DRQU",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Kaori Miura ライブエフェクト 01（Valentine's Day）",
+     "https://www.youtube.com/watch?v=A-DooKjWltA",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Kaori Miura ライブエフェクト CRICKET（Valentine's Day）",
+     "https://www.youtube.com/watch?v=NtqN2V8a_tQ",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Kasumi Sato ライブエフェクト 01（Valentine's Day）",
+     "https://www.youtube.com/watch?v=wpNKZfz4QkA",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Kasumi Sato ライブエフェクト CRICKET（Valentine's Day）",
+     "https://www.youtube.com/watch?v=u9n0RHso3QI",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Kosuzu Iwao ライブエフェクト 01（Valentine's Day）",
+     "https://www.youtube.com/watch?v=CgI9WUr0fKc",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Kosuzu Iwao ライブエフェクト CRICKET（Valentine's Day）",
+     "https://www.youtube.com/watch?v=UxrxK6n_XmA",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Mayuko Morita ライブエフェクト 01（Valentine's Day）",
+     "https://www.youtube.com/watch?v=Qu_cqP-uQAQ",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Mayuko Morita ライブエフェクト CRICKET（Valentine's Day）",
+     "https://www.youtube.com/watch?v=Clkf_j4g78U",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Minako Inou ライブエフェクト 01（Valentine's Day）",
+     "https://www.youtube.com/watch?v=aHf5DJlPen4",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Minako Inou ライブエフェクト CRICKET（Valentine's Day）",
+     "https://www.youtube.com/watch?v=y_rlcqcj4eQ",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Mitsumasa Hoshino ライブエフェクト 01（Valentine's Day）",
+     "https://www.youtube.com/watch?v=JUap7RSXzco",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Mitsumasa Hoshino ライブエフェクト CRICKET（Valentine's Day）",
+     "https://www.youtube.com/watch?v=S-S-d4Ud554",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Miyu Miyawaki ライブエフェクト 01（Valentine's Day）",
+     "https://www.youtube.com/watch?v=_Ds_bkGqZPQ",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Miyu Miyawaki ライブエフェクト CRICKET（Valentine's Day）",
+     "https://www.youtube.com/watch?v=FdOg28ik2bk",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Motomu Sakai ライブエフェクト 01（Valentine's Day）",
+     "https://www.youtube.com/watch?v=BrgxyPxMXqI",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Motomu Sakai ライブエフェクト CRICKET（Valentine's Day）",
+     "https://www.youtube.com/watch?v=XrlyvZ4ohWg",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Nami Iwasaki ライブエフェクト 01（Valentine's Day）",
+     "https://www.youtube.com/watch?v=bpcD23GKCDI",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Nami Iwasaki ライブエフェクト CRICKET（Valentine's Day）",
+     "https://www.youtube.com/watch?v=dYLY2nWp6s0",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Natsumi Iwata ライブエフェクト 01（Valentine's Day）",
+     "https://www.youtube.com/watch?v=CbSPUbsnN20",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Natsumi Iwata ライブエフェクト CRICKET（Valentine's Day）",
+     "https://www.youtube.com/watch?v=JLm0IyyrJn4",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Paul Lim ライブエフェクト 01（Valentine's Day）",
+     "https://www.youtube.com/watch?v=7O61LB4wT6M",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Paul Lim ライブエフェクト CRICKET（Valentine's Day）",
+     "https://www.youtube.com/watch?v=Qh6Xk-cLQzc",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Rie Hoshino ライブエフェクト 01（Valentine's Day）",
+     "https://www.youtube.com/watch?v=3zxjB7rUrsw",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Rie Hoshino ライブエフェクト CRICKET（Valentine's Day）",
+     "https://www.youtube.com/watch?v=EPPs33a2GbM",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Riyomi Eguchi ライブエフェクト 01（Valentine's Day）",
+     "https://www.youtube.com/watch?v=NJtm6RXs6FM",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Riyomi Eguchi ライブエフェクト CRICKET（Valentine's Day）",
+     "https://www.youtube.com/watch?v=P4mHLFPHeO4",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Ryusei Azemoto ライブエフェクト 01（Valentine's Day）",
+     "https://www.youtube.com/watch?v=cKh-WTRiCHE",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Ryusei Azemoto ライブエフェクト CRICKET（Valentine's Day）",
+     "https://www.youtube.com/watch?v=2vH26o4ijqU",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Ryuta Arihara ライブエフェクト 01（Valentine's Day）",
+     "https://www.youtube.com/watch?v=QjoiYvoA7SQ",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Ryuta Arihara ライブエフェクト CRICKET（Valentine's Day）",
+     "https://www.youtube.com/watch?v=Pa73frB1h0U",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Sayaka Sasaki ライブエフェクト 01（Valentine's Day）",
+     "https://www.youtube.com/watch?v=9XZlmMmqPLI",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Sayaka Sasaki ライブエフェクト CRICKET（Valentine's Day）",
+     "https://www.youtube.com/watch?v=YYWFfvBQ9VA",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Seigo Asada ライブエフェクト 01（Valentine's Day）",
+     "https://www.youtube.com/watch?v=ebThHvpDRnM",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Seigo Asada ライブエフェクト CRICKET（Valentine's Day）",
+     "https://www.youtube.com/watch?v=YwsV13rf3qg",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Tomoya Goto ライブエフェクト 01（Valentine's Day）",
+     "https://www.youtube.com/watch?v=DkpbkUQBL_c",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Tomoya Goto ライブエフェクト CRICKET（Valentine's Day）",
+     "https://www.youtube.com/watch?v=JIcCLzFeqCs",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Yuma Kimura ライブエフェクト 01（Valentine's Day）",
+     "https://www.youtube.com/watch?v=OkxLF4GALLc",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Yuma Kimura ライブエフェクト CRICKET（Valentine's Day）",
+     "https://www.youtube.com/watch?v=nKQtQVAQPpY",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Yumi Suzuki ライブエフェクト 01（Valentine's Day）",
+     "https://www.youtube.com/watch?v=j-KhRh5zW9Q",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Yumi Suzuki ライブエフェクト CRICKET（Valentine's Day）",
+     "https://www.youtube.com/watch?v=3mqtSalg7bs",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Yuta Hayashi ライブエフェクト 01（Valentine's Day）",
+     "https://www.youtube.com/watch?v=ZDdhDwpCOMA",
+     "デジコン",
+     "2,000Coin"
+    ],
+    [
+     "Yuta Hayashi ライブエフェクト CRICKET（Valentine's Day）",
+     "https://www.youtube.com/watch?v=UWalDii8z0w",
+     "デジコン",
+     "2,000Coin"
     ]
    ],
    "shops": []
@@ -15872,7 +16346,7 @@
    "e": "2025-09-21",
    "digital": [
     "【もらえる】ダーツライブ3の「Summer 501」で3回勝利すると限定ライブエフェクト、ダーツライブ2の「Summer 501」で3人と対戦すると限定コンテンツ",
-    "【販売】Coinストアでアワードムービー3種"
+    "【販売】Coinストアでアワードムービー全3種（各900Coin）"
    ],
    "goods": [
     "【抽選・終了】アワードムービー全3種を購入した方から抽選で30名に限定ダーツライブカード（8/4〜9/21）"
@@ -15899,6 +16373,29 @@
      "サマーキャンペーン ライブエフェクト（jbstyle.）",
      "https://www.youtube.com/watch?v=fhQUubS7ZpE",
      "プレイ特典"
+    ],
+    [
+     "サマーキャンペーン ライブエフェクト（jbstyle.）クリケット",
+     "https://www.youtube.com/watch?v=JqQrcQkjXyM",
+     "プレイ特典"
+    ],
+    [
+     "アワード サマーキャンペーン jbstyle. ONE BULL",
+     "https://www.youtube.com/watch?v=n6FwQD_ezI8",
+     "デジコン",
+     "900Coin"
+    ],
+    [
+     "アワード サマーキャンペーン jbstyle. LOW TON",
+     "https://www.youtube.com/watch?v=e_ywH11gwRQ",
+     "デジコン",
+     "900Coin"
+    ],
+    [
+     "アワード サマーキャンペーン jbstyle. HAT TRICK",
+     "https://www.youtube.com/watch?v=3OUCsIGLLa8",
+     "デジコン",
+     "900Coin"
     ]
    ]
   },
