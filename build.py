@@ -70,7 +70,7 @@ def state(x):
     if x.get("state") == "check":
         return "check"
     if not x.get("e"):
-        return "on" if x.get("state") == "on" or (x.get("state") != "end" and s and (NOW - s).days < SALE_DAYS) else "end"
+        return "on" if x.get("state") != "end" and s and (NOW - s).days < SALE_DAYS else "end"
     return "end" if x.get("state") == "end" else "on"
 
 

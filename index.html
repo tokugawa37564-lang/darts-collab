@@ -359,7 +359,7 @@ const order={on:0,soon:1,check:2,end:3};
 let D=[],AFF={},F="all",K="all",M="all",G="all",Q="";
 const HV=/makeshop|akamaized/;const bnr=u=>(AFF.dartshive_a8mat_banner&&/dartshive\.jp/.test(u))?("https://px.a8.net/svt/ejp?a8mat="+AFF.dartshive_a8mat_banner+"&a8ejpredirect="+encodeURIComponent(u)):u;
 const SALE_DAYS=30;
-const stateOf=x=>{if(x.e&&P(x.e)<now)return"end";if(P(x.s)>now)return"soon";if(x.state==="check")return"check";if(!x.e)return(x.state==="on"||(x.state!=="end"&&now-P(x.s)<SALE_DAYS*864e5))?"on":"end";if(x.state==="end")return"end";return"on"};
+const stateOf=x=>{if(x.e&&P(x.e)<now)return"end";if(P(x.s)>now)return"soon";if(x.state==="check")return"check";if(!x.e)return(x.state!=="end"&&now-P(x.s)<SALE_DAYS*864e5)?"on":"end";if(x.state==="end")return"end";return"on"};
 const lab=x=>!x.e&&x.st==="on"?"発売中":!x.e&&x.st==="end"?"発売済み":label[x.st];
 const amz=q=>{let u="https://www.amazon.co.jp/s?k="+encodeURIComponent(q);if(AFF.amazon)u+="&tag="+encodeURIComponent(AFF.amazon);return u};
 const rktU=q=>"https://search.rakuten.co.jp/search/mall/"+encodeURIComponent(q+" ダーツ")+"/";
