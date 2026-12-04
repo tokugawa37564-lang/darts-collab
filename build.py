@@ -881,13 +881,15 @@ def video_pages(items, upd, urls):
               ("bed", "3 IN A BED"), ("ton80", "TON 80"), ("whitehorse", "WHITE HORSE"), ("black", "3 IN THE BLACK")]
     def awkey(t):
         u = t.upper()
-        if "IN THE BLACK" in u: return "black"
-        if "ONE BULL" in u or "ワンブル" in t: return "onebull"
+        if ("アワード" in t or "AWARD" in u) and ("３種" in t or "3種" in t):
+            return "onebull lowton hattrick"
+        if "IN THE BLACK" in u or "IN THE BALCK" in u: return "black"
+        if re.search(r"ONE\s?BULL", u) or "ワンブル" in t: return "onebull"
         if "LOW TON" in u or "ロートン" in t: return "lowton"
         if "HAT TRICK" in u or "ハットトリック" in t: return "hattrick"
         if "HIGH TON" in u or "ハイトン" in t: return "highton"
         if "IN A BED" in u or "IN THE BED" in u: return "bed"
-        if "TON 80" in u or "TON80" in u or "トンパチ" in t: return "ton80"
+        if re.search(r"TON\s?80", u) or "トンパチ" in t: return "ton80"
         if "WHITE HORSE" in u or "ホワイトホース" in t: return "whitehorse"
         return "other"
     hub = []
@@ -914,9 +916,9 @@ def video_pages(items, upd, urls):
                 figs.append(fg)
             secs.append(f'<h2><a href="{link}">{e(x["t"])}</a>（{len(vs)}本）</h2><div class="ytg">' + "".join(figs) + "</div>")
         if gname == "アワード":
-            chips = "".join(f'<button data-f="{k}">{e(lb)}</button>' for k, lb in [("all", "すべて")] + AWKEYS + [("other", "その他")])
+            chips = "".join(f'<button data-f="{k}">{e(lb)}</button>' for k, lb in [("all", "すべて")] + AWKEYS + [("other", "セット・紹介ほか")])
             secs.insert(0, f'''<style>#awf{{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}}#awf button{{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:999px;padding:6px 12px;cursor:pointer}}#awf button[aria-pressed=true]{{background:var(--ink);color:var(--bg);border-color:var(--ink)}}#awc{{color:var(--sub);font-size:13px}}</style><div class="flt" id="awf">{chips}</div><p class="cnt" id="awc"></p><script>
-(function(){{var bs=document.querySelectorAll('#awf button');function go(k){{bs.forEach(function(b){{b.setAttribute('aria-pressed',b.dataset.f===k?'true':'false')}});var n=0;document.querySelectorAll('figure.ytc[data-aw]').forEach(function(f){{var on=(k==='all'||f.dataset.aw===k);f.style.display=on?'':'none';if(on)n++}});document.querySelectorAll('main h2').forEach(function(h){{var g=h.nextElementSibling;if(!g||!g.classList.contains('ytg'))return;var vis=[].some.call(g.querySelectorAll('figure'),function(f){{return f.style.display!=='none'}});h.style.display=vis?'':'none';g.style.display=vis?'':'none'}});document.getElementById('awc').textContent=(k==='all'?'全':'')+n+'本'}}bs.forEach(function(b){{b.addEventListener('click',function(){{go(b.dataset.f)}})}});go('all')}})();
+(function(){{var bs=document.querySelectorAll('#awf button');function go(k){{bs.forEach(function(b){{b.setAttribute('aria-pressed',b.dataset.f===k?'true':'false')}});var n=0;document.querySelectorAll('figure.ytc[data-aw]').forEach(function(f){{var on=(k==='all'||(' '+f.dataset.aw+' ').indexOf(' '+k+' ')>=0);f.style.display=on?'':'none';if(on)n++}});document.querySelectorAll('main h2').forEach(function(h){{var g=h.nextElementSibling;if(!g||!g.classList.contains('ytg'))return;var vis=[].some.call(g.querySelectorAll('figure'),function(f){{return f.style.display!=='none'}});h.style.display=vis?'':'none';g.style.display=vis?'':'none'}});document.getElementById('awc').textContent=(k==='all'?'全':'')+n+'本'}}bs.forEach(function(b){{b.addEventListener('click',function(){{go(b.dataset.f)}})}});go('all')}})();
 </script>''')
         body = f'''<header><a href="../../">← ダーツコラボ情報まとめ</a>　<a href="../">動画一覧</a>
 <h1>{e(title)}</h1><p class="lead">{e(desc)}全{total}本です。サムネイルをタップするとその場で再生できます。</p></header><main>
