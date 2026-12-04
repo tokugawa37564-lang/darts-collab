@@ -536,14 +536,14 @@ def barrel_page(upd, urls):
         kind = "w" if x.get("w") else "b"
         price = f'{x["p"]:,}円' if x.get("p") else "—"
         pl = f'<span>選手モデル：<b>{e(x["player"])}</b></span>' if x.get("player") else ""
-        im = f'<img class="bimg" src="{e(x["img"])}" alt="{e(x["n"])}" loading="lazy">' if x.get("img") else ""
+        im = ""  # 広告主要請により商品画像は表示しない
         lis.append(f'''<li class="bl" data-g="{x.get("g") or ""}" data-p="{x.get("p") or ""}" data-k="{kind}">
 <div class="bb">{e(x["b"])}</div><h3>{e(x["n"])}</h3>{im}
 <div class="sp"><span>重さ <b>{num(x.get("g"), "g")}</b></span><span><b>{e(mat)}</b></span><span>長さ <b>{num(x.get("len"), "mm")}</b></span><span>最大径 <b>{num(x.get("dia"), "mm")}</b></span><span>価格 <b>{price}</b></span>{pl}</div>
 <div class="links"><a href="{e(x["u"])}" target="_blank" rel="noopener">ダーツハイブで見る ↗</a></div></li>''')
     flt = lambda key, opts: f'<div class="flt" data-f="{key}">' + "".join(f'<button type="button" data-v="{v}" aria-pressed="{"true" if v == "all" else "false"}">{t}</button>' for v, t in opts) + "</div>"
     body = f'''<header><a href="../">← ダーツコラボ情報まとめ</a>
-<h1>ランダムバレル</h1><p class="lead">次のバレル、運にまかせてみませんか。ボタンを押すと、ソフトダーツ用（2BA）のバレルを{len(bs)}本の中から1本ランダムで選びます。重さ・値段・素材でしぼりこみもできます。</p><p class="lead">🎯 写真を見て値段・メーカー・重さを当てる<a href="quiz/" style="color:#2fbf71">「バレルゲッサー」</a>もあります。</p></header><main>
+<h1>ランダムバレル</h1><p class="lead">次のバレル、運にまかせてみませんか。ボタンを押すと、ソフトダーツ用（2BA）のバレルを{len(bs)}本の中から1本ランダムで選びます。重さ・値段・素材でしぼりこみもできます。</p></header><main>
 <section class="gacha" aria-label="ランダムで選ぶ">
 {flt("p", [("all", "値段すべて"), ("lo", "〜5,000円"), ("mid", "5,000〜15,000円"), ("hi", "15,000円〜")])}
 {flt("g", [("all", "重さすべて"), ("light", "〜17g"), ("std", "17〜19g"), ("heavy", "19g〜")])}
@@ -711,6 +711,17 @@ def quiz_page(upd, urls):
         aff = json.load(open(os.path.join(ROOT, "data.json"), encoding="utf-8")).get("aff", {})
     except Exception:
         aff = {}
+    # 広告主（A8経由）の要請で商品画像を削除したため、写真を使うゲッサーは一時休止
+    body = ('<header><a href="../">← ランダムバレル</a>\n<h1>バレルゲッサー</h1></header><main>\n'
+            '<p class="lead">バレルゲッサーは一時休止しています。</p>'
+            '<p>広告主からの要請により、バレルの商品画像をサイトから削除しました。写真を見て答えるゲームのため、画像なしでは成立しないことから休止しています。再開の方法を検討中です。</p>'
+            '<p><a href="../">ランダムバレル（スペック一覧）に戻る</a></p>\n</main>')
+    os.makedirs(os.path.join(ROOT, "barrel", "quiz"), exist_ok=True)
+    html = page("バレルゲッサー（一時休止中）", "バレルゲッサーは一時休止しています。", "barrel/quiz/", body, upd, "../../")
+    with open(os.path.join(ROOT, "barrel", "quiz", "index.html"), "w", encoding="utf-8") as fo:
+        fo.write(html)
+    urls.append((SITE + "barrel/quiz/", upd))
+    return
     data = [{"n": x["n"], "b": x["b"], "g": x.get("g"), "w": x.get("w"), "m": x.get("mat"), "l": x.get("len"), "d": x.get("dia"), "p": x["p"], "u": x["u"], "i": x["img"], "pl": x.get("player")} for x in bs]
     js_data = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
     text_mat = aff.get("dartshive_a8mat", "")
@@ -894,7 +905,7 @@ def setting_page(upd, urls):
         for c in col:
             colors.add(c)
         if tg.get("shape") or col:
-            cand.append([x["n"], x["b"], x["g"], x["len"], x["dia"], x["p"], a8(x["u"]), x.get("img") or "", tg.get("shape"), col])
+            cand.append([x["n"], x["b"], x["g"], x["len"], x["dia"], x["p"], a8(x["u"]), "", tg.get("shape"), col])
     def shaft_label(s):
         return f'{s["brand"]} {s["series"]} {s.get("size") or ""}'.strip()
     shafts = [[shaft_label(s), s["length_mm"], s["weight_g"]] for s in parts.get("shafts", []) if s.get("length_mm") and s.get("weight_g")]
@@ -939,7 +950,7 @@ $('sgo').addEventListener('click',function(){var p=pool(),res=$('sres');
  var b=pick(p),s=pick(S),f=pick(F),t=pick(T),r=pick(R);
  var tl=(b[3]||0)+s[1]+t[1],tw=b[2]+s[2]+f[1]+t[2]+r[1];
  res.innerHTML='<div class="bl"><div class="bb">'+b[1]+'</div><h3>'+b[0]+'</h3>'
- +(b[7]?'<img class="bimg" src="'+b[7]+'" alt="">':'')
+ +''
  +'<p class="sp"><span>バレル単体 <b>'+num(b[2],1)+'g</b></span><span>全長 <b>'+num(b[3],1)+'mm</b></span><span>最大径 <b>'+num(b[4],1)+'mm</b></span>'
  +(b[8]?'<span>形 <b>'+b[8]+'</b></span>':'')+(b[9].length?'<span>色 <b>'+b[9].join('・')+'</b></span>':'')
  +'<span>価格 <b>'+(b[5]?'¥'+b[5].toLocaleString():'—')+'</b></span></p>'
