@@ -866,6 +866,11 @@ VIDEO_TYPES = [("アワード", "award", "アワードムービー一覧", "コ�
 
 def video_pages(items, upd, urls):
     os.makedirs(os.path.join(ROOT, "video"), exist_ok=True)
+    for x in items:
+        x["_st"] = state(x)
+    cur = sorted([x for x in items if x["_st"] != "end"], key=lambda x: P(x["s"]) or NOW)
+    past = sorted([x for x in items if x["_st"] == "end"], key=lambda x: P(x["s"]) or NOW, reverse=True)
+    items = cur + past
     def one(en):
         t, u, k = (list(en) + ["", "", ""])[:3]
         prc = en[3] if len(en) > 3 else ""
