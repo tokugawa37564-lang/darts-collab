@@ -14,11 +14,11 @@ SALE_DAYS = 30
 MIN_ITEMS = 1  # タグは1件から全部ページを作る（城丘の指示で全件表示）
 
 GENRES = ["アニメ", "ゲーム", "キャラクター", "映画", "VTuber", "特撮", "お店", "パチスロ",
-          "食べ物・飲み物", "スポーツ・人物", "イラスト・クリエイター", "ダーツ"]
+          "食べ物・飲み物", "スポーツ・人物", "イラスト・クリエイター", "選手", "公式キャンペーン", "ダーツブランド", "祭り・大会"]
 SLUG = {
     "アニメ": "anime", "ゲーム": "game", "キャラクター": "character", "映画": "movie", "VTuber": "vtuber",
     "特撮": "tokusatsu", "お店": "shop-campaign", "パチスロ": "pachislot", "食べ物・飲み物": "food-drink",
-    "スポーツ・人物": "sports-person", "イラスト・クリエイター": "illustrator", "ダーツ": "darts-brand",
+    "スポーツ・人物": "sports-person", "イラスト・クリエイター": "illustrator", "選手": "player", "公式キャンペーン": "official-campaign", "ダーツブランド": "darts-brand", "祭り・大会": "festival",
     "ソニック": "sonic", "ぷよぷよ": "puyopuyo", "仮面ライダー": "kamen-rider", "ストリートファイター": "street-fighter",
     "アイドルマスター": "idolmaster", "ペルソナ": "persona", "ディズニー": "disney", "サンリオ": "sanrio",
     "ルパン三世": "lupin", "ジャグラー": "juggler", "モンスターハンター": "monster-hunter", "龍が如く": "yakuza",

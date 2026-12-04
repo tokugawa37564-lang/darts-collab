@@ -277,7 +277,10 @@ body.resmode #sch,body.resmode header.band,body.resmode .jump,body.resmode .bar,
       <button data-v="食べ物・飲み物" aria-pressed="false">食べ物・飲み物</button>
       <button data-v="スポーツ・人物" aria-pressed="false">スポーツ・人物</button>
       <button data-v="イラスト・クリエイター" aria-pressed="false">イラスト・クリエイター</button>
-      <button data-v="ダーツ" aria-pressed="false">ダーツ</button>
+      <button data-v="選手" aria-pressed="false">選手</button>
+      <button data-v="公式キャンペーン" aria-pressed="false">公式キャンペーン</button>
+      <button data-v="ダーツブランド" aria-pressed="false">ダーツブランド</button>
+      <button data-v="祭り・大会" aria-pressed="false">祭り・大会</button>
     </div></div>
   </div>
 </div>
@@ -361,7 +364,7 @@ const lab=x=>!x.e&&x.st==="on"?"発売中":!x.e&&x.st==="end"?"発売済み":lab
 const amz=q=>{let u="https://www.amazon.co.jp/s?k="+encodeURIComponent(q);if(AFF.amazon)u+="&tag="+encodeURIComponent(AFF.amazon);return u};
 const rktU=q=>"https://search.rakuten.co.jp/search/mall/"+encodeURIComponent(q+" ダーツ")+"/";
 const rkt=q=>{const u=rktU(q);if(AFF.rakuten_a8)return "https://rpx.a8.net/svt/ejp?a8mat="+AFF.rakuten_a8+"&rakuten=y&a8ejpredirect="+encodeURIComponent(AFF.rakuten_hgc+"?pc="+encodeURIComponent(u)+"&m="+encodeURIComponent(u));if(AFF.moshimo_a_id)return "https://af.moshimo.com/af/c/click?a_id="+encodeURIComponent(AFF.moshimo_a_id)+"&p_id=54&pc_id=54&pl_id=616&url="+encodeURIComponent(u);return AFF.rakuten?`https://hb.afl.rakuten.co.jp/hgc/${encodeURIComponent(AFF.rakuten)}/?pc=${encodeURIComponent(u)}&m=${encodeURIComponent(u)}`:u};
-const GEN=["アニメ","ゲーム","キャラクター","映画","VTuber","特撮","お店","パチスロ","食べ物・飲み物","スポーツ・人物","イラスト・クリエイター","ダーツ"];
+const GEN=["アニメ","ゲーム","キャラクター","映画","VTuber","特撮","お店","パチスロ","食べ物・飲み物","スポーツ・人物","イラスト・クリエイター","選手","公式キャンペーン","ダーツブランド","祭り・大会"];
 const short=t=>{const m=String(t).match(/[『「〈]([^』」〉]+)[』」〉]/);let s=m?m[1]:String(t).replace(/[（(].*?[）)]/g,"").split(/[×✕]/).find(p=>!/ダーツライブ|DARTSLIVE|ダーツハイブ|PHOENIX|フェニックス|快活|自遊空間|Disney Collection|Pixar Collection/i.test(p))||String(t);
   return s.replace(/Disney Collection|Pixar Collection|ダーツライブカード|ダーツセット|ダーツグッズ|コラボ.*$|TVアニメ|劇場版|映画/g,"").replace(/[『』「」]/g,"").trim()||String(t)};
 const kwOf=x=>x?(x.mq||(x.tg||[]).filter(t=>!GEN.includes(t)).slice(-1)[0]||short(x.t)):"";
@@ -449,7 +452,7 @@ document.getElementById("resBack").addEventListener("click",()=>{document.body.c
 let A8OK=true,A8T=false;
 function a8dh(){if(!AFF.dartshive_a8mat||!A8OK)return;if(!A8T){A8T=true;const i=new Image();i.onerror=()=>{A8OK=false;document.querySelectorAll('a[data-a8]').forEach(a=>{a.href=a.dataset.a8;a.removeAttribute('data-a8');const p=a.querySelector('.pr');if(p)p.remove()})};i.src="https://www12.a8.net/0.gif?a8mat="+AFF.dartshive_a8mat}document.querySelectorAll('a[href*="dartshive.jp"]:not([data-a8])').forEach(a=>{if(a.href.includes('a8.net'))return;a.dataset.a8=a.getAttribute('href');a.href="https://px.a8.net/svt/ejp?a8mat="+AFF.dartshive_a8mat+"&a8ejpredirect="+encodeURIComponent(a.getAttribute("href"));a.rel="sponsored noopener";if(!a.querySelector(".pr"))a.insertAdjacentHTML("afterbegin",'<span class="pr">PR</span>')})}
 new MutationObserver(a8dh).observe(document.body,{childList:true,subtree:true});
-const GENRES12=["アニメ","ゲーム","キャラクター","映画","VTuber","特撮","お店","パチスロ","食べ物・飲み物","スポーツ・人物","イラスト・クリエイター","ダーツ"];
+const GENRES12=["アニメ","ゲーム","キャラクター","映画","VTuber","特撮","お店","パチスロ","食べ物・飲み物","スポーツ・人物","イラスト・クリエイター","選手","公式キャンペーン","ダーツブランド","祭り・大会"];
 function tgMark(v){for(const c of document.querySelectorAll("#tgGrid .tcard"))c.setAttribute("aria-pressed",String(c.dataset.tg===v))}
 function gsClear(){for(const b of document.querySelectorAll("#gs button"))b.setAttribute("aria-pressed","false")}
 function goTo(el){if(!el)return;el.scrollIntoView({block:"start"});const br=document.querySelector(".bar");if(br&&getComputedStyle(br).position==="sticky")scrollBy(0,-(br.offsetHeight+12))}
