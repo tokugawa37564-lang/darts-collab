@@ -163,8 +163,10 @@ def sec_v(cls, name, arr, vids, sec, imgs=None):
         if sec == "g":
             if _re.search(r"ファンダーツ", p) and ("ファンダーツ", "main") in groups:
                 ks.append((("ファンダーツ", "main"), 0))
-            if _re.search(r"セット|カード|グッズ|商品|フィギュア", p) and ("商品・特典", "main") in groups:
-                ks.append((("商品・特典", "main"), 0))
+            if _re.search(r"セット|カード|グッズ|商品|フィギュア|アイテム|製品|販売|購入", p):
+                for c in ("main", "bonus"):
+                    if ("商品・特典", c) in groups:
+                        ks.append((("商品・特典", c), 0))
         else:
             hits = []
             for rex, g in ((r"ファンダーツ", "ファンダーツ"), (r"ライブエフェクト", "ライブエフェクト"), (r"アワード", "アワード"), (r"テーマ", "テーマ")):
