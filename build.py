@@ -471,7 +471,7 @@ GA = """<script async src="https://pagead2.googlesyndication.com/pagead/js/adsby
 
 FOOT = """<footer><p>当サイトは個人が運営する非公式のまとめで、各社の公式サイトではありません。期間や内容は変わることがあるので、参加・購入の前に各リンク先の公式ページで確認してください。作品名・商標は各権利者のものです。</p>
 <p>当サイトはアフィリエイトプログラムに参加しており、リンク経由の購入で運営者が紹介料を受け取ることがあります。Amazonのアソシエイトとして、当サイトは適格販売により収入を得ています。</p>
-<p><a href="{up}privacy.html">運営者情報・プライバシーポリシー</a>　<a href="{up}">トップページ</a>　<a href="{up}tag/">作品・ジャンル一覧</a>　<a href="{up}video/">動画一覧</a>　<a href="{up}guide/">読み物</a>　<a href="{up}barrel/">ランダムバレル</a>　<a href="{up}barrel/quiz/">バレルゲッサー</a>　<a href="{up}arrange/">アレンジゲーム</a></p>
+<p><a href="{up}privacy.html">運営者情報・プライバシーポリシー</a>　<a href="{up}">トップページ</a>　<a href="{up}tag/">作品・ジャンル一覧</a>　<a href="{up}video/">動画一覧</a>　<a href="{up}guide/">読み物</a>　<a href="{up}setting/">ランダムセッティング</a>　<a href="{up}barrel/">ランダムバレル</a>　<a href="{up}barrel/quiz/">バレルゲッサー</a>　<a href="{up}arrange/">アレンジゲーム</a></p>
 <p>最終更新：{upd}</p></footer>"""
 
 
@@ -858,6 +858,102 @@ def arrange_page(upd, urls):
         fo.write(html)
     urls.append((SITE + "arrange/", upd))
 
+SETTING_CSS = """.sform{border:2px solid var(--line);border-radius:20px;padding:18px;margin:18px 0;background:var(--card)}
+.srow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 10px}.srow b{min-width:52px}
+.srow select{font:inherit;font-size:15px;padding:7px 10px;border-radius:10px;border:1px solid var(--line);background:var(--chip);color:var(--ink)}
+.sres .bl{border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:var(--card);margin:12px 0}
+.sres .bl h3{font-size:18px;margin:2px 0 6px;line-height:1.4}.sres .bb{font-size:12px;color:var(--sub);font-weight:700}
+.sres .bimg{display:block;width:100%;height:auto;border-radius:10px;margin:0 0 8px;background:#fff}
+.sres table{width:100%;border-collapse:collapse;font-size:14px}.sres td{padding:6px 4px;border-top:1px solid var(--line)}
+.sres td:first-child{color:var(--sub);width:96px}.sres .tot{font-size:16px;font-weight:800}
+"""
+
+
+def setting_page(upd, urls):
+    try:
+        sd = json.load(open(os.path.join(ROOT, "setting_data.json"), encoding="utf-8"))
+    except Exception:
+        return
+    tags, parts = sd.get("tags", {}), sd.get("parts", {})
+    bd = json.load(open(os.path.join(ROOT, "barrels.json"), encoding="utf-8"))
+    mat = json.load(open(os.path.join(ROOT, "data.json"), encoding="utf-8")).get("aff", {}).get("dartshive_a8mat", "")
+    def a8(u):
+        if not mat:
+            return u
+        return f"https://px.a8.net/svt/ejp?a8mat={mat}&a8ejpredirect={urllib.parse.quote(u, safe='')}"
+    cand = []
+    colors = set()
+    for x in bd["barrels"]:
+        m = _re.search(r"/(?:shopdetail|view/item)/(\d+)", x.get("u") or "")
+        tg = tags.get(m.group(1)) if m else None
+        if not tg:
+            continue
+        col = tg.get("color") or []
+        if isinstance(col, str):
+            col = [col]
+        for c in col:
+            colors.add(c)
+        if tg.get("shape") or col:
+            cand.append([x["n"], x["b"], x["g"], x["len"], x["dia"], x["p"], a8(x["u"]), x.get("img") or "", tg.get("shape"), col])
+    def shaft_label(s):
+        return f'{s["brand"]} {s["series"]} {s.get("size") or ""}'.strip()
+    shafts = [[shaft_label(s), s["length_mm"], s["weight_g"]] for s in parts.get("shafts", []) if s.get("length_mm") and s.get("weight_g")]
+    flights = [[f'{f["brand"]} {f["series"]}', f["weight_g"]] for f in parts.get("flights", []) if f.get("weight_g")]
+    tips = [[f'{t["brand"]} {t["name"]}', t["length_mm"], t["weight_g"]] for t in parts.get("tips", []) if t.get("length_mm") and t.get("weight_g")]
+    rings = [[f'{r["brand"]} {r["name"]}', r["weight_g"]] for r in parts.get("rings", []) if r.get("weight_g")]
+    js = ("var B=" + json.dumps(cand, ensure_ascii=False) + ",S=" + json.dumps(shafts, ensure_ascii=False)
+          + ",F=" + json.dumps(flights, ensure_ascii=False) + ",T=" + json.dumps(tips, ensure_ascii=False)
+          + ",R=" + json.dumps(rings, ensure_ascii=False) + ";" + SETTING_JS)
+    copts = "".join(f'<option value="{e(c)}">{e(c)}</option>' for c in sorted(colors))
+    body = ('<header><a href="../">← ダーツコラボ情報まとめ</a>\n<h1>ランダムセッティング</h1>'
+            '<p class="lead">重さ・色・形の条件を選ぶと、条件に合うバレルと、シャフト・フライト・ティップ・シャンパンリングの組み合わせをランダムで出します。'
+            f'対象バレルは形・色が確認できた{len(cand)}本です（順次追加中）。全長はシャフトの長さの測り方がメーカーで違うため目安です。</p></header>'
+            '<main>\n<div class="sform">'
+            '<div class="srow"><b>重さ</b><select id="sw"><option value="">指定なし</option><option value="0-16.9">〜16.9g</option><option value="17-18.9">17.0〜18.9g</option><option value="19-20.9">19.0〜20.9g</option><option value="21-99">21.0g〜</option></select><span style="color:var(--sub);font-size:13px">バレル単体の重さ</span></div>'
+            '<div class="srow"><b>色</b><select id="sc"><option value="">指定なし</option>' + copts + '</select></div>'
+            '<div class="srow"><b>形</b><select id="ss"><option value="">指定なし</option><option>ストレート</option><option>トルピード</option><option>樽型</option><option>その他</option></select></div>'
+            '<p class="cnt" id="scnt"></p>'
+            '<div style="text-align:center"><button class="go" id="sgo">この条件でセッティングを出す</button></div></div>'
+            '<div class="sres" id="sres"></div>\n'
+            '<script>' + js + '</script>\n</main>')
+    os.makedirs(os.path.join(ROOT, "setting"), exist_ok=True)
+    html = page("ランダムセッティング", "重さ・色・形の条件から、バレルとシャフト・フライト・ティップ・シャンパンリングの組み合わせをランダムで提案します。", "setting/", body, upd, "../")
+    html = html.replace("</style>", SETTING_CSS + "</style>", 1)
+    with open(os.path.join(ROOT, "setting", "index.html"), "w", encoding="utf-8") as fo:
+        fo.write(html)
+    urls.append((SITE + "setting/", upd))
+
+
+SETTING_JS = r"""
+function $(i){return document.getElementById(i)}
+function pool(){var w=$('sw').value,c=$('sc').value,s=$('ss').value;return B.filter(function(x){
+ if(w){var p=w.split('-');if(!(x[2]>=+p[0]&&x[2]<=+p[1]))return false}
+ if(c&&x[9].indexOf(c)<0)return false;
+ if(s&&x[8]!==s)return false;return true})}
+function upd(){$('scnt').textContent='対象バレル：'+pool().length+'本'}
+['sw','sc','ss'].forEach(function(i){$(i).addEventListener('change',upd)});upd();
+function pick(a){return a[Math.floor(Math.random()*a.length)]}
+function num(v,d){return v==null?'—':(+v).toFixed(d)}
+$('sgo').addEventListener('click',function(){var p=pool(),res=$('sres');
+ if(!p.length){res.innerHTML='<p class="spin">条件に合うバレルがまだ登録されていません。条件をゆるめてみてください。</p>';return}
+ var b=pick(p),s=pick(S),f=pick(F),t=pick(T),r=pick(R);
+ var tl=(b[3]||0)+s[1]+t[1],tw=b[2]+s[2]+f[1]+t[2]+r[1];
+ res.innerHTML='<div class="bl"><div class="bb">'+b[1]+'</div><h3>'+b[0]+'</h3>'
+ +(b[7]?'<img class="bimg" src="'+b[7]+'" alt="">':'')
+ +'<p class="sp"><span>バレル単体 <b>'+num(b[2],1)+'g</b></span><span>全長 <b>'+num(b[3],1)+'mm</b></span><span>最大径 <b>'+num(b[4],1)+'mm</b></span>'
+ +(b[8]?'<span>形 <b>'+b[8]+'</b></span>':'')+(b[9].length?'<span>色 <b>'+b[9].join('・')+'</b></span>':'')
+ +'<span>価格 <b>'+(b[5]?'¥'+b[5].toLocaleString():'—')+'</b></span></p>'
+ +'<p class="links"><a href="'+b[6]+'" target="_blank" rel="sponsored noopener">ダーツハイブで見る</a></p></div>'
+ +'<div class="bl"><h3>セッティング</h3><table>'
+ +'<tr><td>シャフト</td><td>'+s[0]+'（'+num(s[1],1)+'mm／'+num(s[2],2)+'g）</td></tr>'
+ +'<tr><td>フライト</td><td>'+f[0]+'（'+num(f[1],2)+'g）</td></tr>'
+ +'<tr><td>ティップ</td><td>'+t[0]+'（'+num(t[1],1)+'mm／'+num(t[2],2)+'g）</td></tr>'
+ +'<tr><td>シャンパンリング</td><td>'+r[0]+'（'+num(r[1],2)+'g）</td></tr>'
+ +'<tr><td>合計</td><td class="tot">全長 約'+num(tl,1)+'mm／総重量 約'+num(tw,2)+'g</td></tr>'
+ +'</table><p style="color:var(--sub);font-size:12px">全長はバレル+シャフト+ティップの合計の目安です。</p></div>'});
+"""
+
+
 VIDEO_TYPES = [("アワード", "award", "アワードムービー一覧", "コラボのアワードムービー（ONE BULL・LOW TON・HAT TRICKなど）を全コラボ分まとめて見られるページです。"),
                ("ライブエフェクト", "liveeffect", "ライブエフェクト一覧", "コラボのライブエフェクト動画を全コラボ分まとめて見られるページです。"),
                ("テーマ", "theme", "テーマ一覧", "コラボのダーツライブテーマ／ムービーテーマ動画を全コラボ分まとめて見られるページです。"),
@@ -1020,6 +1116,7 @@ def main():
                 if os.path.exists(os.path.join(ROOT, "guide", g, "index.html")):
                     urls.append((SITE + f"guide/{g}/", upd))
     video_pages(items, upd, urls)
+    setting_page(upd, urls)
     barrel_page(upd, urls)
     quiz_page(upd, urls)
     arrange_page(upd, urls)
