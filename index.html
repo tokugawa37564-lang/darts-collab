@@ -496,6 +496,7 @@ function start(data){
   setTimeout(jump,0);
   FDS=data.fundarts||[];SETS=data.sets||[];CARDS=data.cards||[];NOTE=data.note||"";
   renderCat();
+  catJump();
 }
 const GCOL={"ダーツライブ":"#d3202c","フェニックス":"#12804a"};
 const genreOf=x=>{const m=mkOf(x);return m.includes("DARTSLIVE")||!m.includes("PHOENIX")?"ダーツライブ":"フェニックス"};
@@ -631,10 +632,11 @@ function renderCat(){
 }
 document.getElementById("catBody").addEventListener("click",e=>{if(e.target.closest(".more")){MORE=true;renderCat()}});
 document.getElementById("cs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;C=b.dataset.v;MORE=false;press("cs",C);renderCat()});
+function catJump(){const m=location.hash.match(/^#cat-(dc|fd|ds|dc2|pc)$/);if(!m)return;C=m[1];MORE=false;press("cs",C);renderCat();const el=document.getElementById("cat");if(el)el.scrollIntoView({block:"start"})}
 function jump(){const id=location.hash.slice(1);if(!id.startsWith("c-"))return;let el=document.getElementById(id);
   if(!el){F="all";K="all";M="all";G="all";press("gs","all");Q="";tgMark(null);press("fs","all");press("ks","all");press("ms","all");render();el=document.getElementById(id)}
   if(!el)return;if(el.tagName==="DETAILS")el.open=true;el.scrollIntoView({block:"start"});const br=document.querySelector(".bar");if(br&&getComputedStyle(br).position==="sticky")scrollBy(0,-(br.offsetHeight+12));el.style.outline="3px solid var(--red)";setTimeout(()=>el.style.outline="",2000)}
-addEventListener("hashchange",jump);
+addEventListener("hashchange",()=>{catJump();jump()});
 fetch("data.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(start)
  .catch(()=>{document.getElementById("next").textContent="データを読み込めませんでした。少し時間をおいて開き直してください。"});
 
