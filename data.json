@@ -566,7 +566,8 @@
      "デジコン",
      "1,200Coin"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "waral",
@@ -610,7 +611,8 @@
      "https://www.youtube.com/watch?v=Z9vHqXsBKPY",
      "紹介動画"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "bleach",
@@ -786,7 +788,8 @@
      "https://www.youtube.com/watch?v=d25sMiQHIWo",
      "ファンダーツ"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "mushi",
@@ -919,7 +922,8 @@
      "アワードムービー",
      "1,000Coin"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "keroro",
@@ -968,7 +972,8 @@
      "https://www.youtube.com/watch?v=b5zl0e90aQ8",
      "プレイ特典"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "rider1",
@@ -1093,7 +1098,8 @@
      "https://www.youtube.com/watch?v=jMu3HPuoauE",
      "ファンダーツ"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "sf6",
@@ -1962,7 +1968,8 @@
      "プレイ特典",
      "無料"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "p5x",
@@ -2094,7 +2101,8 @@
      "デジコン",
      "900Coin"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "kleiner",
@@ -2130,7 +2138,8 @@
      "https://www.youtube.com/watch?v=Uc8tUFTuvZE",
      "ゲーム紹介"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "zoo",
@@ -2246,7 +2255,8 @@
      "https://www.youtube.com/watch?v=HUzbrBLOPGE",
      "紹介動画"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "pgacha",
@@ -2278,7 +2288,8 @@
    ],
    "mq": "プレイヤーグッズ",
    "yt": [],
-   "img": "https://dl.cdn.dartslive.com/com/wp-content/uploads/2025/07/11102144/250729_collab_01.jpg"
+   "img": "https://dl.cdn.dartslive.com/com/wp-content/uploads/2025/07/11102144/250729_collab_01.jpg",
+   "shops": []
   },
   {
    "id": "sanrio",
@@ -2520,7 +2531,8 @@
      "https://www.youtube.com/watch?v=3iIbbqVXDXY",
      "プレイ特典"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "arle",
@@ -2672,7 +2684,8 @@
      "デジコン",
      "1,000Coin"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "jug2",
@@ -2751,7 +2764,8 @@
      "デジコン",
      "80PC～160PC"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "niji",
@@ -3049,14 +3063,6 @@
      "https://www.s-darts.com/shopdetail/000000050698/"
     ],
     [
-     "ダーツハイブ（MONSTER HUNTER 20th ダーツライブカード「リオレウス」）",
-     "https://www.dartshive.jp/shopdetail/000000047607"
-    ],
-    [
-     "ダーツハイブ（MONSTER HUNTER 20th ダーツライブカード「フルフル」）",
-     "https://www.dartshive.jp/shopdetail/000000047610"
-    ],
-    [
      "楽天（モンスターハンター20周年記念「フルフル」ダーツライブカード（エスダーツ））",
      "https://item.rakuten.co.jp/s-darts/dla3824"
     ],
@@ -3140,7 +3146,8 @@
      "https://www.youtube.com/watch?v=CWFylL9ys_8",
      "紹介動画"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "jug1",
@@ -3151,12 +3158,7 @@
    "s": "2024-08-27",
    "e": "2024-11-19T12:00",
    "other": [],
-   "l": [
-    [
-     "記事",
-     "https://news.biglobe.ne.jp/economy/0827/prt_240827_6610155992.html"
-    ]
-   ],
+   "l": [],
    "digital": [
     "ミッション達成でジャグラーのアイテムがもらえる：COUNT-UP 10回でMOTION SCREEN、S.CRICKET 10回でMARK EFFECT、501 GAME 10回でTRIPLE EFFECT、アワードアイテムなど",
     "コラボアイテムの紹介動画を無料公開"
@@ -3472,7 +3474,8 @@
      "https://www.youtube.com/watch?v=fCqSWgBGQcA",
      "紹介動画"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "cuervo25",
@@ -3520,7 +3523,8 @@
      "https://www.youtube.com/watch?v=KyL_dp4VSj0",
      "紹介動画"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "p5xkichi",
@@ -3551,7 +3555,8 @@
     "ペルソナ"
    ],
    "img": "https://dl.cdn.dartslive.com/com/wp-content/uploads/2025/09/02100032/p5x_kv.jpg",
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "discup",
@@ -3645,7 +3650,8 @@
      "アワードムービー",
      "900Coin"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "ryu",
@@ -3729,7 +3735,8 @@
      "デジコン",
      "1,000Coin"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "sanrio3",
@@ -3854,7 +3861,8 @@
      "デジコン",
      "900Coin"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "sunrockers",
@@ -3926,7 +3934,8 @@
      "デジコン",
      "900Coin"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "gotoubun",
@@ -4182,7 +4191,8 @@
      "グッズ特典",
      "カード付属"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "jagariko",
@@ -4499,7 +4509,8 @@
      "アワードムービー",
      "1,000Coin"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "lupin3",
@@ -4577,7 +4588,8 @@
      "https://www.youtube.com/watch?v=SgWTiMBT93c",
      "紹介動画"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "tokyorev",
@@ -4696,7 +4708,8 @@
      "デジコン",
      "無料"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "sanrioset26",
@@ -5012,7 +5025,8 @@
     "ペルソナ"
    ],
    "img": "https://p5x.jp/assets/images/ogp/ogp03.jpg",
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "sanrio2",
@@ -5107,7 +5121,8 @@
      "デジコン",
      "1,000Coin"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "sammy50",
@@ -5260,7 +5275,8 @@
      "https://www.youtube.com/watch?v=OkgNNaRrPmo",
      "プレイ特典"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "monogatari",
@@ -5550,7 +5566,8 @@
      "デジコン",
      "900Coin"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "hokuto",
@@ -5708,7 +5725,8 @@
      "デジコン",
      "1,200Coin"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "gal",
@@ -5768,7 +5786,8 @@
      "https://www.youtube.com/watch?v=zYgI7UcpS7w",
      "紹介動画"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "tokyorev2",
@@ -5925,7 +5944,8 @@
      "デジコン",
      "900Coin"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "yakuza7",
@@ -5953,7 +5973,8 @@
     "龍が如く"
    ],
    "img": "https://www.famitsu.com/images/000/190/528/z_5e18037195866.jpg",
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "lupinfirst",
@@ -6018,7 +6039,8 @@
      "デジコン",
      "無料"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "avengers",
@@ -6046,7 +6068,8 @@
     "マーベル"
    ],
    "img": "https://dartsmeeee.com/wp-content/uploads/2019/04/190422_12.jpg",
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "aot2",
@@ -6119,7 +6142,8 @@
      "デジコン",
      "無料"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "aot1",
@@ -6195,7 +6219,8 @@
      "テーマ",
      "100Coin"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "metaphor",
@@ -6237,7 +6262,8 @@
      "ライブエフェクト",
      "無料"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "sanx",
@@ -6528,92 +6554,15 @@
    ],
    "shops": [
     [
-     "ダーツハイブ（ミニオン ダーツセット typeA）",
-     "https://www.dartshive.jp/shopdetail/000000045783/",
-     "https://makeshop-multi-images.akamaized.net/dartshive/shopimages/83/57/1_000000045783.jpg"
-    ],
-    [
      "TiTO",
      "https://www.tito-shop.com/product/detail/ba-dlv-009-"
     ],
     [
      "マキシム",
      "https://www.maximnet.co.jp/shopdetail/000000018084/"
-    ],
-    [
-     "ダーツハイブ（Winter typeB）",
-     "https://www.dartshive.jp/shopdetail/000000047068/",
-     "https://makeshop-multi-images.akamaized.net/dartshive/shopimages/68/70/1_000000047068.jpg"
-    ],
-    [
-     "ダーツハイブ（Winter typeE）",
-     "https://www.dartshive.jp/shopdetail/000000047514/",
-     "https://makeshop-multi-images.akamaized.net/dartshive/shopimages/14/75/1_000000047514.jpg"
-    ],
-    [
-     "ダーツハイブ（Winter typeF）",
-     "https://www.dartshive.jp/shopdetail/000000047515/"
-    ],
-    [
-     "ダーツハイブ（ミニオン DARTSLIVECARD typeA）",
-     "https://www.dartshive.jp/shopdetail/000000044645"
-    ],
-    [
-     "ダーツハイブ（ミニオン DARTSLIVECARD typeB）",
-     "https://www.dartshive.jp/shopdetail/000000044646"
-    ],
-    [
-     "ダーツハイブ（ミニオン DARTSLIVECARD typeC）",
-     "https://www.dartshive.jp/shopdetail/000000044647"
-    ],
-    [
-     "ダーツハイブ（ミニオン DARTSLIVECARD typeD）",
-     "https://www.dartshive.jp/shopdetail/000000044648"
-    ],
-    [
-     "ダーツハイブ（ミニオン DARTSLIVECARD typeE）",
-     "https://www.dartshive.jp/shopdetail/000000044649"
-    ],
-    [
-     "ダーツハイブ（ミニオン ダーツセット typeB）",
-     "https://www.dartshive.jp/shopdetail/000000045784",
-     "https://makeshop-multi-images.akamaized.net/dartshive/shopimages/84/57/1_000000045784.jpg"
-    ],
-    [
-     "ダーツハイブ（ミニオン ダーツケース KRYSTAL ONE typeA）",
-     "https://www.dartshive.jp/shopdetail/000000045785",
-     "https://makeshop-multi-images.akamaized.net/dartshive/shopimages/85/57/1_000000045785.jpg"
-    ],
-    [
-     "ダーツハイブ（ミニオン ダーツケース KRYSTAL ONE typeB）",
-     "https://www.dartshive.jp/shopdetail/000000045786",
-     "https://makeshop-multi-images.akamaized.net/dartshive/shopimages/86/57/1_000000045786.jpg"
-    ],
-    [
-     "ダーツハイブ（ミニオン ダーツフライト Fit Flight typeA）",
-     "https://www.dartshive.jp/shopdetail/000000045790"
-    ],
-    [
-     "ダーツハイブ（ミニオン DARTSLIVECARD 12星座 PISCES）",
-     "https://www.dartshive.jp/shopdetail/000000049829",
-     "https://makeshop-multi-images.akamaized.net/dartshive/shopimages/29/98/1_000000049829.jpg"
-    ],
-    [
-     "ダーツハイブ（ミニオン Fit Flight 12星座 LIBRA）",
-     "https://www.dartshive.jp/shopdetail/000000049860",
-     "https://makeshop-multi-images.akamaized.net/dartshive/shopimages/60/98/1_000000049860.jpg"
     ]
    ],
-   "l": [
-    [
-     "12星座シリーズ",
-     "https://www.dartshive.jp/html/page564.html"
-    ],
-    [
-     "第4弾 Winter",
-     "https://dartshive.com/event/202412_minions.html"
-    ]
-   ],
+   "l": [],
    "tg": [
     "映画",
     "キャラクター"
@@ -6858,18 +6807,6 @@
     [
      "マキシム（Aqours）",
      "https://maximnet.co.jp/shopdetail/000000017057"
-    ],
-    [
-     "イーアールスポーツ（Liella!）",
-     "https://www.er-sports.com/shopdetail/000000015719/"
-    ],
-    [
-     "ダーツハイブ（ラブライブ!スーパースター!! ダーツライブカード（葉月恋Ver.））",
-     "https://www.dartshive.jp/shopdetail/000000038835"
-    ],
-    [
-     "ダーツハイブ（ラブライブ!スーパースター!! L-Flight PRO（澁谷かのんVer.））",
-     "https://www.dartshive.jp/shopdetail/000000039010"
     ],
     [
      "ダーツハイブ（ラブライブ！シリーズ ダーツセット（Aqours））",
@@ -7368,7 +7305,8 @@
      "第2弾 ダーツライブ2 テーマ"
     ]
    ],
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "reparty26",
@@ -7400,7 +7338,8 @@
      "https://www.youtube.com/watch?v=1xJFJxDljNw",
      "プレイ特典"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "party26",
@@ -7436,7 +7375,8 @@
      "https://www.youtube.com/watch?v=1xJFJxDljNw",
      "プレイ特典"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "party25",
@@ -7472,7 +7412,8 @@
      "https://www.youtube.com/watch?v=14gh6ju92ig",
      "プレイ特典"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "monst",
@@ -7497,10 +7438,6 @@
    ],
    "l": [
     [
-     "記事",
-     "https://octoba.net/archives/20200310-monsterstrikepr-news.html"
-    ],
-    [
      "自遊空間公式X（応募の投稿）",
      "https://x.com/Jiqoo_official/status/1239391439970168832"
     ]
@@ -7510,7 +7447,8 @@
     "ゲーム",
     "モンスト"
    ],
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "wannyan26",
@@ -7667,7 +7605,8 @@
      "e": "2026-12-08T12:00",
      "d": "後半"
     }
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "wannyan19",
@@ -7794,7 +7733,8 @@
      "https://www.youtube.com/watch?v=Ru5jE9TwqR0",
      "プレイ特典"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "r1monst",
@@ -7823,7 +7763,8 @@
     "モンスト"
    ],
    "img": "https://vs.phoenixdarts.com/img/event/cpn_mnst/sns_thumb.jpg",
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "baki",
@@ -7900,7 +7841,8 @@
      "デジコン",
      "カプセル景品"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "patlabor",
@@ -7939,7 +7881,8 @@
      "https://www.youtube.com/watch?v=Z24wmtvGs4o",
      "紹介動画"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "dbzf",
@@ -7981,7 +7924,8 @@
      "https://www.youtube.com/watch?v=PXq8emzi-XU",
      "紹介動画"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "trinidad",
@@ -8008,7 +7952,8 @@
     "ダーツブランド"
    ],
    "img": "https://vs.phoenixdarts.com/img/cpn/mission201705/main_image_trinidad.png",
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "legend",
@@ -8047,7 +7992,8 @@
      "https://www.youtube.com/watch?v=O4cU9TR8vYU",
      "ゲーム紹介"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "mhmovie",
@@ -8087,7 +8033,8 @@
      "デジコン",
      "マイル交換"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "kiwami2",
@@ -8119,7 +8066,8 @@
      "https://www.youtube.com/watch?v=34yRmi1maNg",
      "プレイ特典"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "yakuza6",
@@ -8152,7 +8100,8 @@
      "https://www.youtube.com/watch?v=JKlQZzhtRLA",
      "プレイ特典"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "yakuza4",
@@ -8179,7 +8128,8 @@
     "ゲーム",
     "龍が如く"
    ],
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "kaikatsu8",
@@ -8210,7 +8160,8 @@
    ],
    "mq": "コカ・コーラ",
    "img": "https://www.dartslive.com/jp/news/img/article/170822_09.jpg",
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "kaikatsu7",
@@ -8247,7 +8198,8 @@
    ],
    "mq": "プレモル",
    "img": "https://www.kaikatsu.jp/info/images/2018/11/pliaydate_tsuji.png",
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "kaikatsu6",
@@ -8278,7 +8230,8 @@
     "ソニック"
    ],
    "img": "https://www.dartslive.com/jp/news/img/article/160824_04.png",
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "kaikatsu5",
@@ -8309,7 +8262,8 @@
     "ストリートファイター"
    ],
    "img": "https://www.kaikatsu.jp/info/images/2018/11/STFV_Darts_2.jpg",
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "jiqoo3",
@@ -8341,7 +8295,8 @@
      "https://www.youtube.com/watch?v=3E0vNmA_Trw",
      "プレイ特典"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "jiqoo2",
@@ -8377,7 +8332,8 @@
      "https://www.youtube.com/watch?v=wRYSNbV87T8",
      "プレイ特典"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "baymax",
@@ -8962,7 +8918,8 @@
     "ガールズ&パンツァー"
    ],
    "img": "https://prtimes.jp/i/31507/5/resize/d31507-5-408613-2.jpg",
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "disneybrass",
@@ -8983,12 +8940,7 @@
    "pr": [
     "各4,620円（税込）"
    ],
-   "l": [
-    [
-     "記事",
-     "https://bestcalendar.jp/press/110197"
-    ]
-   ],
+   "l": [],
    "kw": "ディズニー Disney",
    "tg": [
     "キャラクター",
@@ -9265,23 +9217,7 @@
      "https://x.com/DARTSHIVE/status/1962772486400917687"
     ]
    ],
-   "shops": [
-    [
-     "ダーツハイブ",
-     "https://www.dartshive.jp/shopdetail/000000051924/",
-     "https://makeshop-multi-images.akamaized.net/dartshive/shopimages/24/19/1_000000051924.jpg"
-    ],
-    [
-     "ダーツハイブ（ぼのぼの DARTSLIVE CARD「ぼのぼのとハートのこと」）",
-     "https://www.dartshive.jp/shopdetail/000000051926",
-     "https://makeshop-multi-images.akamaized.net/dartshive/shopimages/26/19/1_000000051926.jpg"
-    ],
-    [
-     "ダーツハイブ（ぼのぼの DARTSLIVE CARD「ぼのぼのとフラワーのこと」）",
-     "https://www.dartshive.jp/shopdetail/000000051925/",
-     "https://makeshop-multi-images.akamaized.net/dartshive/shopimages/25/19/1_000000051925.jpg"
-    ]
-   ],
+   "shops": [],
    "tg": [
     "アニメ",
     "キャラクター"
@@ -9422,26 +9358,8 @@
    "pr": [
     "各2,200円（税込）"
    ],
-   "l": [
-    [
-     "商品ページ",
-     "https://www.dartshive.jp/shopdetail/000000046418/"
-    ]
-   ],
-   "shops": [
-    [
-     "ダーツハイブ（人生はウーパールーパー DARTSLIVE CARD「ちょこん」）",
-     "https://www.dartshive.jp/shopdetail/000000046418/"
-    ],
-    [
-     "ダーツハイブ（人生はウーパールーパー DARTSLIVE CARD「さんぷん」）",
-     "https://www.dartshive.jp/shopdetail/000000046419/"
-    ],
-    [
-     "ダーツハイブ（人生はウーパールーパー DARTSLIVE CARD「けいひん」）",
-     "https://www.dartshive.jp/shopdetail/000000046420/"
-    ]
-   ],
+   "l": [],
+   "shops": [],
    "tg": [
     "キャラクター",
     "イラスト・クリエイター"
@@ -9813,10 +9731,6 @@
     [
      "特設ページ",
      "https://www.dartshive.jp/html/page626.html"
-    ],
-    [
-     "プレスリリース",
-     "https://animeanime.jp/release/prtimes/20250814/243438.html"
     ]
    ],
    "kw": "ディズニー Disney",
@@ -10083,7 +9997,8 @@
    ],
    "mq": "北斗が如く",
    "img": "https://www.kaikatsu.jp/info/images/2018/11/180305_Dartslive_Camp_Main.gif",
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "doublebull",
@@ -10134,7 +10049,8 @@
      "https://www.youtube.com/watch?v=U0Cb-_a4VJU",
      "プレイ特典"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "itf",
@@ -10201,7 +10117,8 @@
      "https://www.youtube.com/watch?v=pzxD_a6ZXnE",
      "プレイ特典"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "lupin55",
@@ -10437,7 +10354,8 @@
      "デジコン",
      "1,000Coin"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "rider2",
@@ -10554,7 +10472,8 @@
      "https://www.youtube.com/watch?v=4WeUND-bSBM",
      "ファンダーツ"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "jurassic",
@@ -10667,7 +10586,8 @@
      "デジコン",
      "900Coin"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "sonicshadow",
@@ -10779,7 +10699,8 @@
      "デジコン",
      "1,000Coin"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "sonicfrontiers",
@@ -10819,7 +10740,8 @@
      "ライブエフェクト",
      "マイル交換"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "lupin2015",
@@ -10868,7 +10790,8 @@
      "https://www.youtube.com/watch?v=my9VP3qTwOc",
      "デジコン"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "choaniki",
@@ -10908,7 +10831,8 @@
      "https://www.youtube.com/watch?v=pNdrxW6OH48",
      "紹介動画"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "hanmabaki",
@@ -10950,7 +10874,8 @@
      "https://www.youtube.com/watch?v=SpO3BJhlgMU",
      "紹介動画"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "trinidad19",
@@ -10991,7 +10916,8 @@
      "https://www.youtube.com/watch?v=fnYXxlKgjdg",
      "グッズ特典"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "divinegate",
@@ -11041,7 +10967,8 @@
      "https://www.youtube.com/watch?v=3SKwlRhud68",
      "プレイ特典"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "matsuri26",
@@ -11144,7 +11071,8 @@
      "デジコン",
      "無料"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "matsuri25",
@@ -11197,7 +11125,8 @@
      "https://www.youtube.com/watch?v=pVCic62ay8I",
      "イベント告知"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "matsuri24",
@@ -11247,7 +11176,8 @@
      "https://www.youtube.com/watch?v=OMoNtlZj5OM",
      "イベントダイジェスト"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "girls812",
@@ -11342,7 +11272,8 @@
      "https://www.youtube.com/watch?v=IyzOaTzM_-Y",
      "紹介動画"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "wooah301",
@@ -11378,7 +11309,8 @@
      "https://www.youtube.com/watch?v=92h51qkVwug",
      "紹介動画"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "pbrands25",
@@ -11409,7 +11341,8 @@
    ],
    "kw": "PERFECT TRiNiDAD L-style",
    "img": "https://vs.phoenixdarts.com/img/event/cpn_pb/sns_thumb.jpg?v=202507",
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "appledrop25",
@@ -11438,7 +11371,8 @@
     "公式キャンペーン"
    ],
    "mq": "フェニックスダーツ",
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "kaikatsu10",
@@ -11469,7 +11403,8 @@
    ],
    "mq": "ZIMA",
    "img": "https://www.kaikatsu.jp/info/images/2018/11/201808_DartsCAMP_ZIMA_Main.png",
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "alvark",
@@ -11513,7 +11448,8 @@
    ],
    "digital": [
     "勝見翔とジャワッド・ウィリアムズのスローイングバトル動画を無料公開"
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "yaokin",
@@ -11613,7 +11549,8 @@
    "th": {
     "pl": "https://www.dartslive.com/jp/campaign/yaokin/images/img_umaibo.jpg",
     "fd": "https://www.dartslive.com/jp/campaign/yaokin/images/fd_umaibo.jpg"
-   }
+   },
+   "shops": []
   },
   {
    "id": "sw2012111",
@@ -11640,7 +11577,8 @@
     ]
    ],
    "goods": [],
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "sw2013071",
@@ -11668,7 +11606,8 @@
    ],
    "goods": [],
    "img": "https://www.4gamer.net/games/202/G020261/screenshot_2.jpg",
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "sw2013081",
@@ -11695,7 +11634,8 @@
    ],
    "goods": [],
    "img": "https://kaikatsufrontier.co.jp/banner/aoki-hd_stories.png",
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "sw2013101",
@@ -11723,7 +11663,8 @@
    "state": "end",
    "goods": [],
    "img": "https://www.atpress.ne.jp/releases/39241/1_1.jpg",
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "sw2014011",
@@ -11754,7 +11695,8 @@
     "【抽選】コラボグッズのプレゼント"
    ],
    "img": "https://www.atpress.ne.jp/releases/41802/img_41802_1.jpg",
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "sw2014012",
@@ -11783,7 +11725,8 @@
    "goods": [
     "【抽選】10名にDMCバレル（Hawk/Maverick/Saber選択）"
    ],
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "sw2014081",
@@ -11819,7 +11762,8 @@
      "デジコン",
      "348Coin"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "sw2014091",
@@ -11849,7 +11793,8 @@
    "goods": [
     "【抽選】10名にウルトラストリートファイターIV(PS3/Xbox360)"
    ],
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "sw2015021",
@@ -11884,7 +11829,8 @@
      "https://www.youtube.com/watch?v=1e5Ou9rjWfI",
      "紹介動画"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "sw2015011",
@@ -11914,7 +11860,8 @@
    "goods": [
     "【抽選】5名にモンスターハンター4G(3DS)"
    ],
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "sw2015081",
@@ -11943,7 +11890,8 @@
    "goods": [
     "【ランキング】順位賞（抽選なし）"
    ],
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "sw2016071",
@@ -11974,7 +11922,8 @@
     "【抽選】全ミッション達成者から100名に限定フェニックスカード"
    ],
    "img": "https://kaikatsufrontier.co.jp/banner/aoki-hd_stories.png",
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "sw2017101",
@@ -12013,7 +11962,8 @@
      "https://www.youtube.com/watch?v=MdydvLO7WKw",
      "紹介動画"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "sw2019101",
@@ -12107,7 +12057,8 @@
    ],
    "goods": [],
    "img": "https://event.dartslive.jp/images/tit_event.jpg",
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "sw2017051",
@@ -12137,7 +12088,8 @@
     "【抽選】くじ（5枚交換特典あり）"
    ],
    "img": "https://event.dartslive.jp/images/tit_event.jpg",
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "sw2017052",
@@ -12164,7 +12116,8 @@
    ],
    "goods": [],
    "img": "https://event.dartslive.jp/images/tit_event.jpg",
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "sw2017091",
@@ -12194,7 +12147,8 @@
     "【抽選】くじ"
    ],
    "img": "https://event.dartslive.jp/images/tit_event.jpg",
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "sw2017102",
@@ -12224,7 +12178,8 @@
     "【抽選】スクラッチ"
    ],
    "img": "https://event.dartslive.jp/img/article/IMG_2895.jpg",
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "sw2017103",
@@ -12254,7 +12209,8 @@
    "goods": [
     "【抽選】くじ"
    ],
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "sw2017121",
@@ -12285,7 +12241,8 @@
     "【抽選】くじ"
    ],
    "img": "https://event.dartslive.jp/images/tit_event.jpg",
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "sw2018071",
@@ -12316,7 +12273,8 @@
     "【抽選】スクラッチ"
    ],
    "img": "https://event.dartslive.jp/images/tit_event.jpg",
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "sw2018091",
@@ -12347,7 +12305,8 @@
     "【抽選】くじ＋ミッション"
    ],
    "img": "https://event.dartslive.jp/images/tit_event.jpg",
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "sw2018111",
@@ -12377,7 +12336,8 @@
    ],
    "goods": [],
    "img": "https://event.dartslive.jp/images/tit_event.jpg",
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "sw2019041",
@@ -12406,7 +12366,8 @@
     "【抽選】各店10名"
    ],
    "img": "https://event.dartslive.jp/images/tit_event.jpg",
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "sw2019061",
@@ -12434,7 +12395,8 @@
    ],
    "goods": [],
    "img": "https://event.dartslive.jp/images/tit_event.jpg",
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "sw2019091",
@@ -12462,7 +12424,8 @@
     "【条件達成】2回以上来店またはブル10回以上でRED BULL BOX CART RACE限定ダーツライブカード。[特設ページ](https://event.dartslive.jp/2019/09/-red-bull-box-cart-race.php)"
    ],
    "img": "https://event.dartslive.jp/images/tit_event.jpg",
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "sw2020031",
@@ -12492,7 +12455,8 @@
     "【抽選】新規会員抽選"
    ],
    "img": "https://event.dartslive.jp/images/tit_event.jpg",
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "sw2020081",
@@ -12543,7 +12507,8 @@
      "https://www.youtube.com/watch?v=Ul484GEXrgI",
      "プレイ特典"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "sw2021031",
@@ -12597,7 +12562,8 @@
      "https://www.youtube.com/watch?v=YNr_jZQvKjU",
      "紹介動画"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "sw2021111",
@@ -12631,7 +12597,8 @@
     "【抽選】計24名: ダーツライブ×ソニック描きおろしTシャツ1名／ソニック スペシャルぬいぐるみ3名／セガ公式付せん3名／ダーツライブ特製たわし17名"
    ],
    "img": "https://prtimes.jp/i/43246/36/resize/d43246-36-a363d95d4e67d1be2c2f-6.jpg",
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "sw2022041",
@@ -12665,7 +12632,8 @@
      "プレイ特典",
      "無料"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "sw2023081",
@@ -12693,7 +12661,8 @@
     "DARTSLIVE Home SET『MASTERMIND WORLD』SPECIAL Ver.（ボード・スタンド・LED・スローマット・ブラスダーツ×4・ステッカー）。ダーツハイブ公式オンラインのみ予約→発売2023-10-17"
    ],
    "img": "https://www.dartslive.co.jp/wp-content/uploads/2023/10/0728a-scaled-1.jpg",
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "sw2023091",
@@ -12730,7 +12699,8 @@
      "https://www.youtube.com/watch?v=wzzT98kCSK4",
      "ファンダーツ"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "sw2023111",
@@ -12759,7 +12729,8 @@
     "【抽選】マグカップ20名／限定ダーツライブカード20名"
    ],
    "img": "https://dl.cdn.dartslive.com/com/wp-content/uploads/2023/10/30173106/231027_1_1.jpg",
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "sw2023112",
@@ -12786,7 +12757,8 @@
    ],
    "goods": [],
    "img": "https://www.dartslive.co.jp/wp-content/uploads/2023/11/file-1-1.jpg",
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "sw2024091",
@@ -12818,7 +12790,8 @@
      "https://www.youtube.com/watch?v=aZ_rIqAM2uU",
      "プレイ特典"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "targetmarvel",
@@ -15676,7 +15649,8 @@
      "https://x.com/DARTSLIVE/status/2028379787446915221"
     ]
    ],
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "sdartsgacha25",
@@ -15703,7 +15677,8 @@
     ]
    ],
    "kw": "エスダーツ ガチャ",
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "phil24",
@@ -15730,7 +15705,8 @@
     ]
    ],
    "kw": "フィルテイラー SUPER DARTS",
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "sbhv24",
@@ -15799,7 +15775,8 @@
      "https://www.youtube.com/watch?v=022Boq96JNo",
      "ファンダーツ"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "pvp25",
@@ -15825,7 +15802,8 @@
      "https://x.com/PhoenixdartsJP/status/1938522946311708859"
     ]
    ],
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "dlday26",
@@ -15853,7 +15831,8 @@
     "公式キャンペーン"
    ],
    "mq": "ダーツライブホームプロ",
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "homepro26",
@@ -15888,7 +15867,8 @@
      "https://www.youtube.com/watch?v=YK-tXOIzZUQ",
      "製品紹介"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "gasha26",
@@ -15921,7 +15901,8 @@
     "キャラクター"
    ],
    "mq": "DARTSLIVE サウンドミニチュアコレクション",
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "x100k",
@@ -15948,7 +15929,8 @@
    "tg": [
     "公式キャンペーン"
    ],
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "otoshi26",
@@ -15975,7 +15957,8 @@
    "tg": [
     "公式キャンペーン"
    ],
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "cardchal26",
@@ -16002,7 +15985,8 @@
    "tg": [
     "公式キャンペーン"
    ],
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "tenpo26",
@@ -16036,7 +16020,8 @@
    ],
    "sApprox": true,
    "img": "https://dl.cdn.dartslive.com/com/wp-content/uploads/2026/06/26103046/260629_01.jpg",
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "valentine26",
@@ -16514,7 +16499,8 @@
     "選手",
     "スポーツ・人物"
    ],
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "summer25",
@@ -16577,7 +16563,8 @@
      "デジコン",
      "900Coin"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "breeze25",
@@ -16605,7 +16592,8 @@
     "選手",
     "スポーツ・人物"
    ],
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "gift25",
@@ -16633,7 +16621,8 @@
     "選手",
     "スポーツ・人物"
    ],
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "dac25",
@@ -16695,7 +16684,8 @@
      "プレイ特典",
      "無料"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "gasha25",
@@ -16737,7 +16727,8 @@
      "紹介動画"
     ]
    ],
-   "img": "https://dl.cdn.dartslive.com/com/wp-content/uploads/2025/05/19151227/250521_01.jpg"
+   "img": "https://dl.cdn.dartslive.com/com/wp-content/uploads/2025/05/19151227/250521_01.jpg",
+   "shops": []
   },
   {
    "id": "search25",
@@ -16781,7 +16772,8 @@
      "https://www.youtube.com/watch?v=kbg5GHOVYKo",
      "プレイ特典"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "artpaint25",
@@ -16808,7 +16800,8 @@
    "tg": [
     "公式キャンペーン"
    ],
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "zekkei24",
@@ -17034,7 +17027,8 @@
      "デジコン",
      "600Coin"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "blackfri24",
@@ -17061,7 +17055,8 @@
    "tg": [
     "公式キャンペーン"
    ],
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "x70k",
@@ -17089,7 +17084,8 @@
     "公式キャンペーン"
    ],
    "mq": "ダーツライブホーム",
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "taylor24",
@@ -17167,7 +17163,8 @@
      "https://www.youtube.com/watch?v=shJug91u90o",
      "プレイ特典"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "knowking25",
@@ -17199,7 +17196,8 @@
     "公式キャンペーン"
    ],
    "img": "https://dl.cdn.dartslive.com/com/wp-content/uploads/2025/10/28172218/251031_01.jpg",
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "dlgoods22",
@@ -17256,10 +17254,6 @@
      "ダーツハイブ（ダーツライブ タンブラー）",
      "https://www.dartshive.jp/shopdetail/000000035126/",
      "https://makeshop-multi-images.akamaized.net/dartshive/shopimages/26/51/1_000000035126.jpg"
-    ],
-    [
-     "ダーツハイブ（ダーツライブ ショッパー）",
-     "https://www.dartshive.jp/shopdetail/000000035125/"
     ]
    ],
    "tg": [
@@ -17333,7 +17327,8 @@
      "https://www.youtube.com/watch?v=YcRyHJDvEBc",
      "紹介動画"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "bagus26rioka",
@@ -17368,7 +17363,8 @@
     "イラスト・クリエイター"
    ],
    "img": "https://www.bagus-99.com/assets/images/common/sns_card.png",
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "bagus26pck",
@@ -17403,7 +17399,8 @@
     "イラスト・クリエイター"
    ],
    "img": "https://www.bagus-99.com/data/news/1006/news_main_images01_L.jpg?20261203112906",
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "bagus22pck",
@@ -17428,10 +17425,6 @@
      "https://prtimes.jp/main/html/rd/p/000001312.000007303.html"
     ],
     [
-     "お知らせ",
-     "https://bagus-99.com/darts/news/3415/"
-    ],
-    [
      "バグース公式X（応募の投稿）",
      "https://x.com/Bagus99com/status/1570238444038914048"
     ]
@@ -17441,7 +17434,8 @@
     "イラスト・クリエイター"
    ],
    "img": "https://prcdn.freetls.fastly.net/release_image/7303/1312/7303-1312-9be4171c4d747a7f087c975607298d9b-1920x1080.jpg?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260",
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "bagus24gyakuten",
@@ -17468,7 +17462,8 @@
     "ゲーム",
     "逆転裁判"
    ],
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "zundavoice",
@@ -17516,7 +17511,8 @@
      "https://www.youtube.com/watch?v=slRe-B-z5mw",
      "紹介動画"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "dlchallenge26",
@@ -17587,7 +17583,8 @@
      "https://www.youtube.com/watch?v=ZiQdWAWo2po",
      "プレイ特典"
     ]
-   ]
+   ],
+   "shops": []
   },
   {
    "id": "oshiplayer24",
@@ -17627,7 +17624,8 @@
    ],
    "kw": "推しプレイヤー 総選挙 フェニックスダーツ推し活",
    "img": "https://vs.phoenixdarts.com/img/event/cpn_oshiplayer/sns_thumb.jpg",
-   "yt": []
+   "yt": [],
+   "shops": []
   },
   {
    "id": "nanoblock",
@@ -19431,10 +19429,6 @@
    "note": "ブラス。カードにデジコンなし",
    "shops": [
     [
-     "ダーツハイブ",
-     "https://www.dartshive.jp/shopdetail/000000045783/"
-    ],
-    [
      "TiTO",
      "https://www.tito-shop.com/product/detail/ba-dlv-009-"
     ],
@@ -20051,12 +20045,7 @@
    "price": "各1,320円",
    "when": "2025-06-24",
    "note": "デジコンなし",
-   "shops": [
-    [
-     "ダーツハイブ",
-     "https://www.dartshive.jp/html/page564.html"
-    ]
-   ],
+   "shops": [],
    "img": "https://gigaplus.makeshop.jp/dartshive/special/2024_minions/images/minions_zodiac_1200re.jpg"
   },
   {
@@ -20066,20 +20055,7 @@
    "price": "各1,320円",
    "when": "2025-02-03",
    "note": "店舗予約開始日",
-   "shops": [
-    [
-     "ダーツハイブ（Winter typeB）",
-     "https://www.dartshive.jp/shopdetail/000000047068/"
-    ],
-    [
-     "ダーツハイブ（Winter typeE）",
-     "https://www.dartshive.jp/shopdetail/000000047514/"
-    ],
-    [
-     "ダーツハイブ（Winter typeF）",
-     "https://www.dartshive.jp/shopdetail/000000047515/"
-    ]
-   ],
+   "shops": [],
    "img": "https://makeshop-multi-images.akamaized.net/dartshive/shopimages/68/70/1_000000047068.jpg"
   },
   {
@@ -20089,12 +20065,7 @@
    "price": "各1,320円",
    "when": "2024-08-16",
    "note": "デジコンなし",
-   "shops": [
-    [
-     "ダーツハイブ",
-     "https://www.dartshive.jp/shopdetail/000000044645/"
-    ]
-   ]
+   "shops": []
   },
   {
    "n": "〈物語〉シリーズ DARTSLIVE CARD（全5種）",
@@ -20245,12 +20216,7 @@
    "price": "各2,970円",
    "when": "2025-09-30",
    "note": "9月9日予約開始",
-   "shops": [
-    [
-     "ダーツハイブ（カード「ぼのぼのとダーツのこと」）",
-     "https://www.dartshive.jp/shopdetail/000000051924/"
-    ]
-   ],
+   "shops": [],
    "img": "https://makeshop-multi-images.akamaized.net/dartshive/shopimages/24/19/1_000000051924.jpg"
   },
   {
@@ -20288,12 +20254,7 @@
    "price": "各2,200円",
    "when": "2024-11-27",
    "note": "",
-   "shops": [
-    [
-     "ダーツハイブ（カード「ちょこん」）",
-     "https://www.dartshive.jp/shopdetail/000000046418/"
-    ]
-   ],
+   "shops": [],
    "img": "https://www.tito-shop.com/uploadimg/img_product/ac-dlv-019-.jpg"
   },
   {

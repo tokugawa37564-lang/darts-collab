@@ -399,11 +399,10 @@ const card=x=>{
     if((b==="d"&&!secHas.d)||(b==="g"&&!secHas.g)||(b==="o"&&!secHas.o))b="top";
     bucket[b].push(`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)} ↗</a>`);
   });
-  if(adQ)bucket[showG?"g":"top"].push(adLinks(adQ));
   const linksDiv=a=>a.length?`<div class="links">${a.join("")}</div>`:"";
   const vD=(x.yt||[]).filter(v=>ytGrp(v)!=="商品・特典");
   const vG=(x.yt||[]).filter(v=>ytGrp(v)==="商品・特典");
-  const shopsSeg=(x.shops&&x.shops.length)?`<div class="shops" style="margin-top:8px">${x.shops.map(([n,u,im])=>im?(/dartshive\.jp/.test(u)?`<a class="shop" href="${bnr(u)}" target="_blank" rel="nofollow sponsored noopener"><span class="pr">PR</span><img src="${esc(im)}" alt="" loading="lazy">${esc(n)} ↗</a><img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=${AFF.dartshive_a8mat_banner}" alt="">`:`<a class="shop" href="${esc(u)}" target="_blank" rel="noopener"><img src="${esc(im)}" alt="" loading="lazy">${esc(n)} ↗</a>`):`<a class="shop noi" href="${esc(u)}" target="_blank" rel="noopener">${esc(n)} ↗</a>`).join("")}</div>${linksDiv(bucket.s)}`:(bucket.s.length?linksDiv(bucket.s):"");
+  const shopsSeg=(x.shops&&x.shops.length)?`<div class="shops" style="margin-top:8px">${x.shops.map(([n,u,im])=>im?(/dartshive\.jp/.test(u)?`<a class="shop" href="${bnr(u)}" target="_blank" rel="nofollow sponsored noopener"><span class="pr">PR</span><img src="${esc(im)}" alt="" loading="lazy">${esc(n)} ↗</a><img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=${AFF.dartshive_a8mat_banner}" alt="">`:`<a class="shop" href="${esc(u)}" target="_blank" rel="noopener"><img src="${esc(im)}" alt="" loading="lazy">${esc(n)} ↗</a>`):`<a class="shop noi" href="${esc(u)}" target="_blank" rel="noopener">${esc(n)} ↗</a>`).join("")}</div>${linksDiv(bucket.s)}${adQ?`<div class="links">${adLinks(adQ)}</div>`:""}`:(bucket.s.length?linksDiv(bucket.s)+(adQ?`<div class="links">${adLinks(adQ)}</div>`:""):(adQ?`<div class="links">${adLinks(adQ)}</div>`:""));
   const inner=`${hero?`<span class="cimg"><img src="${esc(hero)}" alt="" loading="lazy"></span>`:""}${alert}
     ${linksDiv(bucket.top)}
     ${showD?secV("k-d","デジタルコンテンツ",x.digital,vD,"d",x.dcimg):""}${linksDiv(bucket.d)}
