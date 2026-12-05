@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-06",
  "aff": {
   "amazon": "",
   "rakuten": "",
@@ -304,7 +304,8 @@
    "pr": [
     "コラボゲームの特典は無料（ゲーム代のみ）",
     "販売デジコン19種は全て各1,000Coin（ライブエフェクト3種・再販ムービーテーマ5種・再販アワードムービー11種）",
-    "ソニック・ぷよぷよ 各4,620円（税込）"
+    "ソニック・ぷよぷよ 各4,620円（税込）",
+    "アワードセット：ソニック×シャドウ 2,400Coin、ぷよぷよ 6,400Coin"
    ],
    "shops": [
     [
@@ -804,7 +805,8 @@
     [
      "『BLEACH』神聖滅矢-DARTSLIVE3 FUN DARTS",
      "https://www.youtube.com/watch?v=d25sMiQHIWo",
-     "ファンダーツ"
+     "ファンダーツ",
+     "プレイ特典"
     ]
    ],
    "shops": []
@@ -1116,7 +1118,8 @@
     [
      "立花レーシングクラブマーク",
      "https://www.youtube.com/watch?v=jMu3HPuoauE",
-     "ファンダーツ"
+     "ファンダーツ",
+     "コンプリート特典"
     ]
    ],
    "shops": []
@@ -3294,10 +3297,6 @@
      "https://www.dartshive.jp/html/page396.html"
     ],
     [
-     "お知らせ",
-     "https://dartslive.co.jp/jp/release/20220622/"
-    ],
-    [
      "キャンペーン",
      "https://www.dartslive.com/jp/campaign/84981/"
     ]
@@ -4437,10 +4436,6 @@
    ],
    "shops": [
     [
-     "TiTO",
-     "https://www.tito-shop.com/product/detail/ac-dlv-015-"
-    ],
-    [
      "ダーツハイブ",
      "https://www.dartshive.jp/html/page528.html"
     ]
@@ -5337,7 +5332,8 @@
     [
      "「ディスクアップ」コラボ デジタルコンテンツ ライブエフェクト",
      "https://www.youtube.com/watch?v=N22KSgHKc-k",
-     "デジコン"
+     "デジコン",
+     "1,500Coin"
     ],
     [
      "「エイリやん」ライブエフェクト",
@@ -6984,17 +6980,20 @@
     [
      "ずんだもん ダーツセット ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=aD7zjT0QSbM",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ずんだもん ダーツセット ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=QbS_LUEh4PE",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ずんだもん ダーツセット ダーツライブテーマ",
      "https://www.youtube.com/watch?v=d3pEwGFyNho",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ]
    ]
   },
@@ -7220,17 +7219,20 @@
     [
      "BULL EFFECT（第1弾 PHOENicAカード）",
      "https://www.youtube.com/watch?v=-s9g3Bi-Hj0",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "BULL EFFECT（第2弾 PHOENicAカード）",
      "https://www.youtube.com/watch?v=welVLLX-VXc",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "BULL SOUND（PHOENicAカード）",
      "https://www.youtube.com/watch?v=YYkCq4gUtyU",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ]
    ]
   },
@@ -7257,10 +7259,6 @@
     [
      "ダーツハイブ",
      "https://www.dartshive.jp/html/page161.html"
-    ],
-    [
-     "TiTO",
-     "https://www.tito-shop.com/product/detail/ba-dlv-005-"
     ],
     [
      "ダーツハイブ（初音ミクProject DIVA Future Tone DXダーツセット「LUKA」）",
@@ -7441,7 +7439,7 @@
    "s": "2026-11-04T10:00",
    "e": "2027-01-11T23:59",
    "digital": [
-    "ダーツライブ設置の快活CLUB（240店舗）で『ゴジラ-0.0』501を配信。2名以上で累計5回プレイすると限定のダーツライブテーマ／ライブエフェクト",
+    "ダーツライブ設置の快活CLUB（243店舗）で『ゴジラ-0.0』501を配信。2名以上で累計5回プレイすると限定のダーツライブテーマ／ライブエフェクト",
     "第1弾（11/4〜12/7）と第2弾（12/9〜1/11）で、ダーツライブ2・3それぞれ1種ずつ計4種（動画なし）"
    ],
    "goods": [
@@ -7536,7 +7534,7 @@
      "r": "快活CLUB割引券（抽選）"
     }
    ],
-   "img": "https://prcdn.freetls.fastly.net/release_image/75275/159/75275-159-8893f7ec2d3bea10a8d11480df6c9a2c-1467x829.jpg?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260",
+   "img": "https://prcdn.freetls.fastly.net/release_image/75275/159/75275-159-8893f7ec2d3bea10a8d11480df6c9a2c-1467x829.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
    "th": {
     "pl": "https://info.kaikatsu.jp/lp/godzilla/assets/img/game-screen-15r.webp",
     "lt": "https://info.kaikatsu.jp/lp/godzilla/assets/img/prize-movie-card.jpg"
@@ -8303,12 +8301,7 @@
    "pr": [
     "テーマは有料会員なら追加料金なし。アワードムービーはマイルと交換"
    ],
-   "l": [
-    [
-     "お知らせ",
-     "https://www.dartslive.co.jp/jp/release/20210322/"
-    ]
-   ],
+   "l": [],
    "tg": [
     "映画",
     "モンスターハンター"
@@ -9060,10 +9053,6 @@
    ],
    "shops": [
     [
-     "TiTO",
-     "https://www.tito-shop.com/product/detail/ba-dlv-000-4562462023165"
-    ],
-    [
      "エスダーツ（CASE-X）",
      "https://www.s-darts.com/shopdetail/000000043378/"
     ],
@@ -9137,10 +9126,6 @@
     [
      "ダーツハイブ",
      "https://www.dartshive.jp/html/page292.html"
-    ],
-    [
-     "TiTO（スザク）",
-     "https://www.tito-shop.com/product/detail/ba-dlv-006-"
     ],
     [
      "マキシム（ルルーシュ）",
@@ -9814,22 +9799,26 @@
     [
      "ダーツライブテーマ Ryujiバージョン（撮りおろしボイス付）",
      "https://www.youtube.com/watch?v=kU9ISdo1xiI",
-     "グッズ特典"
+     "グッズ特典",
+     "購入特典"
     ],
     [
      "ダーツライブテーマ HAKUEIバージョン（撮りおろしボイス付）",
      "https://www.youtube.com/watch?v=LzeFlRutu7A",
-     "グッズ特典"
+     "グッズ特典",
+     "購入特典"
     ],
     [
      "ライブエフェクト 01",
      "https://www.youtube.com/watch?v=4-tif5xkt0o",
-     "グッズ特典"
+     "グッズ特典",
+     "購入特典"
     ],
     [
      "ライブエフェクト クリケット",
      "https://www.youtube.com/watch?v=gwyB7FwgViA",
-     "グッズ特典"
+     "グッズ特典",
+     "購入特典"
     ]
    ]
   },
@@ -9843,7 +9832,7 @@
    "e": null,
    "state": "end",
    "digital": [
-    "カードにライブエフェクトとダーツライブテーマを収録（ダーツライブ3・2で使える）（動画なし）"
+    "カードにライブエフェクトとダーツライブテーマを収録（ダーツライブ3・2で使える）"
    ],
    "goods": [
     "【予約販売】カード5種（「Starlight Melody！」「Love it！」「キャンサー」「EScape」「D/Zeal」）"
@@ -10554,7 +10543,8 @@
     "アワードムービー 各1,000Coin（全8種セット 6,400Coin）",
     "ライブエフェクト 各900Coin",
     "ムービーテーマ 各1,000Coin",
-    "0Coinテーマ 無料"
+    "0Coinテーマ 無料",
+    "復刻アワードムービー 各900Coin、復刻ピクチャーテーマ 各600Coin"
    ],
    "l": [
     [
@@ -11330,12 +11320,14 @@
     [
      "TRiNiDAD ITEM SET A（4点セット）",
      "https://www.youtube.com/watch?v=C56V-vW4MA0",
-     "グッズ特典"
+     "グッズ特典",
+     "購入特典"
     ],
     [
      "TRiNiDAD ITEM SET B（4点セット）",
      "https://www.youtube.com/watch?v=fnYXxlKgjdg",
-     "グッズ特典"
+     "グッズ特典",
+     "購入特典"
     ]
    ],
    "shops": []
@@ -13130,7 +13122,8 @@
     [
      "ご当地ファンダーツ 北海道",
      "https://www.youtube.com/watch?v=wzzT98kCSK4",
-     "ファンダーツ"
+     "ファンダーツ",
+     "プレイ特典"
     ]
    ],
    "shops": []
@@ -16116,7 +16109,8 @@
     [
      "A MAN of ULTRA（ウルトラダーツ）紹介動画",
      "https://www.youtube.com/watch?v=TXPfqpBzPVM",
-     "グッズ特典"
+     "グッズ特典",
+     "購入特典"
     ]
    ]
   },
@@ -16318,7 +16312,8 @@
     [
      "ニューイヤーカウントアップ ファンダーツ",
      "https://www.youtube.com/watch?v=022Boq96JNo",
-     "ファンダーツ"
+     "ファンダーツ",
+     "プレイ特典"
     ]
    ],
    "shops": []
@@ -17985,7 +17980,7 @@
     "お店",
     "イラスト・クリエイター"
    ],
-   "img": "https://prcdn.freetls.fastly.net/release_image/7303/1312/7303-1312-9be4171c4d747a7f087c975607298d9b-1920x1080.jpg?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260",
+   "img": "https://prcdn.freetls.fastly.net/release_image/7303/1312/7303-1312-9be4171c4d747a7f087c975607298d9b-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
    "yt": [],
    "shops": []
   },
@@ -18290,7 +18285,8 @@
     [
      "FINISH OUT-フィニッシュアウト-",
      "https://www.youtube.com/watch?v=_h82W8yZkiw",
-     "グッズ特典"
+     "グッズ特典",
+     "購入特典"
     ],
     [
      "フィニッシュアウト 初回生産分購入特典 紹介動画",
@@ -19801,14 +19797,14 @@
   {
    "n": "コジコジ ダーツセット",
    "c": "kojikoji",
-   "shop": "TiTO",
+   "shop": "ダーツハイブ",
    "price": "4,400円",
    "when": "2024-07-12",
    "note": "オンライン予約分は一部完売",
    "shops": [
     [
-     "TiTO",
-     "https://www.tito-shop.com/product/detail/ac-dlv-015-"
+     "ダーツハイブ",
+     "https://www.dartshive.jp/html/page528.html"
     ]
    ],
    "img": "https://www.tito-shop.com/uploadimg/img_product/ac-dlv-015-.jpg"
@@ -20093,10 +20089,6 @@
      "https://www.dartshive.jp/html/page161.html"
     ],
     [
-     "TiTO",
-     "https://www.tito-shop.com/product/detail/ba-dlv-005-"
-    ],
-    [
      "ダーツハイブ（初音ミクProject DIVA Future Tone DXダーツセット「LUKA」）",
      "https://www.dartshive.jp/shopdetail/000000019566/"
     ],
@@ -20192,10 +20184,6 @@
    "note": "6月11日予約開始",
    "shops": [
     [
-     "TiTO",
-     "https://www.tito-shop.com/product/detail/ba-dlv-000-4562462023165"
-    ],
-    [
      "ダーツハイブ（ダーツハイブ・キングダム ダーツセット）",
      "https://www.dartshive.jp/shopdetail/000000028940/"
     ],
@@ -20217,10 +20205,6 @@
     [
      "ダーツハイブ",
      "https://www.dartshive.jp/html/page292.html"
-    ],
-    [
-     "TiTO（スザク）",
-     "https://www.tito-shop.com/product/detail/ba-dlv-006-"
     ],
     [
      "マキシム（ルルーシュ）",

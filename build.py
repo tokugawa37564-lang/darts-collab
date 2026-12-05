@@ -204,13 +204,19 @@ def sec_v(cls, name, arr, vids, sec, imgs=None):
             if w in p:
                 toks.add(w)
                 weak.add(w)
-        toks.update(_re.findall(r"\d+(?:億|万)?回|\d+pt", p))
-        for w in _re.findall(r"[ァ-ヶー]{3,}", p):
-            if w in ("ライブエフェクト", "サウンドライブエフェクト", "ファンダーツ", "クリケット", "ゲーム", "プレイ", "サウンド", "ダーツライブ"):
+        toks.update(_re.findall(r"\d+(?:億|万)?回|\d+pt|第\d+弾", p))
+        for w in _re.findall(r"[a-zμ][a-z0-9'!.-]{1,}", p0.lower()):
+            if w not in ("and", "the", "ver", "dartslive"):
+                toks.add(w)
+        for a, b in (("スパイダーマン", "spider-man"), ("キャプテン・アメリカ", "captainamerica"), ("ハルク", "hulk"), ("アイアンマン", "ironman"), ("サラウンド", "surround"), ("ボード", "board"), ("ケース", "case")):
+            if a in p:
+                toks.add(b)
+        for w in _re.findall(r"[ァ-ヶー]{2,}", p):
+            if w in ("ライブエフェクト", "サウンドライブエフェクト", "ファンダーツ", "クリケット", "ゲーム", "プレイ", "サウンド", "ダーツライブ", "カード", "セット", "テーマ"):
                 continue
             toks.add(w)
             w2 = _re.sub(r"(ブース|セット|テーマ|エフェクト|ムービー)$", "", w)
-            if len(w2) >= 4 and w2 != w:
+            if len(w2) >= 4 and w2 != w and w2 not in ("テーマ", "ムービー", "エフェクト"):
                 toks.add(w2)
         sc = sum(3 if w in weak else 10 for w in toks if w and w in t)
         if cls == "main" and _re.search(r"販売|再販|ストア", p):
@@ -265,10 +271,11 @@ def sec_v(cls, name, arr, vids, sec, imgs=None):
     body = ""
     for bi, p in enumerate(arr or []):
         body += f"<ul><li>{lk(p)}</li></ul>"
-        for key in groups:
-            vs = assign.get(key, {}).get(bi)
-            if vs:
-                body += yt_html(vs)
+        for nm in [n for n, _ in _YTG] + ["その他"]:
+            for c in ("main", "play", "bonus"):
+                vs = assign.get((nm, c), {}).get(bi)
+                if vs:
+                    body += yt_html(vs)
         for ix, im in enumerate(imgs or []):
             if ix in used_img:
                 continue
@@ -421,9 +428,9 @@ def card(x, aff, prefix):
 {cimg}
 {links_div(bucket["top"])}
 {sec_v("k-d", "デジタルコンテンツ", x.get("digital"), v_d, "d", x.get("dcimg"))}{links_div(bucket["d"])}
-{sec_v("k-g", "ダーツグッズ", x.get("goods"), v_g, "g")}{links_div(bucket["g"])}{ads_div}{shops_seg}
+{sec_v("k-g", "ダーツグッズ", x.get("goods"), v_g, "g")}{links_div(bucket["g"])}{shops_seg}{ads_div if sec_has["g"] else ""}
 {block("k-o", "イベント・その他", x.get("other"))}{links_div(bucket["o"])}
-{block("k-p", "金額", x.get("pr"))}{shops_tail}
+{block("k-p", "金額", x.get("pr"))}{shops_tail}{"" if sec_has["g"] else ads_div}
 <p class="back"><a href="../../#c-{e(x["id"])}">トップページで見る</a></p>
 </div>
 </details>'''
@@ -487,10 +494,12 @@ def a8dh(html):
         return html
     def rep(m):
         u = m.group(2).replace("&amp;", "&")
-        return f'<a href="https://px.a8.net/svt/ejp?a8mat={mat}&amp;a8ejpredirect={urllib.parse.quote(u, safe="")}"{m.group(3) or ""} rel="sponsored noopener"><span class="pr">PR</span>'
+        pre = _re.sub(r'\s+rel="[^"]*"', "", m.group(1) or "")
+        post = _re.sub(r'\s+rel="[^"]*"', "", m.group(3) or "")
+        return f'<a{pre} href="https://px.a8.net/svt/ejp?a8mat={mat}&amp;a8ejpredirect={urllib.parse.quote(u, safe="")}"{post} rel="sponsored noopener"><span class="pr">PR</span>'
     js = ('<script>(function(){var i=new Image();i.onerror=function(){document.querySelectorAll(\'a[href*="a8ejpredirect="]\').forEach(function(a){var m=a.href.match(/a8ejpredirect=([^&]+)/);if(m){a.href=a.dataset.direct||decodeURIComponent(m[1]);var p=a.querySelector(".pr");if(p)p.remove()}})};i.src="https://www12.a8.net/0.gif?a8mat=' + mat + '"})();</script>')
     html = html + js
-    return re.sub(r'<a href="()(https?://(?:www\.)?dartshive\.jp[^"]*)"(\s+target="[^"]*")?\s+rel="[^"]*">', rep, html)
+    return re.sub(r'<a\b([^>]*?)\shref="(https?://(?:www\.)?dartshive\.jp[^"]*)"([^>]*)>', rep, html)
 
 
 def is_hive_img(u):
