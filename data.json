@@ -63,8 +63,8 @@
    "goods": [
     "【予約販売】ぶいすぽっ！ダーツセット『VS』：12月17日16:00予約開始、12月25日発売（12月24日発送予定）。タングステン90%・19.0g、「すみれ＆るなチーム」「べに＆つなチーム」の応援ボイス付きライブエフェクト入りカード付き",
     "【受注販売】描き下ろしイラストのアクリルダーツスタンド（ダーツ3本を飾れる）とカードケース（花芽すみれ・八雲べに・紫宮るな・猫汰つな）。12月17日から受付",
-    "【抽選】推しチーム勝利特典：勝ったチームに投票した人から100名にチームデザインのダーツライブカード（2月ごろ）",
-    "【抽選】SNSキャンペーン（2027年1月7日〜1月17日）でダーツライブカード＆ダーツセット、ライブエフェクトが100名に",
+    "【抽選】推しチーム勝利特典：勝ったチームに投票した人から100名にチームデザインのダーツライブカードが当たる（2月ごろ）",
+    "【抽選】SNSキャンペーン（2027年1月7日〜1月17日）でダーツライブカード＆ダーツセット、ライブエフェクトが100名に当たる",
     "【会場限定・もらえる】日本ダーツ祭り2026のコラボブース（9/20〜9/21）でダーツライブ公式X・ダーツハイブ公式Xのフォロー画面を見せると限定ステッカーと特別なライブエフェクト（終了）"
    ],
    "other": [
@@ -147,52 +147,62 @@
     [
      "ダーツセット『VS』付属カード 花芽すみれ＆紫宮るな ライブエフェクト",
      "https://www.youtube.com/watch?v=Kv35bwGZwsE",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ダーツセット『VS』付属カード 八雲べに＆猫汰つな ライブエフェクト",
      "https://www.youtube.com/watch?v=2mcJe0zZpRE",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "推しチーム勝利特典「すみれ＆るな」ライブエフェクト（01）",
      "https://www.youtube.com/watch?v=gDzjFpMYq7w",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "推しチーム勝利特典「すみれ＆るな」ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=SjZfWwSqtpE",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "推しチーム勝利特典「べに＆つな」ライブエフェクト（01）",
      "https://www.youtube.com/watch?v=qOXWNrUkoYw",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "推しチーム勝利特典「べに＆つな」ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=adz9drq2JVI",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "日本ダーツ祭り2026 コラボブースの特別ライブエフェクト",
      "https://www.youtube.com/watch?v=dUCzHrkPi8g",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "カウントアップ5回でもらえるライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=MplQFqEUTys",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "カウントアップ5回でもらえるライブエフェクト（コラボ衣装メンバー4名）",
      "https://www.youtube.com/watch?v=htd3M_K3pt4",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "秋葉原の対象店舗でもらえる「ぶいすぽっ！ロゴ Black Ver」ライブエフェクト",
      "https://www.youtube.com/watch?v=csqmLDyviI0",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ]
    ],
    "todo": [
@@ -360,9 +370,10 @@
      "1,000Coin"
     ],
     [
-     "抽選でもらえるファンダーツ",
+     "ソニック×ぷよぷよ（抽選3,500名）",
      "https://www.youtube.com/watch?v=dFcaOqPdU40",
-     "ファンダーツ"
+     "ファンダーツ",
+     "抽選"
     ],
     [
      "ライブエフェクト シャドウ＆シェゾ（01ゲーム）",
@@ -391,22 +402,26 @@
     [
      "ソニック・ザ・ヘッジホッグ ダーツセット付属カード｜ライブエフェクト",
      "https://www.youtube.com/watch?v=StN5Nd0AjIk",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ぷよぷよ ダーツセット付属カード｜ライブエフェクト",
      "https://www.youtube.com/watch?v=Ic8qKczR8VQ",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ソニック・ザ・ヘッジホッグ ダーツセット付属カード｜ダーツライブテーマ",
      "https://www.youtube.com/watch?v=womLSnN0HnU",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ぷよぷよ ダーツセット付属カード｜ダーツライブテーマ",
      "https://www.youtube.com/watch?v=CCMqJ29EqDA",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ムービーテーマ ソニック×シャドウ ジェネレーションズ（再販）",
@@ -495,7 +510,8 @@
     [
      "DL3 カウントアップ5回でもらえるライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=j9XfIUnqrBM",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "ムービーテーマ ぷよぷよ!!クエスト ウィッチ（再販）",
@@ -506,7 +522,8 @@
     [
      "DL3 カウントアップ5回でもらえるライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=3YgS3R_a20E",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "ムービーテーマ ぷよぷよ!!クエスト シェゾ（再販）",
@@ -604,7 +621,8 @@
     [
      "1億回のBULL達成で全員にプレゼント SCREEN＆BULL（エフェクト+サウンド）SET",
      "https://www.youtube.com/watch?v=SKmTBnOHaec",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "映画『藁にもすがる獣たち』超特報",
@@ -937,7 +955,7 @@
     "ミッション達成でケロロ小隊のSCREEN、MARK EFFECT、BULL SET、TRIPLE SET、アワードアイテムがもらえる"
    ],
    "goods": [
-    "SNSキャンペーンでコラボPHOENicAカード（非売品）とダーツセットが当たった"
+    "SNSキャンペーンでコラボPHOENicAカード（非売品）とダーツセットが当たる"
    ],
    "l": [
     [
@@ -965,12 +983,14 @@
     [
      "『新劇場版☆ケロロ軍曹』×フェニックスダーツ アワードアイテム紹介（LOW TON・HIGH TON・TON80・WHITE HORSE）",
      "https://www.youtube.com/watch?v=gPQvp3X45fE",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "『新劇場版☆ケロロ軍曹』×フェニックスダーツ アワードアイテム紹介（HAT TRICK・THREE IN A BED・NINE MARK・PHOENIX EYE）",
      "https://www.youtube.com/watch?v=b5zl0e90aQ8",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ]
    ],
    "shops": []
@@ -1094,7 +1114,7 @@
      "1,500Coin"
     ],
     [
-     "ファンダーツ 立花レーシングクラブマーク",
+     "立花レーシングクラブマーク",
      "https://www.youtube.com/watch?v=jMu3HPuoauE",
      "ファンダーツ"
     ]
@@ -1117,7 +1137,7 @@
    ],
    "goods": [
     "コラボのダーツライブカード全6種（4/27予約開始、5/8発売）",
-    "SNSキャンペーン（4/27〜5/10）で限定カードとダーツセットが30名に"
+    "SNSキャンペーン（4/27〜5/10）で限定カードとダーツセットが30名に当たる"
    ],
    "l": [
     [
@@ -1739,7 +1759,7 @@
     "第2弾（破戒録篇）：プレイした人から抽選で1,111名に限定ファンダーツ『ざわ・・ざわ・・』"
    ],
    "goods": [
-    "SNSキャンペーン（2/16〜3/1）で限定ダーツライブカードとダーツセットが55名に"
+    "SNSキャンペーン（2/16〜3/1）で限定ダーツライブカードとダーツセットが55名に当たる"
    ],
    "l": [
     [
@@ -1947,14 +1967,16 @@
      "900Coin"
     ],
     [
-     "ファンダーツ じゃんけんカード",
+     "カイジ『じゃんけんカード』",
      "https://www.youtube.com/watch?v=DFKqrThmUgw",
-     "ファンダーツ"
+     "ファンダーツ",
+     "抽選"
     ],
     [
-     "ファンダーツ ざわ・・ざわ・・",
+     "カイジ『ざわ・・ざわ・・』",
      "https://www.youtube.com/watch?v=523Hgt7Vw4Y",
-     "ファンダーツ"
+     "ファンダーツ",
+     "抽選"
     ],
     [
      "カウントアップ5回でもらえるライブエフェクト（第1弾）",
@@ -2019,9 +2041,10 @@
      "900Coin"
     ],
     [
-     "限定ファンダーツ『予告状』",
+     "P5X『予告状』",
      "https://www.youtube.com/watch?v=rQ0WPxfNAp0",
-     "ファンダーツ"
+     "ファンダーツ",
+     "抽選"
     ],
     [
      "ライブエフェクト P5X キャンペーン（クリケット）",
@@ -2098,6 +2121,60 @@
     [
      "ライブエフェクト P5R 主人公（クリケット）",
      "https://www.youtube.com/watch?v=C_13uNX6FxI",
+     "デジコン",
+     "900Coin"
+    ],
+    [
+     "アワード ペルソナ5 ザ・ロイヤル「ONE BULL（ジョーカー）」",
+     "https://www.youtube.com/watch?v=IzNAOl6MDw0",
+     "デジコン",
+     "900Coin"
+    ],
+    [
+     "アワード ペルソナ5 ザ・ロイヤル「ONE BULL（かすみ怪盗Ver.）」",
+     "https://www.youtube.com/watch?v=bo_lGFjznuU",
+     "デジコン",
+     "900Coin"
+    ],
+    [
+     "アワード ペルソナ5 ザ・ロイヤル「ONE BULL（クロウ）」",
+     "https://www.youtube.com/watch?v=wmMvZgK8Nn4",
+     "デジコン",
+     "900Coin"
+    ],
+    [
+     "アワード ペルソナ5 ザ・ロイヤル「LOW TON」",
+     "https://www.youtube.com/watch?v=hfNWu_6mZ9Y",
+     "デジコン",
+     "900Coin"
+    ],
+    [
+     "アワード ペルソナ5 ザ・ロイヤル「HAT TRICK」",
+     "https://www.youtube.com/watch?v=wneiAjZaanA",
+     "デジコン",
+     "900Coin"
+    ],
+    [
+     "アワード ペルソナ5 ザ・ロイヤル「HIGH TON」",
+     "https://www.youtube.com/watch?v=8IgdUF-q1cU",
+     "デジコン",
+     "900Coin"
+    ],
+    [
+     "アワード ペルソナ5 ザ・ロイヤル「3 IN A BED」",
+     "https://www.youtube.com/watch?v=dIV5XYYvTAo",
+     "デジコン",
+     "900Coin"
+    ],
+    [
+     "アワード ペルソナ5 ザ・ロイヤル「TON 80」",
+     "https://www.youtube.com/watch?v=MaJePMPa1oU",
+     "デジコン",
+     "900Coin"
+    ],
+    [
+     "アワード ペルソナ5 ザ・ロイヤル「WHITE HORSE」",
+     "https://www.youtube.com/watch?v=A8kbu9PTHaI",
      "デジコン",
      "900Coin"
     ]
@@ -2185,17 +2262,20 @@
     [
      "ライブエフェクト-ゼロワン- Disney Zootopia DARTS SET",
      "https://www.youtube.com/watch?v=Hpr7cRBuHp8",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ライブエフェクト-クリケット- Disney Zootopia DARTS SET",
      "https://www.youtube.com/watch?v=q81g-kWQc5E",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ダーツライブテーマ Disney Zootopia DARTS SET",
      "https://www.youtube.com/watch?v=gY0Vu3h0PPo",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ]
    ],
    "digital": [
@@ -2238,17 +2318,20 @@
     [
      "5回プレイ BULL EFFECT＆SOUND セット",
      "https://www.youtube.com/watch?v=92h51qkVwug",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "10回プレイ TRIPLE EFFECT＆SOUND セット",
      "https://www.youtube.com/watch?v=SGpE5R6bmxI",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "30回プレイ AWARD セット（全6種）",
      "https://www.youtube.com/watch?v=eQxZTX80Itg",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "PHOENIXDARTS × WOOAH FLY2025",
@@ -2506,7 +2589,8 @@
     [
      "LUPIN THE IIIRD LE CP1-DARTSLIVE3 LIVE EFFECT 01",
      "https://www.youtube.com/watch?v=aNfcTI48KNY",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "LUPIN THE IIIRD MT JD-DARTSLIVE Movie THEME",
@@ -2529,7 +2613,8 @@
     [
      "第2弾 カウントアップ5回でもらえるライブエフェクト（DL3）",
      "https://www.youtube.com/watch?v=3iIbbqVXDXY",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ]
    ],
    "shops": []
@@ -2720,7 +2805,8 @@
     [
      "全ミッションクリアでAWARDセット（全8種）GET",
      "https://www.youtube.com/watch?v=MYLIz5l_X0o",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "デジタルアイテム AWARD SET",
@@ -3447,27 +3533,32 @@
     [
      "Special PRESENT vol.1 QRコードから限定ライブエフェクト",
      "https://www.youtube.com/watch?v=W1LCjasvIW4",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "SONIC THE MOVIE [ONE BULL] アワードムービー",
      "https://www.youtube.com/watch?v=ApjQe20r0u0",
-     "アワードムービー"
+     "アワードムービー",
+     "無料"
     ],
     [
      "SONIC THE MOVIE [LOW TON] アワードムービー",
      "https://www.youtube.com/watch?v=bf9NIDiRdwA",
-     "アワードムービー"
+     "アワードムービー",
+     "無料"
     ],
     [
      "SONIC THE MOVIE [HAT TRICK] アワードムービー",
      "https://www.youtube.com/watch?v=ayhybqem_Z0",
-     "アワードムービー"
+     "アワードムービー",
+     "無料"
     ],
     [
      "DARTSLIVE3 ライブマッチ通算10勝で限定ライブエフェクト",
      "https://www.youtube.com/watch?v=GiuPC5zRcbc",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "映画『ソニック・ザ・ムービー』ABOUT THE MOVIE",
@@ -3487,7 +3578,7 @@
    "e": "2025-11-04T12:00",
    "digital": [
     "期間限定でダーツマシンのスクリーンがクエルボデザインに",
-    "イベントCOUNT-UPをプレイしてコラボアイテム",
+    "イベントCOUNT-UPをプレイしてコラボアイテムがもらえる",
     "コラボキャンペーン・アイテム紹介動画を無料公開"
    ],
    "l": [
@@ -3592,9 +3683,10 @@
    ],
    "yt": [
     [
-     "ファンダーツ（赤7）",
+     "赤7（ディスクアップ）",
      "https://www.youtube.com/watch?v=MI57suZB1F0",
-     "ファンダーツ"
+     "ファンダーツ",
+     "抽選"
     ],
     [
      "アワード ONE BULL／アフロレディ",
@@ -4006,52 +4098,62 @@
     [
      "「五等分の花嫁＊」ダーツセット 中野五月 ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=n3piYswvsHM",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "「五等分の花嫁＊」ダーツセット 中野一花 ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=FFMQ1m5X3N8",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "「五等分の花嫁＊」ダーツセット 中野五月 ダーツライブテーマ",
      "https://www.youtube.com/watch?v=vRERKALl7H4",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "「五等分の花嫁＊」ダーツセット 中野二乃 ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=a3ZUwSyZ_OY",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "「五等分の花嫁＊」ダーツセット 中野一花 ダーツライブテーマ",
      "https://www.youtube.com/watch?v=eQ3wyNXm8eM",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "「五等分の花嫁＊」ダーツセット 中野三玖 ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=La0zAd9g4kM",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "「五等分の花嫁＊」ダーツセット 中野二乃 ダーツライブテーマ",
      "https://www.youtube.com/watch?v=1yrZCm-IRnw",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "「五等分の花嫁＊」ダーツセット 中野四葉 ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=GEDBe9Yl1aA",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "「五等分の花嫁＊」ダーツセット 中野三玖 ダーツライブテーマ",
      "https://www.youtube.com/watch?v=6BdmOCk8DrQ",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "「五等分の花嫁＊」ダーツセット 中野四葉 ダーツライブテーマ",
      "https://www.youtube.com/watch?v=cZ9Cw9L-dv8",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ]
    ]
   },
@@ -4259,47 +4361,56 @@
     [
      "じゃがりこダーツセット サラダ ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=BWbMp0GtORk",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "じゃがりこダーツセット サラダ ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=EFMRekDU-No",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "じゃがりこダーツセット サラダ ダーツライブテーマ",
      "https://www.youtube.com/watch?v=-5W7iL1lR7o",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ライブエフェクト じゃがりこダーツセット「チーズ」（01ゲーム）",
      "https://www.youtube.com/watch?v=tjunPFjO8wc",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ライブエフェクト じゃがりこダーツセット「チーズ」（クリケット）",
      "https://www.youtube.com/watch?v=UyZq6BaA9AU",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ダーツライブテーマ じゃがりこダーツセット「チーズ」",
      "https://www.youtube.com/watch?v=venGakda4ys",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ライブエフェクト じゃがりこダーツセット「じゃがバター」（01ゲーム）",
      "https://www.youtube.com/watch?v=GNs7m9bg3yQ",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ライブエフェクト じゃがりこダーツセット「じゃがバター」（クリケット）",
      "https://www.youtube.com/watch?v=LSW0uY6bzq0",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ダーツライブテーマ じゃがりこダーツセット「じゃがバター」",
      "https://www.youtube.com/watch?v=h0-jabF0pcI",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ]
    ]
   },
@@ -4342,47 +4453,56 @@
     [
      "COJI-COJI みんないっしょ ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=CHqOq4tUEwU",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "COJI-COJI みんないっしょ ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=-bTwWDFG-90",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "COJI-COJI みんないっしょ ダーツライブテーマ",
      "https://www.youtube.com/watch?v=WyxDUwZEGxs",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "COJI-COJI え？悪いの？ ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=l12BqvxHi_s",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "COJI-COJI え？悪いの？ ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=GGzimXwWVwM",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "COJI-COJI え？悪いの？ ダーツライブテーマ",
      "https://www.youtube.com/watch?v=uLjnp5mLqog",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "COJI-COJI ビューン ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=R1FFfIlpOXw",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "COJI-COJI ビューン ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=RAQY_0OVU6w",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "COJI-COJI ビューン ダーツライブテーマ",
      "https://www.youtube.com/watch?v=QKGcTUfA-Jk",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ]
    ],
    "img": "https://www.nippon-animation.co.jp/nasys/wp-content/uploads/2024/07/darts_th.jpg",
@@ -4411,7 +4531,8 @@
    ],
    "pr": [
     "ピクチャーテーマ 各500Coin",
-    "アワードムービー 各900Coin",
+    "キャンペーンのアワードムービー 各900Coin",
+    "BUNNY／G・RYANのアワードムービー 各1,000Coin",
     "0Coinピクチャーテーマ 無料"
    ],
    "tg": [
@@ -4646,37 +4767,37 @@
      "アワード 東京リベンジャーズ［HAT TRICK］",
      "https://www.youtube.com/watch?v=Sd4Uq4GGVjA",
      "デジコン",
-     "600Coin"
+     "900Coin"
     ],
     [
      "アワード 東京リベンジャーズ［HIGH TON］",
      "https://www.youtube.com/watch?v=DUEEnfL00tQ",
      "デジコン",
-     "600Coin"
+     "900Coin"
     ],
     [
      "アワード 東京リベンジャーズ［3 IN A BED］",
      "https://www.youtube.com/watch?v=yKDOd_i_gZQ",
      "デジコン",
-     "600Coin"
+     "900Coin"
     ],
     [
      "アワード 東京リベンジャーズ［TON80］",
      "https://www.youtube.com/watch?v=0mjVE5OXm8I",
      "デジコン",
-     "600Coin"
+     "900Coin"
     ],
     [
      "アワード 東京リベンジャーズ［WHITE HORSE］",
      "https://www.youtube.com/watch?v=1z18MPYbSPs",
      "デジコン",
-     "600Coin"
+     "900Coin"
     ],
     [
      "アワード 東京リベンジャーズ［3 IN THE BLACK］",
      "https://www.youtube.com/watch?v=HZu-bkEhqb4",
      "デジコン",
-     "600Coin"
+     "900Coin"
     ],
     [
      "ムービーテーマ 東京リベンジャーズ（マイキー）",
@@ -4801,202 +4922,242 @@
     [
      "Simply Cute Layout ハローキティ｜ライブエフェクト",
      "https://www.youtube.com/watch?v=oBi_pM3fO0g",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Simply Cute Layout ハローキティ｜ダーツライブテーマ",
      "https://www.youtube.com/watch?v=MZFwNpFvPro",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Simply Cute Layout シナモロール｜ライブエフェクト",
      "https://www.youtube.com/watch?v=UJInrZEc_Zo",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Simply Cute Layout シナモロール｜ダーツライブテーマ",
      "https://www.youtube.com/watch?v=KQ1n8T9AiT8",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Simply Cute Layout クロミ｜ライブエフェクト",
      "https://www.youtube.com/watch?v=IVVsP6rcHns",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Simply Cute Layout クロミ｜ダーツライブテーマ",
      "https://www.youtube.com/watch?v=kWCDXg0lKBQ",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Simply Cute Layout マイメロディ｜ライブエフェクト",
      "https://www.youtube.com/watch?v=Qc0FT33PmK4",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Simply Cute Layout マイメロディ｜ダーツライブテーマ",
      "https://www.youtube.com/watch?v=9OXdZmIW17A",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Simply Cute Layout ポムポムプリン｜ライブエフェクト",
      "https://www.youtube.com/watch?v=eN8X5uohfuA",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Simply Cute Layout ポムポムプリン｜ダーツライブテーマ",
      "https://www.youtube.com/watch?v=fLJcRJF4XrU",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Simply Cute Layout ポチャッコ｜ライブエフェクト",
      "https://www.youtube.com/watch?v=dsk5o-2ypVs",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Simply Cute Layout ポチャッコ｜ダーツライブテーマ",
      "https://www.youtube.com/watch?v=EBRx9ZHqEVQ",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Simply Cute Layout ハンギョドン｜ライブエフェクト",
      "https://www.youtube.com/watch?v=SfBR0YLm3A8",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Simply Cute Layout ハンギョドン｜ダーツライブテーマ",
      "https://www.youtube.com/watch?v=0Ul-_p1Wrjo",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Simply Cute Layout けろけろけろっぴ｜ライブエフェクト",
      "https://www.youtube.com/watch?v=jFURhgXM2p8",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Simply Cute Layout けろけろけろっぴ｜ダーツライブテーマ",
      "https://www.youtube.com/watch?v=xowGfGQpRNM",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Simply Cute Layout バッドばつ丸｜ライブエフェクト",
      "https://www.youtube.com/watch?v=PuAHh4LacCU",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Simply Cute Layout バッドばつ丸｜ダーツライブテーマ",
      "https://www.youtube.com/watch?v=ekSps0mlZxE",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Simply Cute Layout タキシードサム｜ライブエフェクト",
      "https://www.youtube.com/watch?v=496u5w1LP7Q",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Simply Cute Layout タキシードサム｜ダーツライブテーマ",
      "https://www.youtube.com/watch?v=Z6u6hgF6tlI",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "POP!POP!（ダーツハイブ限定） ハローキティ｜ライブエフェクト",
      "https://www.youtube.com/watch?v=Fd5RoZ2Sgd0",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "POP!POP!（ダーツハイブ限定） ハローキティ｜ダーツライブテーマ",
      "https://www.youtube.com/watch?v=FtSVojdxS5U",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "POP!POP!（ダーツハイブ限定） クロミ｜ライブエフェクト",
      "https://www.youtube.com/watch?v=tm9CJS4mOEQ",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "POP!POP!（ダーツハイブ限定） クロミ｜ダーツライブテーマ",
      "https://www.youtube.com/watch?v=CW09Z_HW16A",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "POP!POP!（ダーツハイブ限定） シナモロール｜ライブエフェクト",
      "https://www.youtube.com/watch?v=915q4rGrYwE",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "POP!POP!（ダーツハイブ限定） シナモロール｜ダーツライブテーマ",
      "https://www.youtube.com/watch?v=socmfHSl6qA",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Drawing_Touch（ドン・キホーテ限定） ハローキティ｜ライブエフェクト",
      "https://www.youtube.com/watch?v=8PIzYe6dMyA",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Drawing_Touch（ドン・キホーテ限定） ハローキティ｜ダーツライブテーマ",
      "https://www.youtube.com/watch?v=iJ059Wr9SPI",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Drawing_Touch（ドン・キホーテ限定） マイメロディ｜ライブエフェクト",
      "https://www.youtube.com/watch?v=af8LArLyxB4",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Drawing_Touch（ドン・キホーテ限定） マイメロディ｜ダーツライブテーマ",
      "https://www.youtube.com/watch?v=3wtMxfZ0ijU",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Drawing_Touch（ドン・キホーテ限定） クロミ｜ライブエフェクト",
      "https://www.youtube.com/watch?v=LpILxIM8Shk",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Drawing_Touch（ドン・キホーテ限定） クロミ｜ダーツライブテーマ",
      "https://www.youtube.com/watch?v=AVTWIyLZxwc",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Drawing_Touch（ドン・キホーテ限定） シナモロール｜ライブエフェクト",
      "https://www.youtube.com/watch?v=O1JP3YPyaLo",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Drawing_Touch（ドン・キホーテ限定） シナモロール｜ダーツライブテーマ",
      "https://www.youtube.com/watch?v=ADqfzlUnOJg",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Drawing_Touch（ドン・キホーテ限定） ポチャッコ｜ライブエフェクト",
      "https://www.youtube.com/watch?v=dZpn1sWP5ls",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Drawing_Touch（ドン・キホーテ限定） ポチャッコ｜ダーツライブテーマ",
      "https://www.youtube.com/watch?v=qgcOg1BTHaY",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Drawing_Touch（ドン・キホーテ限定） ハンギョドン｜ライブエフェクト",
      "https://www.youtube.com/watch?v=hop8lRIT3Zg",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Drawing_Touch（ドン・キホーテ限定） ハンギョドン｜ダーツライブテーマ",
      "https://www.youtube.com/watch?v=BO-f4KCkyB0",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Drawing_Touch（ドン・キホーテ限定） バッドばつ丸｜ライブエフェクト",
      "https://www.youtube.com/watch?v=1maXnAURSBs",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Drawing_Touch（ドン・キホーテ限定） バッドばつ丸｜ダーツライブテーマ",
      "https://www.youtube.com/watch?v=GIKAcjN7F2Y",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ]
    ]
   },
@@ -5168,9 +5329,10 @@
      "1,500Coin"
     ],
     [
-     "ファンダーツ『ダナゾ』",
+     "『ダナゾ』",
      "https://www.youtube.com/watch?v=FVu0TrP_T3s",
-     "ファンダーツ"
+     "ファンダーツ",
+     "抽選"
     ],
     [
      "「ディスクアップ」コラボ デジタルコンテンツ ライブエフェクト",
@@ -5180,7 +5342,8 @@
     [
      "「エイリやん」ライブエフェクト",
      "https://www.youtube.com/watch?v=xTVs5wmB_R8",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "ライブエフェクト ツインエンジェル 遥&葵&クルミ（01ゲーム）",
@@ -5268,12 +5431,14 @@
     [
      "「獣王501」プレイ条件クリアでもらえるライブエフェクト",
      "https://www.youtube.com/watch?v=FCqcNM5SL90",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "「獣王カウントアップ」プレイ条件クリアでもらえるライブエフェクト",
      "https://www.youtube.com/watch?v=OkgNNaRrPmo",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ]
    ],
    "shops": []
@@ -5320,122 +5485,146 @@
     [
      "戦場ヶ原 ひたぎ ダーツライブカード ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=e7-z6nMaTe8",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "戦場ヶ原 ひたぎ ダーツライブカード ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=cwLnPpcgKVw",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "戦場ヶ原 ひたぎ ダーツライブカード ダーツライブテーマ",
      "https://www.youtube.com/watch?v=YBzsYOnE3Y4",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "神原 駿河 ダーツライブカード ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=vir6kQQBBZg",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "神原 駿河 ダーツライブカード ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=J4V5M_rePzE",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "神原 駿河 ダーツライブカード ダーツライブテーマ",
      "https://www.youtube.com/watch?v=v8EGjiDo-6E",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "千石 撫子 ダーツライブカード ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=Hj65RsYubCI",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "千石 撫子 ダーツライブカード ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=vBRX05Ex5Eo",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "千石 撫子 ダーツライブカード ダーツライブテーマ",
      "https://www.youtube.com/watch?v=8ZzoLsSQObw",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "羽川 翼 ダーツライブカード ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=GYuewO9Kmg4",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "羽川 翼 ダーツライブカード ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=27zEWntYT7s",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "羽川 翼 ダーツライブカード ダーツライブテーマ",
      "https://www.youtube.com/watch?v=3QYeyskeYjI",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "阿良々木 火憐＆月火 ダーツライブカード ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=wSc9D-72Ids",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "阿良々木 火憐＆月火 ダーツライブカード ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=dYnaxyH4Kv0",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "阿良々木 火憐＆月火 ダーツライブカード ダーツライブテーマ",
      "https://www.youtube.com/watch?v=DOyQLIzgDgc",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "八九寺 真宵 ダーツセット ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=gBl_BCyZE28",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "八九寺 真宵 ダーツセット ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=-hlpBpx3E6k",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "八九寺 真宵 ダーツセット ダーツライブテーマ",
      "https://www.youtube.com/watch?v=AaohkT6580Y",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "忍野 忍 ダーツセット ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=Uc1ds8aLMRY",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "忍野 忍 ダーツセット ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=DAy4fjWh5AI",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "忍野 忍 ダーツセット ダーツライブテーマ",
      "https://www.youtube.com/watch?v=jOKB4P-SuOE",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "斧乃木 余接 ダーツセット ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=ZSW7OqlFsgc",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "斧乃木 余接 ダーツセット ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=QxO47a5C1tI",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "斧乃木 余接 ダーツセット ダーツライブテーマ",
      "https://www.youtube.com/watch?v=7Qel186dxR8",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ]
    ],
    "digital": [
@@ -6253,7 +6442,7 @@
     [
      "ライブエフェクト メタファー：リファンタジオ（01ゲーム）",
      "https://www.youtube.com/watch?v=EOrDD0HhNFI",
-     "デジコン",
+     "ライブエフェクト",
      "無料"
     ],
     [
@@ -6330,112 +6519,134 @@
     [
      "ライブエフェクト リラックマ（日本ダーツ祭り2026限定カード）",
      "https://www.youtube.com/watch?v=OyzXrq6wrgs",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ダーツライブテーマ リラックマ（日本ダーツ祭り2026限定カード）",
      "https://www.youtube.com/watch?v=RBIA6Pi8mrA",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ライブエフェクト すみっコぐらし（日本ダーツ祭り2026限定カード）",
      "https://www.youtube.com/watch?v=u7BlKYCn4Zg",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ダーツライブテーマ すみっコぐらし（日本ダーツ祭り2026限定カード）",
      "https://www.youtube.com/watch?v=CMYnCkMsf3k",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ライブエフェクト たれぱんだ（日本ダーツ祭り2026限定カード）",
      "https://www.youtube.com/watch?v=c4WPF8eVlEE",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ダーツライブテーマ たれぱんだ（日本ダーツ祭り2026限定カード）",
      "https://www.youtube.com/watch?v=fCIIc8WleGE",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ライブエフェクト こげぱん（日本ダーツ祭り2026限定カード）",
      "https://www.youtube.com/watch?v=MJ8RJI5AB_g",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ダーツライブテーマ こげぱん（日本ダーツ祭り2026限定カード）",
      "https://www.youtube.com/watch?v=FUlDqp9EwEM",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ライブエフェクト アフロ犬（日本ダーツ祭り2026限定カード）",
      "https://www.youtube.com/watch?v=moAMzouXmrc",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ダーツライブテーマ アフロ犬（日本ダーツ祭り2026限定カード）",
      "https://www.youtube.com/watch?v=zihQvXnhj_0",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ライブエフェクト リラックマ（ダーツセット）",
      "https://www.youtube.com/watch?v=XBhSyIy0BqY",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ダーツライブテーマ リラックマ（ダーツセット）",
      "https://www.youtube.com/watch?v=xQLNV6CrIvk",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ライブエフェクト すみっコぐらし（ダーツセット）",
      "https://www.youtube.com/watch?v=7rV5kPfOQp0",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ダーツライブテーマ すみっコぐらし（ダーツセット）",
      "https://www.youtube.com/watch?v=xviaLm_rCik",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ライブエフェクト たれぱんだ（ダーツセット）",
      "https://www.youtube.com/watch?v=VQu7tbED68A",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ダーツライブテーマ たれぱんだ（ダーツセット）",
      "https://www.youtube.com/watch?v=nDspatPKDbk",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ライブエフェクト こげぱん（ダーツセット）",
      "https://www.youtube.com/watch?v=ExQJe59idDc",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ダーツライブテーマ こげぱん（ダーツセット）",
      "https://www.youtube.com/watch?v=YHU4cQv21fo",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ライブエフェクト アフロ犬（ダーツセット）",
      "https://www.youtube.com/watch?v=T9PC-3OKtzA",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ダーツライブテーマ アフロ犬（ダーツセット）",
      "https://www.youtube.com/watch?v=IUqz06Ejwcs",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ライブエフェクト サンエックスユニバース（ダーツセット（店舗限定））",
      "https://www.youtube.com/watch?v=b96OraNMVgY",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ダーツライブテーマ サンエックスユニバース（ダーツセット（店舗限定））",
      "https://www.youtube.com/watch?v=m7mvh3fGcfg",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ]
    ]
   },
@@ -6471,42 +6682,50 @@
     [
      "ずんだもん ダーツセット ライブエフェクト",
      "https://www.youtube.com/watch?v=BDoiaTLA0vE",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ずんだもん ダーツセット ダーツライブテーマ",
      "https://www.youtube.com/watch?v=MMgVGqOlKXQ",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "東北ずん子 ダーツセット ライブエフェクト",
      "https://www.youtube.com/watch?v=GRRrfMxv-bU",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "東北ずん子 ダーツセット ダーツライブテーマ",
      "https://www.youtube.com/watch?v=GV3nSCyOeCc",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "東北イタコ ダーツセット ライブエフェクト",
      "https://www.youtube.com/watch?v=QAKsFpyExGM",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "東北イタコ ダーツセット ダーツライブテーマ",
      "https://www.youtube.com/watch?v=RFhPmd2HNQE",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "東北きりたん ダーツセット ライブエフェクト",
      "https://www.youtube.com/watch?v=HZS65-8zW90",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "東北きりたん ダーツセット ダーツライブテーマ",
      "https://www.youtube.com/watch?v=cJWMoyUvhCQ",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ]
    ],
    "shops": [
@@ -6633,77 +6852,92 @@
     [
      "Sanrio characters ダーツセット ハローキティ ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=f78zXOyjzAs",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Sanrio characters ダーツセット ハローキティ ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=02HJOM7u944",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Sanrio characters ダーツセット ハローキティ ダーツライブテーマ",
      "https://www.youtube.com/watch?v=9PCxTHnDl7k",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Sanrio characters ダーツセット マイメロディ ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=P5k7GmAhCWo",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Sanrio characters ダーツセット マイメロディ ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=meBylw-9muU",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Sanrio characters ダーツセット マイメロディ ダーツライブテーマ",
      "https://www.youtube.com/watch?v=UIJd6gsco10",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Sanrio characters ダーツセット クロミ ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=Rf5SrFoVCQs",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Sanrio characters ダーツセット クロミ ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=Le1Ki510FLE",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Sanrio characters ダーツセット クロミ ダーツライブテーマ",
      "https://www.youtube.com/watch?v=5uQDYSssHvo",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Sanrio characters ダーツセット シナモロール ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=OnCWruMpyAY",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Sanrio characters ダーツセット シナモロール ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=_LpJH3tM-MU",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Sanrio characters ダーツセット シナモロール ダーツライブテーマ",
      "https://www.youtube.com/watch?v=bS2sIWBmeTU",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Sanrio characters ダーツセット ポムポムプリン ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=bKKNJn3xAtk",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Sanrio characters ダーツセット ポムポムプリン ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=tUinKld3ssI",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Sanrio characters ダーツセット ポムポムプリン ダーツライブテーマ",
      "https://www.youtube.com/watch?v=mBUBb5HsVHI",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ]
    ]
   },
@@ -6866,62 +7100,74 @@
     [
      "ラブライブ！スーパースター!! ダーツセット ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=pZq5c7OmQxY",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ラブライブ！スーパースター!! ダーツセット ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=VmisKzS-qf8",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ラブライブ！スーパースター!! ダーツセット ダーツライブテーマ",
      "https://www.youtube.com/watch?v=NPbUHI7x92E",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ラブライブ！シリーズ ダーツセット（μ's） ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=cmYqIL3JYa8",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ラブライブ！シリーズ ダーツセット（μ's） ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=A5l3TKI4bd0",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ラブライブ！シリーズ ダーツセット（μ's） ダーツライブテーマ",
      "https://www.youtube.com/watch?v=a8R8KgU5xoU",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ラブライブ！シリーズ ダーツセット（Aqours）｜ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=F1DpGe14guo",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ラブライブ！シリーズ ダーツセット（Aqours）｜ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=Ig-qhpWq0ks",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ラブライブ！シリーズ ダーツセット（Aqours）｜ダーツライブテーマ",
      "https://www.youtube.com/watch?v=2ALJckZFzFc",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ラブライブ！シリーズ ダーツセット（虹ヶ咲学園スクールアイドル同好会）｜ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=A3AZp_l00es",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ラブライブ！シリーズ ダーツセット（虹ヶ咲学園スクールアイドル同好会）｜ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=cch1k5gJGpg",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ラブライブ！シリーズ ダーツセット（虹ヶ咲学園スクールアイドル同好会）｜ダーツライブテーマ",
      "https://www.youtube.com/watch?v=2JvGHOotlPY",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ]
    ]
   },
@@ -7102,22 +7348,26 @@
     [
      "ライブエフェクト season1",
      "https://www.youtube.com/watch?v=F6Su1P65xVE",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "ライブエフェクト season1（コンプリート）",
      "https://www.youtube.com/watch?v=xpvQxW2gI9g",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "ライブエフェクト season2",
      "https://www.youtube.com/watch?v=ANOgJairU-4",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "ライブエフェクト season2（コンプリート）",
      "https://www.youtube.com/watch?v=HlcbaQrOOH8",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "劇場版 本告知動画",
@@ -7336,7 +7586,8 @@
     [
      "THE PARTY ダーツライブテーマ",
      "https://www.youtube.com/watch?v=1xJFJxDljNw",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ]
    ],
    "shops": []
@@ -7373,7 +7624,8 @@
     [
      "ダーツライブテーマ",
      "https://www.youtube.com/watch?v=1xJFJxDljNw",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ]
    ],
    "shops": []
@@ -7410,7 +7662,8 @@
     [
      "THE PARTY 2025 ダーツライブテーマ",
      "https://www.youtube.com/watch?v=14gh6ju92ig",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ]
    ],
    "shops": []
@@ -7430,7 +7683,7 @@
    ],
    "goods": [
     "【販売】数量限定のダーツライブカード「モンストver.」全5種",
-    "【抽選】[自遊空間公式Twitterのフォロー＆リツイート](https://x.com/Jiqoo_official/status/1239391439970168832)でコラボ缶バッジ5種セットを30名"
+    "【抽選】[自遊空間公式Twitterのフォロー＆リツイート](https://x.com/Jiqoo_official/status/1239391439970168832)でコラボ缶バッジ5種セットを30名にプレゼント"
    ],
    "pr": [
     "ダーツライブカード 各2,200円（税込、税抜2,000円）",
@@ -7463,7 +7716,7 @@
     "前半「わんウィーク」11/10〜11/24、後半「にゃんウィーク」11/24〜12/8（どちらも正午区切り）"
    ],
    "goods": [
-    "【抽選】限定PHOENicAを50名"
+    "【抽選】抽選で50名に限定PHOENicA"
    ],
    "pr": [
     "ミッション・ゲームの特典は無料（ゲーム代のみ）"
@@ -7494,102 +7747,122 @@
     [
      "わんウィーク（11/10〜11/24） 5pt 川上わんこ［MOTION SCREEN］VSPHOENIX S/S4",
      "https://www.youtube.com/watch?v=H1is3J3TgLs",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "わんウィーク（11/10〜11/24） 30pt 川上わんこ［BULL SET］VSPHOENIX S/S4",
      "https://www.youtube.com/watch?v=CRBvG_3fPEY",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "わんウィーク（11/10〜11/24） 50pt 川上わんこ［AWARD2種］VSPHOENIX S/S4",
      "https://www.youtube.com/watch?v=KrtB25MPJHU",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "わんウィーク（11/10〜11/24） 5pt 川上わんこ［MOTION SCREEN］VSPhoenix X",
      "https://www.youtube.com/watch?v=CtXzXxnZHlE",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "わんウィーク（11/10〜11/24） 30pt 川上わんこ［BULL SET］VSPhoenix X",
      "https://www.youtube.com/watch?v=lbU1Pg0jN2A",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "わんウィーク（11/10〜11/24） 50pt 川上わんこ［AWARD2種］VSPhoenix X",
      "https://www.youtube.com/watch?v=Ix8S6gRWWGs",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "わんウィーク（11/10〜11/24） 5pt 川上わんこ［MOTION SCREEN］VSPhoenix X-MAX",
      "https://www.youtube.com/watch?v=dhMlxSshVVI",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "わんウィーク（11/10〜11/24） 30pt 川上わんこ［BULL SET］VSPhoenix X-MAX",
      "https://www.youtube.com/watch?v=gkFJiAZOav0",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "わんウィーク（11/10〜11/24） 50pt 川上わんこ［AWARD2種］VSPhoenix X-MAX",
      "https://www.youtube.com/watch?v=AkvbSovy1t8",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "にゃんウィーク（11/24〜12/8） 5pt 牧野にゃんこ［MOTION SCREEN］VSPHOENIX S/S4",
      "https://www.youtube.com/watch?v=W4QXdQaCKEY",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "にゃんウィーク（11/24〜12/8） 30pt 牧野にゃんこ［BULL SET］VSPHOENIX S/S4",
      "https://www.youtube.com/watch?v=O2_rbSZ0FVQ",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "にゃんウィーク（11/24〜12/8） 50pt 牧野にゃんこ［AWARD2種］VSPHOENIX S/S4",
      "https://www.youtube.com/watch?v=R7KN2D6qvng",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "にゃんウィーク（11/24〜12/8） 5pt 牧野にゃんこ［MOTION SCREEN］VSPhoenix X",
      "https://www.youtube.com/watch?v=JfcNJgtWUEE",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "にゃんウィーク（11/24〜12/8） 30pt 牧野にゃんこ［BULL SET］VSPhoenix X",
      "https://www.youtube.com/watch?v=iPyo74LX2E8",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "にゃんウィーク（11/24〜12/8） 50pt 牧野にゃんこ［AWARD2種］VSPhoenix X",
      "https://www.youtube.com/watch?v=Nnk0pcSPqlU",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "にゃんウィーク（11/24〜12/8） 5pt 牧野にゃんこ［MOTION SCREEN］VSPhoenix X-MAX",
      "https://www.youtube.com/watch?v=01QLxtN57SA",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "にゃんウィーク（11/24〜12/8） 30pt 牧野にゃんこ［BULL SET］VSPhoenix X-MAX",
      "https://www.youtube.com/watch?v=L3lZcyo7Bvo",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "にゃんウィーク（11/24〜12/8） 50pt 牧野にゃんこ［AWARD2種］VSPhoenix X-MAX",
      "https://www.youtube.com/watch?v=yZivod5MzJg",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "合計100pt 川上＆牧野 アイテムセット",
      "https://www.youtube.com/watch?v=BqOPqDelXPg",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "合計200pt 川上＆牧野 AWARD 6種セット",
      "https://www.youtube.com/watch?v=Ru5jE9TwqR0",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ]
    ],
    "ph": [
@@ -7636,102 +7909,122 @@
     [
      "川上わんこ MOTION SCREEN（VSPHOENIX S/S4・5pt）",
      "https://www.youtube.com/watch?v=H1is3J3TgLs",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "川上わんこ BULL SET（BULL EFFECT / SOUND）（VSPHOENIX S/S4・30pt）",
      "https://www.youtube.com/watch?v=CRBvG_3fPEY",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "川上わんこ AWARD2種（LOW TON / HAT TRICK）（VSPHOENIX S/S4・50pt）",
      "https://www.youtube.com/watch?v=KrtB25MPJHU",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "川上わんこ MOTION SCREEN（VSPhoenix X・5pt）",
      "https://www.youtube.com/watch?v=CtXzXxnZHlE",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "川上わんこ BULL SET（BULL EFFECT / SOUND）（VSPhoenix X・30pt）",
      "https://www.youtube.com/watch?v=lbU1Pg0jN2A",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "川上わんこ AWARD2種（LOW TON / HAT TRICK）（VSPhoenix X・50pt）",
      "https://www.youtube.com/watch?v=Ix8S6gRWWGs",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "川上わんこ MOTION SCREEN（VSPhoenix X-MAX・5pt）",
      "https://www.youtube.com/watch?v=dhMlxSshVVI",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "川上わんこ BULL SET（BULL EFFECT / SOUND）（VSPhoenix X-MAX・30pt）",
      "https://www.youtube.com/watch?v=gkFJiAZOav0",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "川上わんこ AWARD2種（LOW TON / HAT TRICK）（VSPhoenix X-MAX・50pt）",
      "https://www.youtube.com/watch?v=AkvbSovy1t8",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "牧野にゃんこ MOTION SCREEN（VSPHOENIX S/S4・5pt）",
      "https://www.youtube.com/watch?v=W4QXdQaCKEY",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "牧野にゃんこ BULL SET（BULL EFFECT / SOUND）（VSPHOENIX S/S4・30pt）",
      "https://www.youtube.com/watch?v=O2_rbSZ0FVQ",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "牧野にゃんこ AWARD2種（LOW TON / HAT TRICK）（VSPHOENIX S/S4・50pt）",
      "https://www.youtube.com/watch?v=R7KN2D6qvng",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "牧野にゃんこ MOTION SCREEN（VSPhoenix X・5pt）",
      "https://www.youtube.com/watch?v=JfcNJgtWUEE",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "牧野にゃんこ BULL SET（BULL EFFECT / SOUND）（VSPhoenix X・30pt）",
      "https://www.youtube.com/watch?v=iPyo74LX2E8",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "牧野にゃんこ AWARD2種（LOW TON / HAT TRICK）（VSPhoenix X・50pt）",
      "https://www.youtube.com/watch?v=Nnk0pcSPqlU",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "牧野にゃんこ MOTION SCREEN（VSPhoenix X-MAX・5pt）",
      "https://www.youtube.com/watch?v=01QLxtN57SA",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "牧野にゃんこ BULL SET（BULL EFFECT / SOUND）（VSPhoenix X-MAX・30pt）",
      "https://www.youtube.com/watch?v=L3lZcyo7Bvo",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "牧野にゃんこ AWARD2種（LOW TON / HAT TRICK）（VSPhoenix X-MAX・50pt）",
      "https://www.youtube.com/watch?v=yZivod5MzJg",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "川上＆牧野 アイテムセット［SCREEN / BULL EFFECT / BULL SOUND］（100pt）",
      "https://www.youtube.com/watch?v=BqOPqDelXPg",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "川上＆牧野 AWARD 6種セット（200pt）",
      "https://www.youtube.com/watch?v=Ru5jE9TwqR0",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ]
    ],
    "shops": []
@@ -7779,8 +8072,8 @@
     "カプセル景品のデジタルコンテンツ（GOLD／PINK／GREEN CAPSULE）"
    ],
    "goods": [
-    "【抽選】ミッション参加者からオリジナルカードケース＆限定PHOENicAを100名",
-    "【抽選】[Twitterキャンペーン](https://x.com/PhoenixdartsJP/status/1290482590978158593)でオリジナルカードケース＆限定PHOENicAを10名"
+    "【抽選】ミッション参加者からオリジナルカードケース＆限定PHOENicAを100名にプレゼント",
+    "【抽選】[Twitterキャンペーン](https://x.com/PhoenixdartsJP/status/1290482590978158593)でオリジナルカードケース＆限定PHOENicAを10名にプレゼント"
    ],
    "pr": [
     "ミッション・ゲームの特典は無料（ゲーム代のみ）"
@@ -7897,7 +8190,7 @@
     "コラボカード販売のプロモーション動画を無料公開"
    ],
    "goods": [
-    "【先着】VSPHOENIX S×ドラゴンボールZ 復活の「F」プレミアムフェニックスクラブカードを先着100名"
+    "【先着】VSPHOENIX S×ドラゴンボールZ 復活の「F」プレミアムフェニックスクラブカードを先着100名に配布"
    ],
    "pr": [
     "コラボスタイルの配信・カードプレゼントは無料（ゲーム代のみ）"
@@ -7968,7 +8261,7 @@
     "【抽選】プレイした人から150名にファンダーツ（コピー可能）"
    ],
    "goods": [
-    "【抽選】[SNSキャンペーン](https://x.com/DARTSLIVE/status/1988804019679293494)でオリジナルのダーツライブカード"
+    "【抽選】[SNSキャンペーン](https://x.com/DARTSLIVE/status/1988804019679293494)でオリジナルのダーツライブカードが当たる"
    ],
    "pr": [
     "ミッション・ゲームの特典は無料（ゲーム代のみ）"
@@ -8022,13 +8315,13 @@
    ],
    "yt": [
     [
-     "モンスターハンター [ONE BULL] DARTSLIVE AWARD MOVIE",
+     "モンスターハンター [ONE BULL]（ダーツライブ2）",
      "https://www.youtube.com/watch?v=UkKpr12jKEE",
      "デジコン",
      "マイル交換"
     ],
     [
-     "モンスターハンター [ONE BULL] -DARTSLIVE3 AWARD MOVIE",
+     "モンスターハンター [ONE BULL]（ダーツライブ3）",
      "https://www.youtube.com/watch?v=C4VS0E7DB3o",
      "デジコン",
      "マイル交換"
@@ -8064,7 +8357,8 @@
     [
      "ムービーテーマ 龍が如く 極2",
      "https://www.youtube.com/watch?v=34yRmi1maNg",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ]
    ],
    "shops": []
@@ -8079,7 +8373,7 @@
    "e": null,
    "state": "end",
    "digital": [
-    "ダーツライブ2「『龍が如く6 命の詩。』COUNT-UP!」の累計得点で限定テーマ（1,000点キービジュアル〜10,000点真島吾朗、20,000点でムービーテーマ）。終了日は未確認（静止画・動画なし）"
+    "ダーツライブ2「『龍が如く6 命の詩。』COUNT-UP!」の累計得点で限定テーマ（1,000点キービジュアル〜10,000点真島吾朗、20,000点でムービーテーマ）。終了日は公式に未掲載（静止画・動画なし）"
    ],
    "pr": [
     "ミッション・ゲームの特典は無料（ゲーム代のみ）"
@@ -8098,7 +8392,8 @@
     [
      "20000点ムービーテーマ（龍が如く6）",
      "https://www.youtube.com/watch?v=JKlQZzhtRLA",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ]
    ],
    "shops": []
@@ -8113,7 +8408,7 @@
    "e": null,
    "state": "end",
    "digital": [
-    "タッチパネルマシン「TouchLive」でポイントをためると『龍が如く4』オリジナルテーマ（全3種、順次配信）。2010年春ごろまで"
+    "タッチパネルマシン「TouchLive」でポイントをためると『龍が如く4』オリジナルテーマ（全3種、順次配信、動画なし）。2010年春ごろまで"
    ],
    "pr": [
     "ゲーム代のみ"
@@ -8293,7 +8588,8 @@
     [
      "ダーツライブテーマ",
      "https://www.youtube.com/watch?v=3E0vNmA_Trw",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ]
    ],
    "shops": []
@@ -8330,7 +8626,8 @@
     [
      "ダーツライブテーマ",
      "https://www.youtube.com/watch?v=wRYSNbV87T8",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ]
    ],
    "shops": []
@@ -8398,32 +8695,38 @@
     [
      "ベイマックス[A] DARTSLIVE CARD｜ライブエフェクト",
      "https://www.youtube.com/watch?v=XNkXxd9fMQk",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ベイマックス[A] DARTSLIVE CARD｜ダーツライブテーマ",
      "https://www.youtube.com/watch?v=oBYlM-Bzkys",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ベイマックス[B] DARTSLIVE CARD｜ライブエフェクト",
      "https://www.youtube.com/watch?v=izl3nCM32ds",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ベイマックス[B] DARTSLIVE CARD｜ダーツライブテーマ",
      "https://www.youtube.com/watch?v=OFZJeb431_c",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ベイマックス[C] DARTSLIVE CARD｜ライブエフェクト",
      "https://www.youtube.com/watch?v=-FiYD2fnKaY",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ベイマックス[C] DARTSLIVE CARD｜ダーツライブテーマ",
      "https://www.youtube.com/watch?v=lyRDtdpTOr4",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ]
    ]
   },
@@ -8504,92 +8807,110 @@
     [
      "トイ・ストーリー BRASSDARTS SET｜ライブエフェクト（ゼロワン）",
      "https://www.youtube.com/watch?v=ms1M2A6OYKc",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "トイ・ストーリー BRASSDARTS SET｜ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=Pxmga-sWDw8",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "トイ・ストーリー BRASSDARTS SET｜ダーツライブテーマ",
      "https://www.youtube.com/watch?v=FlV_-qBOxw0",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ウッディ DARTSLIVE CARD｜ライブエフェクト（ゼロワン）",
      "https://www.youtube.com/watch?v=-8fV6B7Tguw",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ウッディ DARTSLIVE CARD｜ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=gu3dIvjCEO0",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ウッディ DARTSLIVE CARD｜ダーツライブテーマ",
      "https://www.youtube.com/watch?v=PZqtn0k0zU8",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "バズ・ライトイヤー DARTSLIVE CARD｜ライブエフェクト（ゼロワン）",
      "https://www.youtube.com/watch?v=uVeySMR2aYQ",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "バズ・ライトイヤー DARTSLIVE CARD｜ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=xvBW6DD094Y",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "バズ・ライトイヤー DARTSLIVE CARD｜ダーツライブテーマ",
      "https://www.youtube.com/watch?v=XeWQOz3S6-s",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ロッツォ DARTSLIVE CARD｜ライブエフェクト（ゼロワン）",
      "https://www.youtube.com/watch?v=i2ZVemN7S_w",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ロッツォ DARTSLIVE CARD｜ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=_IhMXrAF2bw",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ロッツォ DARTSLIVE CARD｜ダーツライブテーマ",
      "https://www.youtube.com/watch?v=_EMUNizWisM",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "トイ・ストーリー[A] DARTSLIVE CARD｜ライブエフェクト（ゼロワン）",
      "https://www.youtube.com/watch?v=DoJATxwT0TM",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "トイ・ストーリー[A] DARTSLIVE CARD｜ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=tAvEUML59Uc",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "トイ・ストーリー[A] DARTSLIVE CARD｜ダーツライブテーマ",
      "https://www.youtube.com/watch?v=bNFaFmUjaDM",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "トイ・ストーリー[B] DARTSLIVE CARD｜ライブエフェクト（ゼロワン）",
      "https://www.youtube.com/watch?v=_9HyuD9NMwY",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "トイ・ストーリー[B] DARTSLIVE CARD｜ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=sW_zIMSTPAk",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "トイ・ストーリー[B] DARTSLIVE CARD｜ダーツライブテーマ",
      "https://www.youtube.com/watch?v=zV1TOANVBNA",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ]
    ]
   },
@@ -8698,22 +9019,22 @@
     [
      "商品紹介（1）",
      "https://www.youtube.com/watch?v=FfiPCe4oh60",
-     "商品"
+     "紹介動画"
     ],
     [
      "商品紹介（2）",
      "https://www.youtube.com/watch?v=Fzzv65Y0EZI",
-     "商品"
+     "紹介動画"
     ],
     [
      "商品紹介（3）",
      "https://www.youtube.com/watch?v=G-8cD3wMYOA",
-     "商品"
+     "紹介動画"
     ],
     [
      "商品紹介（4）",
      "https://www.youtube.com/watch?v=XH5lUg51j-0",
-     "商品"
+     "紹介動画"
     ]
    ]
   },
@@ -8735,7 +9056,7 @@
    ],
    "pr": [
     "ダーツセット 13,200円（税込）",
-    "CASE-Xの価格は公式発表で確認できず"
+    "CASE-Xの価格は公式に未掲載"
    ],
    "shops": [
     [
@@ -8775,17 +9096,20 @@
     [
      "キングダム ダーツセット ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=i_9DdVvWUZw",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "キングダム ダーツセット ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=q2YjTvVurIo",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "キングダム ダーツセット ダーツライブテーマ",
      "https://www.youtube.com/watch?v=rvqYfyoge68",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ]
    ]
   },
@@ -8859,32 +9183,38 @@
     [
      "コードギアス 反逆のルルーシュ ダーツセット「ルルーシュ」 ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=n3K5F7pybrg",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "コードギアス 反逆のルルーシュ ダーツセット「ルルーシュ」 ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=d56jvS-0GO0",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "コードギアス 反逆のルルーシュ ダーツセット「ルルーシュ」 ダーツライブテーマ",
      "https://www.youtube.com/watch?v=b0MCY2jy0lU",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "コードギアス 反逆のルルーシュ ダーツセット「スザク」 ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=TiMOf9TCAgY",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "コードギアス 反逆のルルーシュ ダーツセット「スザク」 ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=4OC5CX14T0Y",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "コードギアス 反逆のルルーシュ ダーツセット「スザク」 ダーツライブテーマ",
      "https://www.youtube.com/watch?v=j7zKB1TDp1k",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ]
    ]
   },
@@ -8982,32 +9312,38 @@
     [
      "Disney Collection ブラスダーツセット ＜ミッキー＆ミニー＞ ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=bePkKrKizX8",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Disney Collection ブラスダーツセット ＜ミッキー＆ミニー＞ ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=CLCqkavUfyk",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Disney Collection ブラスダーツセット ＜ミッキー＆ミニー＞ ダーツライブテーマ",
      "https://www.youtube.com/watch?v=AprDjYrPHl0",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Disney Collection ブラスダーツセット ＜チップ＆デール＞ ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=Yv7Ph3qFnRc",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Disney Collection ブラスダーツセット ＜チップ＆デール＞ ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=zsUyz_VvIeQ",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Disney Collection ブラスダーツセット ＜チップ＆デール＞ ダーツライブテーマ",
      "https://www.youtube.com/watch?v=4s6JE8eXBsc",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ]
    ]
   },
@@ -9157,32 +9493,38 @@
     [
      "ライブエフェクト サウニャー（01ゲーム）",
      "https://www.youtube.com/watch?v=AKraVh_B_LM",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ライブエフェクト サウニャー（クリケット）",
      "https://www.youtube.com/watch?v=EFA852YEPUc",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ダーツライブテーマ サウニャー",
      "https://www.youtube.com/watch?v=w_x4eO4aU5U",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ライブエフェクト サウニャーとダーツ（01ゲーム）",
      "https://www.youtube.com/watch?v=yiEEXWz7uDY",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ライブエフェクト サウニャーとダーツ（クリケット）",
      "https://www.youtube.com/watch?v=PI4oX5dF_O8",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ダーツライブテーマ サウニャーとダーツ",
      "https://www.youtube.com/watch?v=PcrUz7ckKgk",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ]
    ]
   },
@@ -9281,62 +9623,74 @@
     [
      "長州力 DARTSLIVE CARD「長州」〈ビッグタオル付〉 ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=ZWLU9N8t_0g",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "長州力 DARTSLIVE CARD「長州」〈ビッグタオル付〉 ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=zz_iinc81HQ",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "長州力 DARTSLIVE CARD「長州」〈ビッグタオル付〉 ダーツライブテーマ",
      "https://www.youtube.com/watch?v=ndRiV6MpqrE",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "長州力 DARTSLIVE CARD「長州力」 ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=TF80y8twwF0",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "長州力 DARTSLIVE CARD「長州力」 ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=DOH0UztS60s",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "長州力 DARTSLIVE CARD「長州力」 ダーツライブテーマ",
      "https://www.youtube.com/watch?v=Q18RBU-h8qA",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "長州力 DARTSLIVE CARD「RIKI CHOSHU」 ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=savS8NB53bQ",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "長州力 DARTSLIVE CARD「RIKI CHOSHU」 ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=7c3nL2jSVBU",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "長州力 DARTSLIVE CARD「RIKI CHOSHU」 ダーツライブテーマ",
      "https://www.youtube.com/watch?v=CfEk1_cW2UI",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "長州力 DARTSLIVE CARD「ど真ん中だ！」 ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=eWd01TFj5Bg",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "長州力 DARTSLIVE CARD「ど真ん中だ！」 ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=NEFVZq9M9Pc",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "長州力 DARTSLIVE CARD「ど真ん中だ！」 ダーツライブテーマ",
      "https://www.youtube.com/watch?v=L8-qh_MN7No",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ]
    ]
   },
@@ -9368,47 +9722,56 @@
     [
      "人生はウーパールーパー DARTSLIVE CARD「ちょこん」 ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=ntPBSI08hOI",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "人生はウーパールーパー DARTSLIVE CARD「ちょこん」 ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=DA-cvnn1bvk",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "人生はウーパールーパー DARTSLIVE CARD「ちょこん」 ダーツライブテーマ",
      "https://www.youtube.com/watch?v=Anxp5g0xHv0",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "人生はウーパールーパー DARTSLIVE CARD「さんぷん」 ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=PVJAQEdSnQM",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "人生はウーパールーパー DARTSLIVE CARD「さんぷん」 ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=eOGmLkqv558",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "人生はウーパールーパー DARTSLIVE CARD「さんぷん」 ダーツライブテーマ",
      "https://www.youtube.com/watch?v=otZ_XSagYJQ",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "人生はウーパールーパー DARTSLIVE CARD「けいひん」 ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=wPgrEWYm_5E",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "人生はウーパールーパー DARTSLIVE CARD「けいひん」 ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=1KnsEQs6zvE",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "人生はウーパールーパー DARTSLIVE CARD「けいひん」 ダーツライブテーマ",
      "https://www.youtube.com/watch?v=At-ZenhYq68",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ]
    ]
   },
@@ -9429,7 +9792,7 @@
     "【購入特典】バレルをキーホルダーにできる金具"
    ],
    "pr": [
-    "5,980円（ページの表記どおり）"
+    "5,980円"
    ],
    "l": [
     [
@@ -9513,17 +9876,20 @@
     [
      "アイドルマスター ミリオンライブ！ ダーツセット「765PRO ALLSTARS」 ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=pPpmdEF4QVI",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "アイドルマスター ミリオンライブ！ ダーツセット「765PRO ALLSTARS」 ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=trqVtFHPVKM",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "アイドルマスター ミリオンライブ！ ダーツセット「765PRO ALLSTARS」 ダーツライブテーマ",
      "https://www.youtube.com/watch?v=M4IMts8TLMg",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ]
    ]
   },
@@ -9565,47 +9931,56 @@
     [
      "真・女神転生III ダーツライブカード Ver.A ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=oSQDqs-A6M4",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "真・女神転生III ダーツライブカード Ver.A ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=mIFF5UWukbE",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "真・女神転生III ダーツライブカード Ver.A ダーツライブテーマ",
      "https://www.youtube.com/watch?v=H9uwEKB47Jg",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "真・女神転生III ダーツライブカード Ver.B ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=77oQNmOwsaQ",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "真・女神転生III ダーツライブカード Ver.B ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=PVtyX6fAplE",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "真・女神転生III ダーツライブカード Ver.B ダーツライブテーマ",
      "https://www.youtube.com/watch?v=5KDD8oMsNf0",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "真・女神転生III ダーツライブカード Ver.C ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=D0XGv9Zr464",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "真・女神転生III ダーツライブカード Ver.C ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=Pjd0qlwoczg",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "真・女神転生III ダーツライブカード Ver.C ダーツライブテーマ",
      "https://www.youtube.com/watch?v=IRCtEmayta0",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ]
    ],
    "shops": [
@@ -9747,122 +10122,146 @@
     [
      "ミッキー＆フレンズ カード ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=p5vtPUHxo0Q",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ミッキー＆フレンズ カード ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=x3_L-AOVMmU",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ミッキー＆フレンズ カード ダーツライブテーマ",
      "https://www.youtube.com/watch?v=kWIMzCW_bAg",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ミッキー カード(A) ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=UYEGsYWo3VA",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ミッキー カード(A) ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=Ug3ujsCegVM",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ミッキー カード(A) ダーツライブテーマ",
      "https://www.youtube.com/watch?v=IdaciafaKUY",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ミッキー カード(B) ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=n8Y04CGH2ic",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ミッキー カード(B) ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=hybpVIldUMQ",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ミッキー カード(B) ダーツライブテーマ",
      "https://www.youtube.com/watch?v=q3E7Rn56U9Q",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ミニー カード ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=8bBCBFVhl80",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ミニー カード ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=RuRCRxpHWfU",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ミニー カード ダーツライブテーマ",
      "https://www.youtube.com/watch?v=FEEEXgYdzg0",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ドナルド カード ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=VR5EMUxFM2g",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ドナルド カード ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=VUC0l7akrok",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ドナルド カード ダーツライブテーマ",
      "https://www.youtube.com/watch?v=vvv0dzVRtF0",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "スティッチ カード(A) ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=kz-2E9TvX6g",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "スティッチ カード(A) ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=Qh825C62ukg",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "スティッチ カード(A) ダーツライブテーマ",
      "https://www.youtube.com/watch?v=VTTsmenH7D4",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "スティッチ カード(B) ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=kQE5dHq6qgo",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "スティッチ カード(B) ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=7V0Hjd06DRo",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "スティッチ カード(B) ダーツライブテーマ",
      "https://www.youtube.com/watch?v=ZmUW7mYYGeQ",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "スティッチ カード(C) ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=Dj4-cv_FuUc",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "スティッチ カード(C) ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=EiKS0RKtI2Q",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "スティッチ カード(C) ダーツライブテーマ",
      "https://www.youtube.com/watch?v=2o1npRI2VgE",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ]
    ]
   },
@@ -9921,47 +10320,56 @@
     [
      "ディズニーコレクション＜くまのプーさん＞ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=jDLFuXfZo2k",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ディズニーコレクション＜くまのプーさん＞ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=bQaQHdLCQdc",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ディズニーコレクション＜くまのプーさん＞ダーツライブテーマ",
      "https://www.youtube.com/watch?v=kmsiJ7o_qBA",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ディズニーコレクション＜ティガー＞ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=sSegmYAh5qU",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ディズニーコレクション＜ティガー＞ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=sRaNZv_kTmU",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ディズニーコレクション＜ティガー＞ダーツライブテーマ",
      "https://www.youtube.com/watch?v=KX7a8k2PhC4",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ディズニーコレクション＜くまのプーさんと森の仲間たち＞ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=lFaTjQ9q7_I",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ディズニーコレクション＜くまのプーさんと森の仲間たち＞ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=zQ1T1X5mtnY",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ディズニーコレクション＜くまのプーさんと森の仲間たち＞ダーツライブテーマ",
      "https://www.youtube.com/watch?v=9OnaDcWfJ48",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ]
    ]
   },
@@ -10042,12 +10450,14 @@
     [
      "ライブエフェクト「津田みちver」",
      "https://www.youtube.com/watch?v=bKh93IPx2bA",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "ライブエフェクト「多月琴海ver」",
      "https://www.youtube.com/watch?v=U0Cb-_a4VJU",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ]
    ],
    "shops": []
@@ -10085,37 +10495,44 @@
     [
      "ウィークリーポイント特典 キャシャーン",
      "https://www.youtube.com/watch?v=jGjZG5tc1lA",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "ウィークリーポイント特典 ポリマー",
      "https://www.youtube.com/watch?v=qsaAeqnszVQ",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "ウィークリーポイント特典 テッカマン",
      "https://www.youtube.com/watch?v=bdTH5ix0nCE",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "ウィークリーポイント特典 ガッチャマン",
      "https://www.youtube.com/watch?v=q_Pocm5lES8",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "トータルポイント特典 LOW TON",
      "https://www.youtube.com/watch?v=pGatBd8QU8Y",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "トータルポイント特典 HAT TRICK",
      "https://www.youtube.com/watch?v=T5qJQVvLWTo",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "トータルポイント特典 WHITE HORSE＋THREE IN A BED＋BULL EFFECT",
      "https://www.youtube.com/watch?v=pzxD_a6ZXnE",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ]
    ],
    "shops": []
@@ -10468,9 +10885,10 @@
      "1,500Coin"
     ],
     [
-     "ファンダーツ ショッカー組織軍章（全8種購入特典）",
+     "ショッカー組織軍章",
      "https://www.youtube.com/watch?v=4WeUND-bSBM",
-     "ファンダーツ"
+     "ファンダーツ",
+     "購入特典"
     ]
    ],
    "shops": []
@@ -10602,7 +11020,7 @@
     "0Coinテーマ（静止画・動画なし）を配布。映画のテーマを獲得した人から抽選でムビチケカード"
    ],
    "pr": [
-    "0Coinテーマ 無料",
+    "テーマは0Coin（無料）",
     "販売デジコンの価格は公式ページに掲載"
    ],
    "l": [
@@ -10778,17 +11196,20 @@
     [
      "アワード Lupin the Third HAT TRICK",
      "https://www.youtube.com/watch?v=Uxey0l6eWWc",
-     "デジコン"
+     "デジコン",
+     "50,000〜60,000バナナ"
     ],
     [
      "ムービーテーマ Lupin the Third LUPIN RUN",
      "https://www.youtube.com/watch?v=kiW5ZAz7tLc",
-     "デジコン"
+     "デジコン",
+     "無料"
     ],
     [
      "アワード Lupin the Third [TON 80]",
      "https://www.youtube.com/watch?v=my9VP3qTwOc",
-     "デジコン"
+     "デジコン",
+     "50,000〜60,000バナナ"
     ]
    ],
    "shops": []
@@ -10806,8 +11227,8 @@
     "「超兄貴×PHOENIXDARTS 禁断のコラボ」紹介動画を無料公開"
    ],
    "goods": [
-    "【抽選】ミッション全クリアで限定PHOENicA 10名",
-    "【抽選】[公式Xのフォロー＆リツイート](https://x.com/PhoenixdartsJP/status/1271041991514734593)でPCエンジン mini＋限定PHOENicA 3名"
+    "【抽選】ミッション全クリアで限定PHOENicAを10名にプレゼント",
+    "【抽選】[公式Xのフォロー＆リツイート](https://x.com/PhoenixdartsJP/status/1271041991514734593)でPCエンジン mini＋限定PHOENicAを3名にプレゼント"
    ],
    "pr": [
     "特典は無料（ゲーム代のみ）"
@@ -10847,8 +11268,8 @@
     "コラボキャンペーンの紹介動画を無料公開"
    ],
    "goods": [
-    "【抽選】ミッション参加で限定PHOENicA 100名",
-    "【抽選】[公式Xのフォロー＆リツイート](https://x.com/PhoenixdartsJP/status/1480752577822302213)で限定PHOENicA 10名"
+    "【抽選】ミッション参加で限定PHOENicAを100名にプレゼント",
+    "【抽選】[公式Xのフォロー＆リツイート](https://x.com/PhoenixdartsJP/status/1480752577822302213)で限定PHOENicAを10名にプレゼント"
    ],
    "pr": [
     "特典は無料（ゲーム代のみ）"
@@ -10950,22 +11371,26 @@
     [
      "2nd MISSION BULL SOUND",
      "https://www.youtube.com/watch?v=90YFciaoR7c",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "3rd MISSION LOW TON AWARD",
      "https://www.youtube.com/watch?v=8CPXO8ynlow",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "4th MISSION HAT TRICK AWARD",
      "https://www.youtube.com/watch?v=BW0OhJ8r33w",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "SPECIAL MISSION MOVING STYLE",
      "https://www.youtube.com/watch?v=3SKwlRhud68",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ]
    ],
    "shops": []
@@ -11004,7 +11429,7 @@
     "Tシャツ 3,500円、ワイヤーキーリング 2,000円、ステッカーセット 1,000円",
     "入場無料",
     "やおきんコラボ「うまい棒あつめ！」は無料",
-    "MONSTER BARRELS DESIGN のレーシングミク商品の会場価格は未確認"
+    "MONSTER BARRELS DESIGN のレーシングミク商品の会場価格は公式に未掲載"
    ],
    "l": [
     [
@@ -11012,7 +11437,7 @@
      "https://www.dartslive.com/matsuri/jp/"
     ],
     [
-     "ダーツハイブのブース情報",
+     "ダーツハイブのブース（特設サイト）",
      "https://www.dartslive.com/matsuri/jp/makerbooth/?m=dartshive"
     ],
     [
@@ -11287,7 +11712,7 @@
     "コラボキャンペーンのアイテム紹介（BULL EFFECT）を無料公開"
    ],
    "goods": [
-    "【抽選】301を30回プレイするごとに抽選1回（最大6回）。限定のWOOAH スペシャルPHOENicAが当たった（当選者は2025年9月28日23:59までに送り先を登録、10月上旬発送）"
+    "【抽選】301を30回プレイするごとに抽選1回（最大6回）。限定のWOOAH スペシャルPHOENicAが当たる（当選者は2025年9月28日23:59までに送り先を登録、10月上旬発送）"
    ],
    "pr": [
     "参加は無料（ゲーム代のみ）。カードは抽選"
@@ -11512,9 +11937,10 @@
    ],
    "yt": [
     [
-     "ファンダーツ うまい棒（抽選・コピー可）",
+     "うまい棒（抽選・コピー可）",
      "https://www.youtube.com/watch?v=CddgCDyh29c",
-     "ファンダーツ"
+     "ファンダーツ",
+     "抽選"
     ],
     [
      "ライブエフェクト うまい棒",
@@ -11541,9 +11967,10 @@
      "900Coin"
     ],
     [
-     "4種コンプリート特典ファンダーツ「BIGカツ」",
+     "コンプリート特典「BIGカツ」",
      "https://www.youtube.com/watch?v=qfE5-p3WJFE",
-     "ファンダーツ"
+     "ファンダーツ",
+     "コンプリート特典"
     ]
    ],
    "th": {
@@ -12009,7 +12436,8 @@
     [
      "アワード ペルソナ5 ザ・ロイヤル［3 IN A BED］（キャンペーンで獲得）",
      "https://www.youtube.com/watch?v=dIV5XYYvTAo",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "アワード ペルソナ5 ザ・ロイヤル TON 80",
@@ -12488,24 +12916,27 @@
     ]
    ],
    "goods": [
-    "【抽選】30名"
+    "【抽選】公式Twitterのフォロー＆RTで限定ダーツライブカードが30名に当たる"
    ],
    "img": "https://event.dartslive.jp/images/tit_event.jpg",
    "yt": [
     [
      "Summer CP LE jbstyle. ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=JqQrcQkjXyM",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "Summer CP jbstyle. アワードムービー［HAT TRICK］",
      "https://www.youtube.com/watch?v=3OUCsIGLLa8",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "Summer CP award jbstyle. ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=Ul484GEXrgI",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ]
    ],
    "shops": []
@@ -12540,7 +12971,8 @@
     [
      "桜井日奈子［ONE BULL］アワードムービー",
      "https://www.youtube.com/watch?v=h58R612cN3g",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "桜井日奈子 BULLチャレンジ",
@@ -12692,7 +13124,8 @@
     [
      "ダーツツーリズム限定ライブエフェクト（01GAMES）",
      "https://www.youtube.com/watch?v=OCV5n_cEVLs",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "ご当地ファンダーツ 北海道",
@@ -12788,7 +13221,8 @@
     [
      "ダーツライブ3 特典デジタルコンテンツ",
      "https://www.youtube.com/watch?v=aZ_rIqAM2uU",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ]
    ],
    "shops": []
@@ -12811,7 +13245,7 @@
    "goods": [
     "【販売】MARVEL SPIDER-MAN 95% 24G SWISS POINT（スティール、タングステン95%・24.0g、ウォレット・キーリングツール付き）",
     "【販売】MARVEL IRON MAN 90% 24G SWISS POINT／MARVEL HULK 90% 24G SWISS POINT（スティール）",
-    "【販売】スパイダーマンのボード＆サラウンドセット、BOAケース（スパイダーマン・ハルク・キャプテン・アメリカ）、K-FLEX（スパイダーマン・キャプテン・アメリカ）",
+    "【販売】スパイダーマンのボード＆サラウンドセット、BOAケース（スパイダーマン・ハルク・キャプテン・アメリカ）、K-FLEX（スパイダーマン・ハルク・キャプテン・アメリカ）",
     "11月13日予約開始、11月21日(土)発売。ソフトチップ版は公式に記載なし"
    ],
    "pr": [
@@ -13108,187 +13542,224 @@
     [
      "後藤智弥 アワードムービー3種（PLAYER GOODS 第七弾）",
      "https://www.youtube.com/watch?v=i2Mrq8i2f-w",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "いわお小鈴 アワードムービー3種（PLAYER GOODS 第七弾）",
      "https://www.youtube.com/watch?v=GLDkGVIzgUg",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "キャシー・リョン アワードムービー3種（PLAYER GOODS 第七弾）",
      "https://www.youtube.com/watch?v=RwBuse0H21c",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "チェン・ホートン アワードムービー3種（PLAYER GOODS 第七弾）",
      "https://www.youtube.com/watch?v=AK8rxBAEqOo",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ポール・リム アワードムービー3種（PLAYER GOODS 第七弾）",
      "https://www.youtube.com/watch?v=kSMRkYzfSSE",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "三浦歌織 アワードムービー3種（PLAYER GOODS 第七弾）",
      "https://www.youtube.com/watch?v=GLjmvoc37qk",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "井能実奈子 アワードムービー3種（PLAYER GOODS 第七弾）",
      "https://www.youtube.com/watch?v=spuvgyjuWC8",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "佐々木沙綾香 アワードムービー3種（PLAYER GOODS 第七弾）",
      "https://www.youtube.com/watch?v=h6Xg7DnresU",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "佐藤かす美 アワードムービー3種（PLAYER GOODS 第七弾）",
      "https://www.youtube.com/watch?v=lTVnX7so-jo",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "坂口優希恵 アワードムービー3種（PLAYER GOODS 第七弾）",
      "https://www.youtube.com/watch?v=jT_wZnI72Kg",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "宮脇実由 アワードムービー3種（PLAYER GOODS 第七弾）",
      "https://www.youtube.com/watch?v=nlOU17HKako",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "小野恵太 アワードムービー3種（PLAYER GOODS 第七弾）",
      "https://www.youtube.com/watch?v=y-JWs7klWNs",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "山形明人 アワードムービー3種（PLAYER GOODS 第七弾）",
      "https://www.youtube.com/watch?v=2ZsN27Zh3TY",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "山田勇樹 アワードムービー3種（PLAYER GOODS 第七弾）",
      "https://www.youtube.com/watch?v=m4l4K5s3bHM",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "岡野翔 アワードムービー3種（PLAYER GOODS 第七弾）",
      "https://www.youtube.com/watch?v=Yf_BnERvWZo",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "岩崎奈美 アワードムービー3種（PLAYER GOODS 第七弾）",
      "https://www.youtube.com/watch?v=rANOdJlEzyM",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "岩田夏海 アワードムービー3種（PLAYER GOODS 第七弾）",
      "https://www.youtube.com/watch?v=cB-KPOUtLy0",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "星野光正 アワードムービー3種（PLAYER GOODS 第七弾）",
      "https://www.youtube.com/watch?v=XO7rz9mCL28",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "星野理絵 アワードムービー3種（PLAYER GOODS 第七弾）",
      "https://www.youtube.com/watch?v=ASmdfaQIS7U",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "有原竜太 アワードムービー3種（PLAYER GOODS 第七弾）",
      "https://www.youtube.com/watch?v=BKlU1DFuyx0",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "木村裕馬 アワードムービー3種（PLAYER GOODS 第七弾）",
      "https://www.youtube.com/watch?v=vh4Fo3GOlYU",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "村松未来 アワードムービー3種（PLAYER GOODS 第七弾）",
      "https://www.youtube.com/watch?v=-sdkH0KAnAM",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "村松治樹 アワードムービー3種（PLAYER GOODS 第七弾）",
      "https://www.youtube.com/watch?v=NVHPHGm-vuE",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "松吉輝宗 アワードムービー3種（PLAYER GOODS 第七弾）",
      "https://www.youtube.com/watch?v=O40F6npUAGU",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "林桃加 アワードムービー3種（PLAYER GOODS 第七弾）",
      "https://www.youtube.com/watch?v=Y2INaEazJpc",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "林雄太 アワードムービー3種（PLAYER GOODS 第七弾）",
      "https://www.youtube.com/watch?v=Db1_25Jkzks",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "森田真結子 アワードムービー3種（PLAYER GOODS 第七弾）",
      "https://www.youtube.com/watch?v=pqu5qbUwsU8",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "江口梨世美 アワードムービー3種（PLAYER GOODS 第七弾）",
      "https://www.youtube.com/watch?v=WMAu7oxtGu4",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "浅田斉吾 アワードムービー3種（PLAYER GOODS 第七弾）",
      "https://www.youtube.com/watch?v=GyVWzlEs9rE",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "畦元隆成 アワードムービー3種（PLAYER GOODS 第七弾）",
      "https://www.youtube.com/watch?v=SdPDWQC5eEk",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "稲垣亜衣 アワードムービー3種（PLAYER GOODS 第七弾）",
      "https://www.youtube.com/watch?v=1Ow5dQ23iWc",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "西谷譲二 アワードムービー3種（PLAYER GOODS 第七弾）",
      "https://www.youtube.com/watch?v=kmB0hEb8ZSs",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "赤松大輔 アワードムービー3種（PLAYER GOODS 第七弾）",
      "https://www.youtube.com/watch?v=m0TYiOXtmTM",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "近藤静加 アワードムービー3種（PLAYER GOODS 第七弾）",
      "https://www.youtube.com/watch?v=6HRFfmITt5A",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "酒井素 アワードムービー3種（PLAYER GOODS 第七弾）",
      "https://www.youtube.com/watch?v=UPf9z9e956Y",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "金子拓輝 アワードムービー3種（PLAYER GOODS 第七弾）",
      "https://www.youtube.com/watch?v=Iq1FuXrlmwE",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "鈴木優美 アワードムービー3種（PLAYER GOODS 第七弾）",
      "https://www.youtube.com/watch?v=604APTubnP8",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ]
    ]
   },
@@ -13482,157 +13953,188 @@
     [
      "坂口優希恵 アワードムービー3種（PLAYER GOODS 第六弾）",
      "https://www.youtube.com/watch?v=Yw9ixOFqog8",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Cathy Leung アワードムービー3種（PLAYER GOODS 第六弾）",
      "https://www.youtube.com/watch?v=jtCuJcqzWO4",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "Paul Lim アワードムービー3種（PLAYER GOODS 第六弾）",
      "https://www.youtube.com/watch?v=r_4xU33CfMQ",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "いわお小鈴 アワードムービー3種（PLAYER GOODS 第六弾）",
      "https://www.youtube.com/watch?v=vLFt4IIC4rY",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "チェン・ホートン アワードムービー3種（PLAYER GOODS 第六弾）",
      "https://www.youtube.com/watch?v=rVZDfRoiHH4",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "三浦歌織 アワードムービー3種（PLAYER GOODS 第六弾）",
      "https://www.youtube.com/watch?v=bkhUzt1f4h4",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "井能実奈子 アワードムービー3種（PLAYER GOODS 第六弾）",
      "https://www.youtube.com/watch?v=4QPdnnBloos",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "佐々木沙綾香 アワードムービー3種（PLAYER GOODS 第六弾）",
      "https://www.youtube.com/watch?v=zVL3ngyfe5M",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "佐藤かす美 アワードムービー3種（PLAYER GOODS 第六弾）",
      "https://www.youtube.com/watch?v=1Xnq7JDPjLg",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "宮脇実由 アワードムービー3種（PLAYER GOODS 第六弾）",
      "https://www.youtube.com/watch?v=VbeURddcfvA",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "小野恵太 アワードムービー3種（PLAYER GOODS 第六弾）",
      "https://www.youtube.com/watch?v=OkkojO8vmpc",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "山形明人 アワードムービー3種（PLAYER GOODS 第六弾）",
      "https://www.youtube.com/watch?v=dyU5c-aB2IU",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "山田勇樹 アワードムービー3種（PLAYER GOODS 第六弾）",
      "https://www.youtube.com/watch?v=rub8uIrYP7I",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "岩崎奈美 アワードムービー3種（PLAYER GOODS 第六弾）",
      "https://www.youtube.com/watch?v=DTlBLXupqRY",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "岩田夏海 アワードムービー3種（PLAYER GOODS 第六弾）",
      "https://www.youtube.com/watch?v=-25oAwnSEQI",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "後藤智弥 アワードムービー3種（PLAYER GOODS 第六弾）",
      "https://www.youtube.com/watch?v=j41BzFqXj1k",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "星野光正 アワードムービー3種（PLAYER GOODS 第六弾）",
      "https://www.youtube.com/watch?v=cGQEG5_YAnk",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "星野理絵 アワードムービー3種（PLAYER GOODS 第六弾）",
      "https://www.youtube.com/watch?v=b5cWR9mukZE",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "有原竜太 アワードムービー3種（PLAYER GOODS 第六弾）",
      "https://www.youtube.com/watch?v=r-DUX31hyiI",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "村松治樹 アワードムービー3種（PLAYER GOODS 第六弾）",
      "https://www.youtube.com/watch?v=nS_eDwlP60M",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "松吉輝宗 アワードムービー3種（PLAYER GOODS 第六弾）",
      "https://www.youtube.com/watch?v=s7nRu0TA8hE",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "林桃加 アワードムービー3種（PLAYER GOODS 第六弾）",
      "https://www.youtube.com/watch?v=u__sc1V6Je0",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "森田真結子 アワードムービー3種（PLAYER GOODS 第六弾）",
      "https://www.youtube.com/watch?v=iK1GdCMqXj0",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "江口梨世美 アワードムービー3種（PLAYER GOODS 第六弾）",
      "https://www.youtube.com/watch?v=Hh838vwb15Q",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "浅田斉吾 アワードムービー3種（PLAYER GOODS 第六弾）",
      "https://www.youtube.com/watch?v=Q86TWnu07Xk",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "畦元隆成 アワードムービー3種（PLAYER GOODS 第六弾）",
      "https://www.youtube.com/watch?v=GRN4jCGMOsw",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "稲垣亜衣 アワードムービー3種（PLAYER GOODS 第六弾）",
      "https://www.youtube.com/watch?v=hOUUtp9QybU",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "赤松大輔 アワードムービー3種（PLAYER GOODS 第六弾）",
      "https://www.youtube.com/watch?v=TS-J0PPz6B4",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "酒井素 アワードムービー3種（PLAYER GOODS 第六弾）",
      "https://www.youtube.com/watch?v=7GVxvXG7rI4",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "鈴木優美 アワードムービー3種（PLAYER GOODS 第六弾）",
      "https://www.youtube.com/watch?v=cddd1J7t8NI",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "鈴木未来 アワードムービー3種（PLAYER GOODS 第六弾）",
      "https://www.youtube.com/watch?v=mwSjvVlqWRY",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ]
    ]
   },
@@ -13997,142 +14499,170 @@
     [
      "村松治樹 アワードムービー3種（PLAYER GOODS 第五弾）",
      "https://www.youtube.com/watch?v=4N8M1H_8PeM",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "小野恵太 アワードムービー3種（PLAYER GOODS 第五弾）",
      "https://www.youtube.com/watch?v=zBJzPI9_pJQ",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "鈴木未来 アワードムービー3種（PLAYER GOODS 第五弾）",
      "https://www.youtube.com/watch?v=JtuEg7hk3nE",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "山田勇樹 アワードムービー3種（PLAYER GOODS 第五弾）",
      "https://www.youtube.com/watch?v=CkSMu2qO_Sg",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "坂口優希恵 アワードムービー3種（PLAYER GOODS 第五弾）",
      "https://www.youtube.com/watch?v=eNZz2dO9h9A",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "キャシー・リョン アワードムービー3種（PLAYER GOODS 第五弾）",
      "https://www.youtube.com/watch?v=afaCF2sdXXs",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ポール・リム アワードムービー3種（PLAYER GOODS 第五弾）",
      "https://www.youtube.com/watch?v=EPFOywmp1vo",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "畦元隆成 アワードムービー3種（PLAYER GOODS 第五弾）",
      "https://www.youtube.com/watch?v=t2aYys5UCPM",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "有原竜太 アワードムービー3種（PLAYER GOODS 第五弾）",
      "https://www.youtube.com/watch?v=cLyXZfB1MNM",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "岩崎奈美 アワードムービー3種（PLAYER GOODS 第五弾）",
      "https://www.youtube.com/watch?v=SKZ8DfcPXNU",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "岩田夏海 アワードムービー3種（PLAYER GOODS 第五弾）",
      "https://www.youtube.com/watch?v=Ry7Fm9qd6to",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "後藤智弥 アワードムービー3種（PLAYER GOODS 第五弾）",
      "https://www.youtube.com/watch?v=DtfuMgYrNRs",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "酒井素 アワードムービー3種（PLAYER GOODS 第五弾）",
      "https://www.youtube.com/watch?v=NuiNzN3KxPY",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "佐々木沙綾香 アワードムービー3種（PLAYER GOODS 第五弾）",
      "https://www.youtube.com/watch?v=anC88IE9GtQ",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "佐藤かす美 アワードムービー3種（PLAYER GOODS 第五弾）",
      "https://www.youtube.com/watch?v=PgzYPpz3RpQ",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "鈴木徹 アワードムービー3種（PLAYER GOODS 第五弾）",
      "https://www.youtube.com/watch?v=1u6I0ey5_AM",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "林桃加 アワードムービー3種（PLAYER GOODS 第五弾）",
      "https://www.youtube.com/watch?v=96Yk9EvJAS8",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "宮脇実由 アワードムービー3種（PLAYER GOODS 第五弾）",
      "https://www.youtube.com/watch?v=G0IKxgSzUwQ",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "浅田斉吾 アワードムービー3種（PLAYER GOODS 第五弾）",
      "https://www.youtube.com/watch?v=qSs2W4Z-37w",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "いわお小鈴 アワードムービー3種（PLAYER GOODS 第五弾）",
      "https://www.youtube.com/watch?v=wfKzVVgujCI",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "近藤静加 アワードムービー3種（PLAYER GOODS 第五弾）",
      "https://www.youtube.com/watch?v=AzMQ9ufdL7Q",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "鈴木優美 アワードムービー3種（PLAYER GOODS 第五弾）",
      "https://www.youtube.com/watch?v=UwkIitwdZVg",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "正津貴之 アワードムービー3種（PLAYER GOODS 第五弾）",
      "https://www.youtube.com/watch?v=MoW5Ww_kwSU",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "三浦歌織 アワードムービー3種（PLAYER GOODS 第五弾）",
      "https://www.youtube.com/watch?v=s_ii2MTgt1M",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "山形明人 アワードムービー3種（PLAYER GOODS 第五弾）",
      "https://www.youtube.com/watch?v=U7c1Rl37GgU",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "星野理絵 アワードムービー3種（PLAYER GOODS 第五弾）",
      "https://www.youtube.com/watch?v=83pu2AsVbUk",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "森田真結子 アワードムービー3種（PLAYER GOODS 第五弾）",
      "https://www.youtube.com/watch?v=JHHzk0xjNBY",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "戸出彩 アワードムービー3種（PLAYER GOODS 第五弾）",
      "https://www.youtube.com/watch?v=7m2PQe2Ziy0",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ]
    ]
   },
@@ -14278,62 +14808,74 @@
     [
      "ポール・リム アワードムービー3種（PLAYER GOODS 第三弾）",
      "https://www.youtube.com/watch?v=9NpLmLbCSA4",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "佐々木沙綾香 アワードムービー3種（PLAYER GOODS 第三弾）",
      "https://www.youtube.com/watch?v=IBeTXMLnpyE",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "佐藤かす美 アワードムービー3種（PLAYER GOODS 第三弾）",
      "https://www.youtube.com/watch?v=D-9cFjbyNs0",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "小野恵太 アワードムービー3種（PLAYER GOODS 第三弾）",
      "https://www.youtube.com/watch?v=MF4UPW39bXE",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "山形明人 アワードムービー3種（PLAYER GOODS 第三弾）",
      "https://www.youtube.com/watch?v=JX0eoJ6pyoM",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "岩崎奈美 アワードムービー3種（PLAYER GOODS 第三弾）",
      "https://www.youtube.com/watch?v=k6fjnvMy-E4",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "戸出彩 アワードムービー3種（PLAYER GOODS 第三弾）",
      "https://www.youtube.com/watch?v=xkSYvVJlFes",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "村松治樹 アワードムービー3種（PLAYER GOODS 第三弾）",
      "https://www.youtube.com/watch?v=wO7ZTgYF7Kw",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "正津貴之 アワードムービー3種（PLAYER GOODS 第三弾）",
      "https://www.youtube.com/watch?v=8_0T643Ec7I",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "鈴木優美 アワードムービー3種（PLAYER GOODS 第三弾）",
      "https://www.youtube.com/watch?v=Vz6P46wWu9U",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "鈴木徹 アワードムービー3種（PLAYER GOODS 第三弾）",
      "https://www.youtube.com/watch?v=5S9VD4ZHc0U",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "鈴木未来 アワードムービー3種（PLAYER GOODS 第三弾）",
      "https://www.youtube.com/watch?v=lx6N1ZOXwx8",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ]
    ]
   },
@@ -15402,12 +15944,14 @@
     [
      "ダーツライブ20周年記念 ライブエフェクト（01ゲーム）",
      "https://www.youtube.com/watch?v=cqmEp798Z70",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "ダーツライブ20周年記念 ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=cOlsqvCvCWE",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ]
    ]
   },
@@ -15463,22 +16007,22 @@
    ],
    "yt": [
     [
-     "キャストインタビュー 岡本信彦（青葉颯太 役）",
+     "岡本信彦（青葉颯太 役）",
      "https://www.youtube.com/watch?v=ZlEh86EHpyM",
      "キャストインタビュー"
     ],
     [
-     "キャストインタビュー 鬼頭明里（春咲あかね 役）",
+     "鬼頭明里（春咲あかね 役）",
      "https://www.youtube.com/watch?v=1WcOZFd0X7I",
      "キャストインタビュー"
     ],
     [
-     "キャストインタビュー 徳井青空（小鳥遊結 役）",
+     "徳井青空（小鳥遊結 役）",
      "https://www.youtube.com/watch?v=gbmmAdkCVTM",
      "キャストインタビュー"
     ],
     [
-     "キャストインタビュー 緑川光（花京院ルイ 役）",
+     "緑川光（花京院ルイ 役）",
      "https://www.youtube.com/watch?v=rjagLrMWS-I",
      "キャストインタビュー"
     ],
@@ -15668,7 +16212,7 @@
     "【販売】ダーツライブプレイヤーグッズのエスダーツコラボ版ガチャ。S-DARTS OFFICIAL PLAYERのダーツライブカード・テーマなどのレアアイテム、選手の夏らしいダーツライブテーマ、バルーン型キーホルダーなど。7月29日（火）発売"
    ],
    "pr": [
-    "金額は記事・公式ページに記載なし"
+    "エスダーツのオンラインガチャで販売（価格はエスダーツ公式に掲載）"
    ],
    "l": [
     [
@@ -15768,7 +16312,8 @@
     [
      "ニューイヤーカウントアップ ライブエフェクト",
      "https://www.youtube.com/watch?v=6lrhg1EvIe4",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "ニューイヤーカウントアップ ファンダーツ",
@@ -15885,7 +16430,7 @@
    ],
    "other": [],
    "pr": [
-    "金額は告知の投稿に記載なし"
+    "ガシャポン 1回500円（税込）"
    ],
    "l": [
     [
@@ -16487,7 +17032,7 @@
    "goods": [],
    "other": [],
    "pr": [
-    "各1,200coin"
+    "各1,200Coin"
    ],
    "l": [
     [
@@ -16519,7 +17064,7 @@
    ],
    "other": [],
    "pr": [
-    "金額は告知の投稿に記載なし"
+    "アワードムービー 各900Coin"
    ],
    "l": [
     [
@@ -16538,12 +17083,14 @@
     [
      "サマーキャンペーン ライブエフェクト（jbstyle.）",
      "https://www.youtube.com/watch?v=fhQUubS7ZpE",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "サマーキャンペーン ライブエフェクト（jbstyle.）クリケット",
      "https://www.youtube.com/watch?v=JqQrcQkjXyM",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "アワード サマーキャンペーン jbstyle. ONE BULL",
@@ -16580,7 +17127,7 @@
    "goods": [],
    "other": [],
    "pr": [
-    "各1,200coin"
+    "各1,200Coin"
    ],
    "l": [
     [
@@ -16609,7 +17156,7 @@
    "goods": [],
    "other": [],
    "pr": [
-    "金額は告知の投稿に記載なし"
+    "テーマ 全35種（価格はダーツライブのCoinストアに掲載）"
    ],
    "l": [
     [
@@ -16704,7 +17251,7 @@
    ],
    "other": [],
    "pr": [
-    "金額は告知の投稿に記載なし"
+    "ガシャポン 1回500円（税込）"
    ],
    "l": [
     [
@@ -16765,12 +17312,14 @@
     [
      "限定ライブエフェクト（ダーツライブサーチ リニューアル記念）",
      "https://www.youtube.com/watch?v=AhhPxWyXZP4",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "限定Movieテーマ（サウンド付）",
      "https://www.youtube.com/watch?v=kbg5GHOVYKo",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ]
    ],
    "shops": []
@@ -16819,7 +17368,7 @@
    ],
    "other": [],
    "pr": [
-    "金額は告知の投稿に記載なし"
+    "ライブエフェクト 各600Coin"
    ],
    "l": [
     [
@@ -17117,7 +17666,8 @@
     [
      "ダーツの神様 フィル・テイラーがグットダーツに登場！全編はWEBサイト・アプリで公開中",
      "https://www.youtube.com/watch?v=KDVJEKgsCGE",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ]
    ],
    "shops": []
@@ -17156,12 +17706,14 @@
     [
      "飲飲キャンペーン ライブエフェクト",
      "https://www.youtube.com/watch?v=2zRB9rKRDVU",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "飲飲キャンペーン ムービーテーマ",
      "https://www.youtube.com/watch?v=shJug91u90o",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ]
    ],
    "shops": []
@@ -17571,17 +18123,20 @@
     [
      "9月のライブエフェクト（めめんち）",
      "https://www.youtube.com/watch?v=e2Q6MnOIcs0",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "10月のライブエフェクト（たかやりく）",
      "https://www.youtube.com/watch?v=g-0LUdKCR1o",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ],
     [
      "11月のライブエフェクト（ななみ雪）",
      "https://www.youtube.com/watch?v=ZiQdWAWo2po",
-     "プレイ特典"
+     "プレイ特典",
+     "無料"
     ]
    ],
    "shops": []
@@ -17684,12 +18239,14 @@
     [
      "付属ライブエフェクト（ゼロワン）",
      "https://www.youtube.com/watch?v=Us2qPCVuf3U",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ],
     [
      "付属ライブエフェクト（クリケット）",
      "https://www.youtube.com/watch?v=9ae5A-BcxKc",
-     "グッズ特典"
+     "グッズ特典",
+     "カード付属"
     ]
    ]
   },
@@ -17762,7 +18319,7 @@
    "x": "https://x.com/DARTSLIVE/status/2120713363265380580"
   },
   {
-   "n": "BLEACH コラボ ファンダーツ",
+   "n": "BLEACH コラボ ファンダーツ「神聖滅矢」",
    "c": "bleach",
    "how": "ダーツライブ3で「BLEACHカウントアップ」を7回プレイ",
    "num": "条件達成で全員",
@@ -17813,7 +18370,7 @@
    "u": "https://www.dartslive.com/jp/campaign/135119/"
   },
   {
-   "n": "ストリートファイター6 コラボ ファンダーツ",
+   "n": "ストリートファイター6 コラボ ファンダーツ「トリプルコンボスペシャル」",
    "c": "sf6",
    "how": "ダーツライブ3でコラボのカウントアップをプレイした人から抽選",
    "num": "2,222名",
@@ -17822,7 +18379,7 @@
    "give": "2026年6月上旬に配布予定"
   },
   {
-   "n": "獣王 コラボ ファンダーツ（サミー50周年）",
+   "n": "獣王 コラボ ファンダーツ「ダナゾ」（サミー50周年）",
    "c": "sammy50",
    "how": "「獣王501」「獣王カウントアップ」をプレイした人から抽選",
    "num": "7,777名",
@@ -17877,7 +18434,7 @@
    "n": "ご当地ファンダーツ第11弾：黒カツカレー・合掌造り・ツボ入り梅・カステラ",
    "c": null,
    "how": "対象の都道府県のダーツライブ3設置店でダーツライブ3を3回プレイ（プレミアム＋プランは1回）。これで全47種",
-   "num": "—",
+   "num": "条件達成で全員",
    "when": "2026-03-02",
    "u": "https://www.dartslive.com/jp/news/133151/",
    "yt": [
@@ -17967,7 +18524,7 @@
    "n": "ご当地ファンダーツ第10弾：だるま（金）・ぶどう・シジミ・とり天",
    "c": null,
    "how": "対象の都道府県のダーツライブ3設置店でダーツライブ3を3回プレイ（プレミアム＋プランは1回）。これで全43種",
-   "num": "—",
+   "num": "条件達成で全員",
    "when": "2025-12-01",
    "u": "https://www.dartslive.com/jp/news/129849/",
    "yt": [
@@ -18014,7 +18571,7 @@
    ]
   },
   {
-   "n": "SUPER DARTS 2025 配信チケット特典ファンダーツ",
+   "n": "SUPER DARTS 2025 配信チケット特典ファンダーツ「GOLD」「SILVER」",
    "c": null,
    "how": "SUPER DARTS 2025の特典付き配信チケット（4,500円）を購入",
    "num": "購入者全員",
@@ -18068,7 +18625,7 @@
    "n": "ご当地ファンダーツ第9弾：わんこそば・わら納豆・寒ブリ・みかん",
    "c": null,
    "how": "対象の都道府県のダーツライブ3設置店でダーツライブ3を3回プレイ（プレミアム＋プランは1回）。これで全39種",
-   "num": "—",
+   "num": "条件達成で全員",
    "when": "2025-09-01",
    "u": "https://www.dartslive.com/jp/news/127086/",
    "yt": [
@@ -18232,7 +18789,7 @@
    ]
   },
   {
-   "n": "ダーツの伝説 ファンダーツ",
+   "n": "ダーツの伝説 ファンダーツ「pixel darts」",
    "c": "legend",
    "how": "『ダーツの伝説』をプレイした人から抽選（11/10〜12/8）",
    "num": "150名（コピー可能）",
@@ -18249,7 +18806,7 @@
   {
    "n": "ダーツの伝説1周年記念ファンダーツ「ぶるりん（Blue Slime）」",
    "c": null,
-   "how": "ダーツライブ3キャンペーンで『ダーツの伝説』を合計5人とプレイ",
+   "how": "ダーツライブ3キャンペーンで『ダーツの伝説』を合計5人とプレイした人から抽選",
    "num": "抽選で1,111名（コピー可能）",
    "when": "2026-10-01",
    "until": "2026年11月1日（日）6:00まで",
@@ -18365,7 +18922,7 @@
    "n": "ご当地ファンダーツ第6弾：米俵（新潟）・鹿（奈良）・トラフグ（山口）",
    "c": null,
    "how": "対象の都道府県のダーツライブ3設置店でダーツライブ3を3回プレイ（プレミアム＋プランは1回）",
-   "num": "—",
+   "num": "条件達成で全員",
    "when": "2024-12-02",
    "approx": false,
    "until": "",
@@ -18579,7 +19136,7 @@
    "n": "ご当地ファンダーツ第1弾：タラバガニ・本マグロ・ビル群・サーファー・たこ焼き・張子・釜玉うどん・カツオ・ラーメン屋台・ケンサキイカ",
    "c": null,
    "how": "対象の都道府県のダーツライブ3設置店でダーツライブ3を3回プレイ（プレミアム＋プランは1回）",
-   "num": "—",
+   "num": "条件達成で全員",
    "when": "2023-09-07",
    "yt": [
     [
@@ -18689,7 +19246,7 @@
    "n": "ご当地ファンダーツ第2弾：吹き流し・お好み焼き・らっきょう漬け",
    "c": null,
    "how": "対象の都道府県のダーツライブ3設置店でダーツライブ3を3回プレイ（プレミアム＋プランは1回）",
-   "num": "—",
+   "num": "条件達成で全員",
    "when": "2023-12-04",
    "yt": [
     [
@@ -18729,7 +19286,7 @@
    "n": "ご当地ファンダーツ第3弾：べこ・エビフライ・シーサー",
    "c": null,
    "how": "対象の都道府県のダーツライブ3設置店でダーツライブ3を3回プレイ（プレミアム＋プランは1回）",
-   "num": "—",
+   "num": "条件達成で全員",
    "when": "2024-03-04",
    "yt": [
     [
@@ -18768,7 +19325,7 @@
    "n": "ご当地ファンダーツ第4弾：なまはげ・ねぎ・からしレンコン",
    "c": null,
    "how": "対象の都道府県のダーツライブ3設置店でダーツライブ3を3回プレイ（プレミアム＋プランは1回）",
-   "num": "—",
+   "num": "条件達成で全員",
    "when": "2024-06-03",
    "yt": [
     [
@@ -18808,7 +19365,7 @@
    "n": "ご当地ファンダーツ第5弾：落花生・黒おでん盛・八つ橋",
    "c": null,
    "how": "対象の都道府県のダーツライブ3設置店でダーツライブ3を3回プレイ（プレミアム＋プランは1回）",
-   "num": "—",
+   "num": "条件達成で全員",
    "when": "2024-09-02",
    "yt": [
     [
@@ -18848,7 +19405,7 @@
    "n": "ご当地ファンダーツ第7弾：サクランボ・スキーヤー・フナ・すだち・サツマイモ",
    "c": null,
    "how": "対象の都道府県のダーツライブ3設置店でダーツライブ3を3回プレイ（プレミアム＋プランは1回）",
-   "num": "—",
+   "num": "条件達成で全員",
    "when": "2025-03-03",
    "yt": [
     [
@@ -18908,7 +19465,7 @@
    "n": "ご当地ファンダーツ第8弾：餃子・フクイサウルス・伊勢海老・白桃・地鶏",
    "c": null,
    "how": "対象の都道府県のダーツライブ3設置店でダーツライブ3を3回プレイ（プレミアム＋プランは1回）",
-   "num": "—",
+   "num": "条件達成で全員",
    "when": "2025-06-02",
    "yt": [
     [
@@ -18974,11 +19531,6 @@
     [
      "ファンダーツ 天狗の神隠し",
      "https://www.youtube.com/watch?v=IC3X2UD8rlY",
-     "ファンダーツ"
-    ],
-    [
-     "ファンダーツ Matsuri Stamp",
-     "https://www.youtube.com/watch?v=-Q_u4vZRb4o",
      "ファンダーツ"
     ]
    ]
@@ -19249,7 +19801,7 @@
   {
    "n": "コジコジ ダーツセット",
    "c": "kojikoji",
-   "shop": "ダーツハイブ",
+   "shop": "TiTO",
    "price": "4,400円",
    "when": "2024-07-12",
    "note": "オンライン予約分は一部完売",
@@ -19423,7 +19975,7 @@
   {
    "n": "ミニオン ダーツセット typeA／typeB",
    "c": "minion",
-   "shop": "ダーツハイブほか",
+   "shop": "TiTO・マキシム",
    "price": "各3,300円",
    "when": "2024-10-30",
    "note": "ブラス。カードにデジコンなし",
@@ -19562,7 +20114,7 @@
   {
    "n": "Fate/stay night [Heaven's Feel] ダーツセット（間桐桜Ver.／セイバー/セイバーオルタVer.）",
    "c": "fatehf",
-   "shop": "ダーツハイブほか",
+   "shop": "エスダーツ",
    "price": "3,300円／13,200円（エスダーツ掲載）",
    "when": "2019-01-31",
    "note": "予約開始日",
@@ -19581,7 +20133,7 @@
   {
    "n": "初音ミク Project DIVA FT DX ダーツセット（千本桜・Future Tone・セレブレーション）",
    "c": "miku1",
-   "shop": "ダーツハイブほか",
+   "shop": "エスダーツ",
    "price": "3,240円／10,800円（発売当時）",
    "when": "2018-03-09",
    "note": "セレブレーションは5月10日発売",
@@ -19860,7 +20412,7 @@
   },
   {
    "n": "TIGER＆BUNNY(タイガー＆バニー) ダーツライブ オリジナルダーツセット ゴールデンライアンモデル 2BA",
-   "c": null,
+   "c": "tigerbunny",
    "shop": "ダーツハイブ",
    "price": "14,758円",
    "when": "2017-02-10",
