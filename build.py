@@ -1119,6 +1119,8 @@ def main():
         urls.append((SITE + p, upd))
     # 一覧ページ
     def rep_img(t):
+        if d.get("tagimg", {}).get(t):
+            return d["tagimg"][t]
         xs = sorted((x for x in items if t in x.get("tg", [])), key=lambda x: P(x["s"]) or NOW, reverse=True)
         for x in xs:
             for en in x.get("shops") or []:
